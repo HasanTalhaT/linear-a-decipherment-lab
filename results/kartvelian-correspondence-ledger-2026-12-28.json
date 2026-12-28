@@ -1,0 +1,368 @@
+{
+  "audit_id": "LA-LAB-KARTVELIAN-CORRESPONDENCE-LEDGER-2026-12-28-001",
+  "date": "2026-12-28",
+  "primary_sources": [
+    {
+      "year": 2015,
+      "author": "Gia Kvashilava",
+      "publication": "Issues of Linguistics, Ivane Javakhishvili Tbilisi State University",
+      "pages": "139-160",
+      "url": "https://press.tsu.edu.ge/data/file_db/elzhurnalebi/Enatmecniereba-2015.pdf"
+    },
+    {
+      "year": 2021,
+      "author": "Gia Kvashilava",
+      "publication": "Pro Georgia 31",
+      "pages": "83-100",
+      "url": "https://iverieli.nplg.gov.ge/bitstream/1234/529060/1/Pro_Georgia_2021_N31.pdf"
+    },
+    {
+      "year": 2018,
+      "author": "Gia Kvashilava",
+      "publication": "6th International Conference of Modern Approach in Humanities abstract",
+      "pages": "",
+      "url": "https://www.dpublication.com/wp-content/uploads/2018/12/MAH-6-186.pdf"
+    }
+  ],
+  "corpus_source": {
+    "repository": "mwenge/lineara.xyz",
+    "commit": "43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a",
+    "file": "LinearAInscriptions.js",
+    "sha256": "4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c",
+    "document_records": 1721,
+    "verified_in_ci": true,
+    "workflow_run_id": 52378417689
+  },
+  "models": {
+    "K15": {
+      "description": "2015 reconstruction; preserve the reduced-grade and syllabic-sonorant derivations as stated in the article.",
+      "KU_RO": {
+        "LinearA": "KU-RO",
+        "reconstruction": "*ḳr-oj / *kṛ-oj",
+        "derivation": [
+          "Full-grade root *ḳer-/*ḳar-",
+          "Monovocalism when a normal-grade suffix is attached causes root reduction to *ḳr-",
+          "Root-final r is syllabic; the reduced vocalic element between k and r is treated as non-phonemic",
+          "Suffixal *-w-ej/*-w-aj develops to *-oj (*we/*wa > *o)",
+          "Linear A form KU-RO is identified with the resulting root+suffix stem"
+        ],
+        "explicit_omissions_or_unresolved": [
+          "The fate of final *j in the Linear A spelling is not explained as a standalone regular orthographic rule in the passages consulted.",
+          "The mapping from syllabic *r to the sign KU needs independent examples beyond the target word."
+        ],
+        "citations": [
+          "2015 pp.141-148"
+        ]
+      },
+      "KI_RO": {
+        "LinearA": "KI-RO / alternative KI-LO",
+        "reconstruction": "*ḱil-oj",
+        "derivation": [
+          "Normal-grade root family *ḱel-/*ḱal-",
+          "Reduced/zero-grade root forms *ḱl-/*ḱil- under monovocalism",
+          "Suffixal *-w-ej/*-w-aj is used to form *-oj",
+          "The Linear A final sign is read as RO or alternatively LO; the chosen reading determines whether an l-to-r/zero mapping is needed"
+        ],
+        "explicit_omissions_or_unresolved": [
+          "The article acknowledges the ambiguity RO/LO for the sign but does not supply an independently established environment that selects one reading for all KI-RO occurrences.",
+          "The final *j is not represented in the two-sign form and requires an orthographic explanation."
+        ],
+        "citations": [
+          "2015 pp.150-151"
+        ]
+      }
+    },
+    "K21": {
+      "description": "2021 normalized root-plus-suffix notation and extended lexical claims.",
+      "KU_RO": {
+        "LinearA": "KU-RO",
+        "reconstruction": "*kur-oj",
+        "structure": "CVS root + -VS suffix",
+        "citation": "2021 pp.88-89"
+      },
+      "KI_RO": {
+        "LinearA": "KI-RO / KI-LO",
+        "reconstruction": "*kir-oj / *kil-oj",
+        "structure": "CVS root + -VS suffix",
+        "citation": "2021 p.88"
+      },
+      "PO_TO_KU_RO": {
+        "LinearA": "PO-TO-KU-RO",
+        "reconstruction": "*pot-oj + *kur-oj; printed compound form *po-to-ku-roj",
+        "citation": "2021 pp.89-90"
+      },
+      "MA_KA_RI_TE": {
+        "LinearA": "MA-KA-RI-TE",
+        "reconstruction": "*ma-ka-ri-tej",
+        "rules": [
+          "m- prefix",
+          "*-akr-/*-agr- root",
+          "*-it/*-et toponym suffix",
+          "*-ej nominative ending"
+        ],
+        "citation": "2021 pp.89-90"
+      },
+      "PA_I_TO": {
+        "LinearA": "PA-I-TO",
+        "reconstruction": "*pa-j-toj from *pas1t-oj",
+        "rules": [
+          "*s1 > j",
+          "j > Ø",
+          "*a > o"
+        ],
+        "alternative_identification": "Phaistos is already a Pre-Greek/Linear B place-name reading; the CK derivation connects the resulting *pot- to Phasis/Poti.",
+        "citation": "2021 pp.90-91"
+      },
+      "KU_KU_DA_RA": {
+        "LinearA": "KU-KU-DA-RA",
+        "reconstruction": "*kulkhud-ar-aj / *kolkhod-ar-aj / *kolkhid-ar-aj",
+        "rules": [
+          "/l/ may be omitted, changed to /r/, or zero",
+          "*o may surface as /u/ and in another position /i/",
+          "*-ar place-of-origin suffix",
+          "*-aj nominative ending"
+        ],
+        "citation": "2021 pp.91-93"
+      },
+      "A_JA": {
+        "LinearA": "A-JA",
+        "reconstruction": "a-ja",
+        "interpretation": "Aea/Colchis",
+        "citation": "2021 pp.92-94"
+      },
+      "KA_TI": {
+        "LinearA": "KA-TI",
+        "reconstruction": "*kat-/*kwat-i",
+        "structure": "CVC root + -i suffix",
+        "alternative": "Pre-Greek/Linear B ka-ti water-vessel association",
+        "citation": "2021 pp.94-95"
+      },
+      "KA_DI": {
+        "LinearA": "KA-DI",
+        "reconstruction": "*kad-/*kwad-i",
+        "structure": "CVC root + -i suffix",
+        "alternative": "Pre-Greek kados, vessel for wine/other liquids",
+        "citation": "2021 p.95"
+      },
+      "QA_PA3": {
+        "LinearA": "QA-PA3",
+        "reconstruction": "*kwap-aj",
+        "rules": [
+          "qa interpreted as *kwa",
+          "pa3 interpreted as *paj",
+          "*kwap-aj interpreted as a wine vessel"
+        ],
+        "alternative": "The author notes qap- 'vessel' is reconstructed in languages of different families.",
+        "citation": "2021 pp.95-97"
+      }
+    },
+    "K18": {
+      "KU_TA": {
+        "LinearA": "KU-TA",
+        "reconstruction": "Cyt[a]ea toponym identification",
+        "citation": "2018 conference abstract",
+        "caution": "Not found as an item in the examined 2021 article's extended claim list; the 2018 abstract supplies only a brief identification, not a detailed sound-change derivation."
+      }
+    }
+  },
+  "corpus_attestations": {
+    "KU-RO": {
+      "standalone_tokens": 37,
+      "documents": 34,
+      "objects": 29,
+      "embedded": 2,
+      "embedded_tokens": [
+        "PO-TO-KU-RO"
+      ],
+      "documents_with_embedded": [
+        "HT122b",
+        "HT131b"
+      ]
+    },
+    "KI-RO": {
+      "standalone_tokens": 16,
+      "documents": 12,
+      "objects": 11,
+      "embedded": 1,
+      "embedded_tokens": [
+        "A-KI-RO"
+      ],
+      "documents_with_embedded": [
+        "ARKH4b"
+      ],
+      "HT1_sensitivity": "If HT1 is treated as Uchitel's probable KI-DA-RO personal-name error: 15 tokens in 11 document faces and 10 joined objects."
+    },
+    "PO-TO-KU-RO": {
+      "standalone_tokens": 2,
+      "documents": 2,
+      "objects": 2
+    },
+    "PA-I-TO": {
+      "standalone_tokens": 2,
+      "documents": 2,
+      "objects": 2
+    },
+    "KU-KU-DA-RA": {
+      "standalone_tokens": 1,
+      "documents": 1,
+      "objects": 1
+    },
+    "MA-KA-RI-TE": {
+      "standalone_tokens": 2,
+      "documents": 2,
+      "objects": 2
+    },
+    "KA-TI": {
+      "standalone_tokens": 1,
+      "documents": 1,
+      "objects": 1
+    },
+    "KA-DI": {
+      "standalone_tokens": 2,
+      "documents": 2,
+      "objects": 2
+    },
+    "QA-PA3": {
+      "standalone_tokens": 0,
+      "documents": 0,
+      "objects": 0,
+      "embedded": 1,
+      "embedded_tokens": [
+        "*815-QA-PA3"
+      ],
+      "documents_with_embedded": [
+        "HT31"
+      ],
+      "row": [
+        "*815-QA-PA3",
+        "10"
+      ],
+      "context": "The syllabic sequence is written above a vessel ideogram in HT31."
+    },
+    "A-JA": {
+      "standalone_tokens": 3,
+      "documents": 3,
+      "objects": 3,
+      "embedded": 2,
+      "embedded_tokens": [
+        "RE-A-JA",
+        "A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA"
+      ]
+    },
+    "KU-TA": {
+      "standalone_tokens": 1,
+      "documents": 1,
+      "objects": 1,
+      "embedded": 1,
+      "embedded_tokens": [
+        "I-KU-TA"
+      ],
+      "claim_year": 2018
+    },
+    "KI-RI-SI": {
+      "standalone_tokens": 1,
+      "documents": 1,
+      "objects": 1,
+      "claim_status": "unassigned comparative control"
+    },
+    "KI-RI-TA2": {
+      "standalone_tokens": 2,
+      "documents": 2,
+      "objects": 2,
+      "claim_status": "unassigned comparative control"
+    },
+    "SA-RA2": {
+      "standalone_tokens": 20,
+      "documents": 20,
+      "objects": 19,
+      "embedded": 1,
+      "embedded_tokens": [
+        "A-SA-RA2"
+      ],
+      "claim_status": "unassigned comparative control"
+    }
+  },
+  "rules_that_need_a_global_test": [
+    {
+      "rule": "*w-ej/*w-aj > *-oj",
+      "applied_to": [
+        "KU-RO",
+        "KI-RO",
+        "PO-TO-KU-RO"
+      ],
+      "risk": "Must be shown in independent Kartvelian/Linear A morphemes; must clarify final *j omission and compound morphology."
+    },
+    {
+      "rule": "monovocalism: normal-grade root > zero/reduced grade with normal-grade suffix",
+      "applied_to": [
+        "KU-RO",
+        "KI-RO"
+      ],
+      "risk": "Must be tested on all alleged root+suffix forms, not invoked only when needed."
+    },
+    {
+      "rule": "syllabic *r̥ / reduced vowel is encoded by KU",
+      "applied_to": [
+        "KU-RO"
+      ],
+      "risk": "Needs more Linear A correspondences than the one anchor word."
+    },
+    {
+      "rule": "RO/LO alternative and /l/ > /r/ or Ø",
+      "applied_to": [
+        "KI-RO",
+        "KU-KU-DA-RA"
+      ],
+      "risk": "High flexibility; must have predictable phonological conditioning and independent controls."
+    },
+    {
+      "rule": "*o > u or i",
+      "applied_to": [
+        "KU-KU-DA-RA"
+      ],
+      "risk": "Multiple output vowels must be restricted by an explicit environment."
+    },
+    {
+      "rule": "*s1 > j, then j > Ø; *a > o",
+      "applied_to": [
+        "PA-I-TO"
+      ],
+      "risk": "Specific chain with competing Phaistos reading and alternative Poti/Phasis identification."
+    },
+    {
+      "rule": "m- prefix, -akr-/-agr- root, -it/-et derivational suffix, -ej nominative",
+      "applied_to": [
+        "MA-KA-RI-TE"
+      ],
+      "risk": "Several morpheme boundaries in a two-token corpus sample; requires independent paradigmatic evidence."
+    },
+    {
+      "rule": "CVC root + -i",
+      "applied_to": [
+        "KA-TI",
+        "KA-DI"
+      ],
+      "risk": "The forms already have Greek/Pre-Greek comparanda."
+    },
+    {
+      "rule": "*kwap-aj wine vessel",
+      "applied_to": [
+        "QA-PA3"
+      ],
+      "risk": "Only embedded occurrence on HT31; qap- is explicitly non-family-exclusive in the author's article."
+    }
+  ],
+  "verdict": {
+    "strengths": [
+      "The proposal is a real morphology-led comparative hypothesis, not only a one-word resemblance.",
+      "It makes multiple, in principle testable predictions."
+    ],
+    "weaknesses": [
+      "The 2015 and 2021 notation for the core roots changes and needs an explicit bridge.",
+      "Several rules are broad enough to create high matching flexibility unless frozen and globally tested.",
+      "Many extended forms are rare and several have alternative Pre-Greek or Linear B readings.",
+      "The author explicitly notes qap- 'vessel' occurs across languages of different families."
+    ],
+    "conclusion": "Substantive hypothesis, not independently validated decipherment. Do not infer a Common Kartvelian language affiliation from the selected matches alone."
+  }
+}
