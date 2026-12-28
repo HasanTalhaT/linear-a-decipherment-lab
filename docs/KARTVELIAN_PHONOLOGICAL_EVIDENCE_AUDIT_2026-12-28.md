@@ -149,3 +149,32 @@ The explicit bridge makes the proposal more coherent, but does not prove it:
 - The proposed sequence must predict other Linear A forms containing the same CK clusters and suffixes. At present the model is built mainly around the selected pair.
 
 **Revised conclusion:** the 2015 author actually supplies a plausible linguistic mechanism for the CV spelling of the reduced root, and the 2021 canonical root notation is compatible with a vocalized surface form. This reduces the earlier concern that KU/KI are simply unexplained substitutes for syllabic sonants. The major unresolved work is now to independently validate the sign values, the vowel reflex conditioning, the ejective-neutralization hypothesis, the final-glide orthography, and the R/L distribution across a wider, preferably held-out corpus.
+
+
+## 10. A new sign-value gate: AB81 is conventionally KU, but its Linear A sound value is disputed
+
+The earlier sections treated `KU` as a conventional sign reading whose relationship to the Kartvelian root still needed checking. That understates the issue. Palmer (1995, n.15, pp.136–137) reports that Duhoux and Godart both accept `RO` for AB02 but do **not** acknowledge a valid `KU` value for AB81. Palmer says the usual `KU-RO` transcription is retained provisionally, with the explicit proviso that the signs may not have those actual phonetic values.
+
+Del Freo, Nosch and Rougemont (2010, ch.17, p.353) independently state that AB81's phonetic value cannot be ascertained with confidence and that `KU` is simply a hypothesis. Their discussion concerns AB81 as an adjunct to a textile logogram, where it might be acrophonic; that function does not establish the full sound /ku/.
+
+The current lineara.eu AB81 page is careful in a similar way: it notes the graphic match with Linear B KU, but its proposed-value list includes several source proposals and explicitly says those values have not been checked against the objects by that project. It reports 307 occurrences in 265 sign-by-sign record entries, alongside separate counts for its word-list and SigLA layers.
+
+### 10.1 Independent pinned-corpus count of the sign shape
+
+Our scan counts the raw Unicode sign U+10642, conventionally catalogued AB81, without using the transliteration label to identify it. In the pinned 1,721-record snapshot it appears 308 times in 265 record entries, or 248 joined physical objects. Its support distribution is broad: 153 nodules, 137 tablets, 5 roundels, 3 inked inscriptions, 3 metal objects, 2 clay vessels, 2 stone vessels, and one each on a three-sided bar, a four-sided bar and an ivory object.
+
+The same scan finds 170 token entries labelled exactly `KU`. Of those, 152 are nodules, 16 tablets, one four-sided bar and one roundel. In other words, 89.4% of the tokens conventionally transcribed as a one-sign `KU` in this dataset are on nodules. This is a serious warning against automatically treating every isolated AB81 as a phonetic syllable.
+
+The sequence `KU-RO` is better bounded contextually: 37 tokens on tablets, in 34 record faces and 29 joined objects; 35 are from Haghia Triada, one from Phaistos and one from Zakros. All 37 use the raw sign sequence AB81 + AB02, with occasional adjacent loss marks. This confirms the written sequence and its accounting distribution, not the sound /ku/.
+
+There is a one-token layer difference worth keeping visible: the pinned raw-word scan counts 308 AB81 signs in 265 documents, while the lineara.eu sign-by-sign layer reports 307 in the same number of documents. The catalogue itself warns that word-list, sign-by-sign and SigLA layers have different source coverage. We retain both figures pending a record-level reconciliation.
+
+### 10.2 Revised status of the Kartvelian etymology
+
+The Kartvelian root families and morphophonology remain independent facts. The 2015 proposal also gives a more explicit K + reduced-vowel + liquid + suffix bridge than a simple sound-alike reading. But its application to the Linear A word is conditional on the first sign.
+
+For the proposed CK `*ḳr-w-ej/*ḳr-w-aj > *ḳr-oj` comparison, the conventional Linear A label `KU` supplies both the initial velar and the reduced/vocalized vowel. If AB81's value is not securely /ku/, that phonetic match cannot be counted as established. The semantic function “total” can still be inferred from the accounting context, but the historical sound comparison remains unverified.
+
+The appropriate conclusion is therefore not that the Kartvelian proposal is refuted. It is that **AB81=KU is a prerequisite sign-value hypothesis**, not a settled input. The Kartvelian etymology must be scored conditionally until that value is independently supported.
+
+The full sign-shape data, with the source checksum and counts, are in [the AB81 audit](AB81_PHONETIC_VALUE_AUDIT_2026-12-28.md) and [machine-readable results](../results/ab81-phonetic-value-audit-2026-12-28.json).
