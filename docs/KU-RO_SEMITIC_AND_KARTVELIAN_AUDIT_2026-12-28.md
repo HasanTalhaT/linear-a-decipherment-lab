@@ -57,9 +57,9 @@ The exact-string scan in `results/comparative-anchor-frequencies-2026-12-28.json
 | `KA-DI` | 2 | 2 | 2 | ZA4a and ZA15b; the latter also has wine (`VIN`) in the row |
 | `QA-PA3` | 0 standalone | 0 | 0 | One embedded occurrence in the composite `*815-QA-PA3` on HT31, above a vessel ideogram; this matches the location discussed in Kvashilava's 2021 article |
 | `A-JA` | 3 | 3 | 3 | MA4b, PEZc4 and SYZa2; readings and contexts differ |
-| `KU-TA` | 1 | 1 | 1 | HT115b |
+| `KU-TA` | 1 | 1 | 1 | HT115b; the Cyt[a]ea identification belongs to Kvashilava's 2018 conference abstract, not the examined 2021 article |
 
-The “joined objects” number removes simple face suffixes such as `a`/`b`; it does not solve every object-identification problem. The scan is a transcription count, not a facsimile re-edition. It also separates standalone tokens from syllabic strings embedded inside composite labels: `KU-RO` occurs as the final component of `PO-TO-KU-RO` twice; `KI-RO` occurs inside `A-KI-RO` once; `QA-PA3` occurs inside `*815-QA-PA3` once on HT31. The latter is especially important because Kvashilava's 2021 article identifies the sequence on HT31 above a vessel ideogram. The exact standalone count is zero, but the sign-sequence is present as a component.
+The `KU-TA` = Cyt[a]ea claim is attributed to the 2018 conference abstract. The 2021 article examined here does not include it in its extended list. The “joined objects” number removes simple face suffixes such as `a`/`b`; it does not solve every object-identification problem. The scan is a transcription count, not a facsimile re-edition. It also separates standalone tokens from syllabic strings embedded inside composite labels: `KU-RO` occurs as the final component of `PO-TO-KU-RO` twice; `KI-RO` occurs inside `A-KI-RO` once; `QA-PA3` occurs inside `*815-QA-PA3` once on HT31. The latter is especially important because Kvashilava's 2021 article identifies the sequence on HT31 above a vessel ideogram. The exact standalone count is zero, but the sign-sequence is present as a component.
 
 Three points follow.
 
@@ -136,6 +136,7 @@ The most important outcome of this audit is methodological: the language family 
 ## Sources
 
 - Yves Duhoux, “Linéaire A ku-ro, ‘total’ vel sim.: sémitique ou langue ‘exotique’?”, *Kadmos* 50 (2012), 1–13. [De Gruyter issue record](https://www.degruyterbrill.com/journal/key/kadm/50/1/html); [full-text copy](https://www.academia.edu/26457469/Lin%C3%A9aire_A_ku_ro_total_vel_sim_s%C3%A9mitique_ou_langue_exotique_).
+- Gia Kvashilava, “On Decipherment of the Inscriptions of Linear A in the Common Kartvelian Language,” 6th International Conference of Modern Approach in Humanities, Paris, 2–4 November 2018. The abstract proposes `ku-ta` = Cyt[a]ea: [conference PDF](https://www.dpublication.com/wp-content/uploads/2018/12/MAH-6-186.pdf).
 - Gia Kvashilava, “Interpretation of the Common Kartvelian Linear A Script Sequences ku-ro and ki-ro,” *Issues of Linguistics*, Ivane Javakhishvili Tbilisi State University (2015), pp. 139–160. [University-hosted PDF](https://press.tsu.ge/data/file_db/elzhurnalebi/Enatmecniereba-2015.pdf), especially pp. 139–160.
 - Gia Kvashilava, “On Decipherment of the Inscriptions of Linear A in the Common Kartvelian Language,” *Pro Georgia: Journal of Kartvelological Studies* 31 (2021), 83–100. [Full issue PDF](https://iverieli.nplg.gov.ge/bitstream/1234/529060/1/Pro_Georgia_2021_N31.pdf).
 - Gia Kvashilava, “On The Decipherment of Linear A Words Ku-Ro and Ki-Ro in the Common Kartvelian Language,” GLOCAL COMELA 2021 conference-session abstract. [GLOCAL page](https://glocal.soas.ac.uk/comela2021-55/). This is the author's conference presentation, not an independent replication.
@@ -156,3 +157,8 @@ The frequency scanner now reports embedded component strings separately. This pr
 - `SA-RA2`: 20 standalone occurrences, plus one inside `A-SA-RA2` (HT89).
 
 The HT31 result matters particularly: Kvashilava (2021, pp.94–95) reads the syllabic sequence `QA-PA3` on HT31 above a vessel ideogram. The digital transcription attaches it to the preceding logogram as `*815-QA-PA3`. The appropriate conclusion is not “the word is absent”; it is “the sequence occurs as a component of a composite token, and the segmentation should be checked against the facsimile”. 
+
+
+## 10. Fixed-rule correspondence ledger
+
+The word-by-word transformations, publication-specific notations and counter-tests have now been separated into [the Kartvelian correspondence ledger](KARTVELIAN_CORRESPONDENCE_LEDGER_2026-12-28.md) and [machine-readable ledger](../results/kartvelian-correspondence-ledger-2026-12-28.json). In particular, K15 (2015: `*kṛ-oj`, `*ḱil-oj`) is kept distinct from K21 (2021: `*kur-oj`, `*kir-oj/*kil-oj`). The 2018 `KU-TA` = Cyt[a]ea proposal is also separately dated. The next phase must not swap these reconstructions between training and held-out words.
