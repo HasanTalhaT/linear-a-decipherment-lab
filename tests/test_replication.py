@@ -93,3 +93,33 @@ def test_candidate_suffix_pairs_are_reported_without_claiming_morphology():
     assert pair["same_objects"] == []
     assert pair["same_scribes"] == ["Scribe 5"]
     assert "do not prove" in result["interpretive_caution"]
+
+
+def test_candidate_token_audit_normalizes_subscripts_and_joins_faces():
+    from linear_a_lab.lexical_candidates import audit_candidate_tokens
+
+    docs = {
+        "HT30": {
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "scribe": "S1",
+            "transliteratedWords": ["SA-RA₂", "CYP", "8", "\\n", "KI-RO", "1", "\\n"],
+        },
+        "HT30b": {
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "scribe": "S1",
+            "transliteratedWords": ["KU-RO", "6", "\\n"],
+        },
+        "TY3b": {
+            "site": "Tylissos",
+            "support": "Tablet",
+            "transliteratedWords": ["KI-RI-SI", "OLE+MI", "6", "\\n"],
+        },
+    }
+    result = audit_candidate_tokens(docs)
+    assert result["forms"]["SA-RA2"]["token_occurrences"] == 1
+    assert result["forms"]["KI-RO"]["document_records"] == 1
+    assert result["forms"]["KU-RO"]["physical_objects_after_face_join"] == 1
+    assert result["forms"]["KI-RI-SI"]["sites"] == {"Tylissos": 1}
+    assert result["forms"]["KI-RI-TA2"]["token_occurrences"] == 0
