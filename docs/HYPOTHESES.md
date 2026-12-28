@@ -228,3 +228,18 @@ See [AB81 phonetic-value audit](AB81_PHONETIC_VALUE_AUDIT_2026-12-28.md) and [fu
 
 
 **Source-layer control (2026-12-28):** among the 152 nodule records whose derived transliteration is exactly `KU`, 150 have an empty source `transcription` field, one (HTWa1471) is a superscript group listing of other record IDs, and only one (HTWd1617) has a direct source transcription consisting of the AB81 glyph. By contrast, all 16 tablet tokens labelled exactly KU and all 37 KU-RO records have nonempty source transcription fields. AB81 is not restricted to nodules: HT117a and ZA10a contain it in longer word sequences. The critical point is that isolated nodule KU labels are overwhelmingly derived-layer assignments, not 152 independent raw phonetic attestations. See the [source-layer audit](AB81_PHONETIC_VALUE_AUDIT_2026-12-28.md).
+
+
+## H-008 — PA₃ as a relational / assignment / custody marker (low confidence)
+
+**Claim:** In HT 103, if the possible divider after PA₃ is genuine, PA₃ may introduce or relate the following candidate personal name DA-KU-SE-NE to a counted allocation. A functional role such as "assigned to / under the responsibility of / in the custody of" should be tested alongside the older "incoming delivery" interpretation.
+
+**Evidence:** The pinned lineara.xyz word layer contains an exact PA₃ token before DA-KU-SE-NE. GORILA permits a possible interpunct after PA₃, but the SigLA word layer groups the sequence as `*56-DA-KU-SE-NE`; the boundary is unresolved. Palaima (2000, p.264) describes Mycenaean Linear B `pa-ro + PERSONAL/INSTITUTIONAL NAME` as a construction used for goods/materials in the possession of or under the control of a person or institution. This is a functional Aegean administrative parallel only.
+
+**What this does not claim:** It does not establish that PA₃ is pronounced /pa-ro/, that it is cognate with Linear B `pa-ro`, or that the Linear A inscription uses Greek or Semitic. The Semitic `b-` / `bād(i)` proposal is also a hypothesis, not an accepted translation.
+
+**Alternatives:** (1) PA₃ is the first sign of the compound/name PA₃-DA-KU-SE-NE; (2) it is a general transaction/category marker; (3) it marks a participant, recipient or responsible party; (4) it has multiple contextual uses.
+
+**Falsifiable tests:** (1) resolve punctuation and word boundaries on HT 103 from high-resolution images; (2) classify the five exact PA₃ token records from the pinned corpus without using a proposed gloss; (3) test whether PA₃ is consistently adjacent to candidate names, commodity quantities, or recipient/category logograms; (4) compare PA₃ and TE contexts without assigning direction in advance. A single HT 103 resemblance to Linear B `pa-ro` is not enough.
+
+**Status:** viable alternative worth testing; low confidence; no decipherment claimed. See `docs/PA3_AB56_FULL_CORPUS_SCAN_2026-12-28.md`.
