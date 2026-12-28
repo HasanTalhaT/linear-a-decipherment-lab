@@ -47,3 +47,14 @@ See `data/SOURCES.md`. Important references include GORILA, RILA-S1, SigLA, Fink
 ## License
 
 MIT applies to original code and notes in this repository only. Third-party transcriptions, photographs, drawings and databases retain their own terms.
+
+
+## Current external hypothesis audit
+
+The Semitic/Tinitic proposal by Tom di Mino is tracked as hypothesis H-006. The December 2026 preprint and its A-M test suite have been reviewed, but have not yet been independently rerun. The earlier September adversarial audit applies to the August 2026 version only.
+
+- [Detailed external hypothesis audit](docs/EXTERNAL_HYPOTHESIS_AUDIT_2026-12-28.md)
+- [H-006 hypothesis register](docs/HYPOTHESES.md)
+- [Structured audit results](results/dimino-hypothesis-audit-2026-12-28.json)
+
+Current lab position: serious testable hypothesis; Semitic identification provisional; Central Semitic/Tinitic assignment unverified; Linear A decipherment not established.
