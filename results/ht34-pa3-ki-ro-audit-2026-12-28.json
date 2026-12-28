@@ -1,0 +1,78 @@
+{
+  "audit_id": "LA-LAB-HT34-PA3-KI-RO-2026-12-28-001",
+  "date": "2026-12-28",
+  "object": "HT 34.6",
+  "conventional_sequence": [
+    "SA+MU+KU",
+    100,
+    "PA3",
+    70,
+    "KI-RO",
+    "30⟦7⟧"
+  ],
+  "transcription_variants": [
+    {
+      "source": "GORILA I p.65",
+      "reading": "KI-RO 30⟦7⟧",
+      "interpretation": "30 with erased/cancelled 7"
+    },
+    {
+      "source": "lineara.xyz raw transcription",
+      "reading": "KI-RO 37",
+      "interpretation": "literal digit sequence"
+    },
+    {
+      "source": "Ariana Linear A Project",
+      "reading": "KI-RO 37",
+      "interpretation": "digital transcription"
+    },
+    {
+      "source": "SigLA as reproduced by lineara.eu",
+      "reading": "terminal quantity uncertain",
+      "interpretation": "does not resolve the number"
+    },
+    {
+      "source": "Plasma / Ya Diktu HT34",
+      "reading": "KI-RO 30[[7]]",
+      "interpretation": "adopts GORILA-style reading"
+    }
+  ],
+  "transaction_sign_assessment": {
+    "sign": "PA3 / AB56",
+    "peruzzi_hypothesis": "incoming-delivery / hand-over sign, by analogy with Mycenaean a-pu-do-si",
+    "montecchi_2010": "possible transaction sign in several contexts, but distribution is mixed and the exact function may not be univocal",
+    "schoep_2002": "rejects direct equivalence with a-pu-do-si on HT9b grounds",
+    "schrijver_2014": "discusses objections and accepts the possibility of a transaction sign, but direction is not secure"
+  },
+  "arithmetic_scenarios": [
+    {
+      "ki_ro": 30,
+      "equation": "100 - 70 = 30",
+      "residual": 0,
+      "status": "exact only under the 30 reading and delivered-goods interpretation"
+    },
+    {
+      "ki_ro": 37,
+      "equation": "100 - 70 = 30; observed KI-RO = 37",
+      "residual": -7,
+      "status": "does not close under the simple shortfall model"
+    }
+  ],
+  "conclusions": {
+    "supports": "conditional transaction-balance / possible shortfall function",
+    "does_not_establish": [
+      "PA3 means delivered",
+      "KI-RO universally means owed",
+      "the KI-RO amount is securely 30"
+    ],
+    "paleographic_status": "requires high-resolution imaging or direct autopsy",
+    "decipherment_status": "not a decipherment"
+  },
+  "source_urls": [
+    "https://www.academia.edu/426326/Note_danalisi_testuale_delle_tavolette_in_lineare_A_di_Haghia_Triada",
+    "https://www.academia.edu/38399897/Fractions_and_food_rations_in_Linear_A",
+    "https://lineara.eu/documents/HT-34/",
+    "https://www.andrewklong.com/ArianaLinearAProject/texts/ht-34/",
+    "https://linear-a.ai/texts/HT34/"
+  ]
+}
