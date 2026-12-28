@@ -319,3 +319,17 @@ The current lineara.eu sign-by-sign layer reports 307 occurrences in the same 26
 Added `src/linear_a_lab/sign_values.py`, a sign-value-neutral scanner, `linear-a-sign-audit` command and full-corpus regression tests. CI now runs this alongside the lexical scanner, checking AB81 count, contexts, support distribution and the 37 KU-RO records. The new machine output is results/ab81-phonetic-value-audit-2026-12-28.json.
 
 The consequence for H-012 is substantial but narrow: the CK roots and morphophonology remain real, and KU-RO's total function remains strong. However, the Kartvelian phonetic match requires AB81=KU, which is not independently secure. The etymology is now explicitly conditional on that sign-value gate.
+
+
+## 2026-12-28 — AB81 one-sign nodules: derived KU labels versus raw source transcription
+
+A further audit of the source record's `transcription` field, separate from `words` and `transliteratedWords`, found a major provenance asymmetry. Of the 152 nodule records labelled exactly `KU`:
+- 150 have an empty source `transcription` field;
+- HTWa1471 has a superscript group listing (AB81 followed by references to other nodule record IDs), not a direct transcription of each referenced object;
+- only HTWd1617 has a nonempty source transcription consisting of the AB81 glyph itself.
+
+Thus the 152 nodule `KU` labels are not 152 independent raw phonetic attestations. Most come from a derived transcription layer. The physical objects may still bear AB81; the empty field means only that the pinned digital source does not supply a nonempty raw transcription for that record.
+
+The contrast with tablets is important: all 37 `KU-RO` records have nonempty source transcriptions, and all 16 standalone single-token `KU` tablet entries do too. HT117a and ZA10a also show AB81 inside longer word sequences. Therefore AB81 does have tablet contexts suitable for phonetic investigation; the nodules' derived one-sign `KU` labels should not be used as decisive phonetic evidence.
+
+Added a source-transcription status cross-tab to `sign_values.py`, regression assertions for 150/1/1 nodule categories, and machine output in `results/ab81-phonetic-value-audit-2026-12-28.json`. This provenance control preserves the distinction between an archaeological sign occurrence and an editor-supplied phonetic label.
