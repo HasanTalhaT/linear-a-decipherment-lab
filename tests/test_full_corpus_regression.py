@@ -61,5 +61,7 @@ def test_pinned_full_corpus_candidate_counts_and_embedded_sequences():
     assert [(item["document"], item["composite_token"]) for item in qa] == [
         ("HT31", "*815-QA-PA3")
     ]
+    assert qa[0]["row"] == ["*815-QA-PA3", "10"]
     kuro_parts = result["forms"]["KU-RO"]["embedded_in_composite_tokens"]
+    assert {item["document"] for item in kuro_parts} == {"HT122b", "HT131b"}
     assert {item["composite_token"] for item in kuro_parts} == {"PO-TO-KU-RO"}
