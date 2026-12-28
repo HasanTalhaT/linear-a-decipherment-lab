@@ -114,3 +114,38 @@ The revised position is more favourable to the internal Kartvelian linguistic de
 - Thomas V. Gamkrelidze and G. I. Machavariani, *The System of Sonants and Ablaut in Kartvelian Languages: A Typology of Common Kartvelian Structure* (Tbilisi, 1965).
 - Marika Butskhrikidze, *The Consonant Phonotactics of Georgian* (LOT 63, Utrecht, 2002), pp.89–91. [Full text](https://pure.mpg.de/rest/items/item_375564/component/file_375563/content).
 - Heinz Fähnrich, *Kartwelisches Etymologisches Wörterbuch* (Brill, 2007), especially pp.222 and 227–228.
+
+
+## 9. The crucial spelling bridge: what KU and KI are claimed to write
+
+A closer reading of the 2015 derivation corrects an overly simple description of the graphemic mapping.
+
+Kvashilava does not say that the Linear A sign KU by itself is the syllabic sonant r-syllabic. His proposed sequence is:
+
+1. A full-grade CK root *ḳer-/*ḳar- enters zero grade as *ḳr- when the appropriate full-grade suffix is added under monovocalism.
+2. The root's *r is syllabic. Kvashilava says its syllabicity occurs at the expense of a reduced, originally non-phonemic vocalic element between *ḳ and *r.
+3. In western Kartvelian varieties, that reduced element can later become a full narrow ə/u/i vowel under phonetic conditions. The paper cites Laz kor-, then kur-, then kir-, and Megrelian equivalents for “bind/tie”.
+4. The suffixal sequence *-w-ej/*-w-aj develops to *-oj.
+5. The written Linear A KU-RO is read by the author as a two-CV representation of this cluster-plus-suffix form: in effect, K + the vocalized/reduced element, then the liquid plus the suffixal vowel. The final j of the reconstructed suffix is not separately represented in the two-sign spelling.
+
+This is a more explicit mechanism than simply saying “KU spells syllabic r”. The author states the proposed bridge at Kvashilava 2015, pp.147–148; his dialectal examples and footnote on r(o)/r(i) appear at pp.144–145.
+
+### 9.1 KI-RO / KI-LO
+
+The parallel KI derivation begins from the CK root family *ḳel-/*ḳal-, with reduced forms *ḳl- and *ḳil-, then adds the zero-grade thematic element and normal-grade *-ej/*-aj suffix. Kvashilava reconstructs *ḳil-w-ej/*ḳil-w-aj and derives *ḳil-oj.
+
+The paper explicitly offers both KI-RO and KI-LO because the Linear A second sign is read as RO by Linear B comparison but LO by Cypriot comparison. If the root's *l is followed by the consonantal *w of the suffix, it is in a C_C environment; the cited Zan sound law *l > *r / C_C can then yield the R variant. If the lateral is retained, the L form is the expected alternative. This is not a free interchange: the choice depends on the sign value and the dialectal sound-law chronology.
+
+The 2021 article gives a more canonical surface notation: Linear A ku-ro is compared with CK *kur-oj; ki-ro/ki-lo with *kir-oj/*kil-oj. It describes the roots as CVS and the suffix as -VS. This is plausibly the vocalized/canonical form of the 2015 syllabic-sonant derivation, rather than an unrelated hypothesis. The exact historical path from *kṛ- to *kur-, and from *ḳl- to *kil-/*kir-, should nevertheless be stated explicitly in a formal model.
+
+### 9.2 What is still unproved
+
+The explicit bridge makes the proposal more coherent, but does not prove it:
+
+- The Linear A values KU and KI are inferred by comparison with Linear B; the script does not independently show whether its K-series neutralizes the Kartvelian ejective/glottalized *ḳ.
+- The first-sign vowels u and i are being interpreted as reflexes of the reduced element associated with a syllabic sonant. The model must predict which environment yields u, i or ə, rather than selecting whichever vowel matches a target.
+- The final sign's RO/LO ambiguity is material. The same value must be fixed for all target forms, or an independently conditioned distribution between R and L must be stated.
+- The reconstructed final *-j is not written in the conventional two-sign forms; the model needs to explain the orthographic treatment of this glide and show that it is not selectively omitted only in the target words.
+- The proposed sequence must predict other Linear A forms containing the same CK clusters and suffixes. At present the model is built mainly around the selected pair.
+
+**Revised conclusion:** the 2015 author actually supplies a plausible linguistic mechanism for the CV spelling of the reduced root, and the 2021 canonical root notation is compatible with a vocalized surface form. This reduces the earlier concern that KU/KI are simply unexplained substitutes for syllabic sonants. The major unresolved work is now to independently validate the sign values, the vowel reflex conditioning, the ejective-neutralization hypothesis, the final-glide orthography, and the R/L distribution across a wider, preferably held-out corpus.
