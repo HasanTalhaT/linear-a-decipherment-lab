@@ -80,3 +80,7 @@ Current lab position: serious testable hypothesis; Semitic identification provis
 - [KI-RO deficit/missing-personnel and headcount test](docs/KI-RO_DEFICIT_CONTEXT_AUDIT_2026-12-28.md)
 - [HT123 competing KI-RO accounting models](docs/HT123_COMPETING_KI-RO_MODELS_2026-12-28.md)
 - [HT123 exact scenario results](results/ht123-competing-models-2026-12-28.json)
+
+- [KU-RO Semitic and Common Kartvelian comparison audit](docs/KU-RO_SEMITIC_AND_KARTVELIAN_AUDIT_2026-12-28.md)
+- [Comparative anchor frequencies, full Kartvelian claim set](results/comparative-anchor-frequencies-2026-12-28.json)
+- Reproduce the exact-string scan: `linear-a-lexical-audit --source data/raw/LinearAInscriptions.js --output results/comparative-anchor-frequencies.json`
