@@ -83,3 +83,16 @@ The Semitic/Tinitic proposal is a serious, testable research hypothesis with pub
 7. Compare Akkadian, Amorite, Ugaritic, Hebrew, Aramaic and other branches separately before assigning Central Semitic status.
 8. Re-audit *301 position by position against SigLA, facsimiles and primary editions.
 9. Pre-register predictions for unseen inscriptions and publish the predictions before decoding them.
+
+
+## 2026-12-28 — Direct source re-read and ending-distribution audit
+
+Re-fetched the exact Kaphtor translations.json blob (9d4d94181d9bbc94215bc0c278cd289d100e08bd) through the GitHub source API and reran transliteration-only counts in a fresh pass. Results: 716 document records, 2,208 token records, 1,054 normalized comparison forms, 732 strict syllabic-candidate tokens and 508 strict unique forms. The earlier baseline recorded 1,052 normalized forms. Since the source SHA is unchanged, this two-form discrepancy is a normalization/reimplementation discrepancy; it is explicitly unresolved rather than silently overwritten.
+
+A301 was reproduced exactly: 271 tokens, 239 standalone and 32 embedded; 234 standalone tokens occur on nodules. The support-conditioned distribution remains strong in this subset, but no phonetic value is inferred from that distribution.
+
+Strict ending frequencies: -RO 65 tokens/55 documents/17 preceding strings; -TE 35/34/24; -NA 35/33/29; -TI 33/26/28; -RE 32/27/22. These are word-final syllable counts, not suffix counts.
+
+The only exact preceding string shared by -TE and -TI in this sample is TA-NA: TA-NA-TE occurs once at ZA10a; TA-NA-TI occurs four times on Haghia Triada tablets (HT7a, HT10b, HT49a, HT98a). The December Ya Diktu preprint interprets these as Tanat/Tanati, a proposed divine-name variant, and compares Linear B ta-na-to. This makes the pair a high-priority onomastic test, not evidence yet for productive general suffixes.
+
+The site distributions differ: -TE is spread over 16 site labels; -TI is concentrated at Haghia Triada (19 of 33 tokens) and Knossos (5 of 33). Site, genre and scribal hand must be controlled. Contexts and exact record IDs are preserved in docs/MORPHOLOGY_ENDING_AUDIT_2026-12-28.md and results/morphology-ending-audit-2026-12-28.json.
