@@ -346,6 +346,61 @@
         ]
       },
       "interpretation": "The absence of exact TE tokens is reproduced, but does not mean TE never occurs as part of a word on those tablets. KI-RO co-occurs with SA-RA2 on HT30 and HT34, and with KU-RO on HT88/94b/117a/123a/123b. This is compatible with an administrative opposition/shortfall function but does not establish the meanings of all headings."
+    },
+    "personnel_roster_test": {
+      "method": "For each KI-RO heading, count consecutive/simple intervening rows containing one alphabetic multi-sign label followed by the integer 1, up to the next KU-RO row; compare count with KU-RO numeral. This is descriptive, not a translation algorithm.",
+      "exact_matches": [
+        {
+          "document": "HT88",
+          "scribe": "HT Scribe 7",
+          "entries": [
+            "KU-PA3-PA3",
+            "KA-JU",
+            "KU-PA3-NU",
+            "PA-JA-RE",
+            "SA-MA-RO",
+            "DA-TA-RE"
+          ],
+          "entry_count": 6,
+          "KU_RO_total": 6,
+          "exact": true
+        },
+        {
+          "document": "HT94b",
+          "scribe": "HT Scribe 9",
+          "entries": [
+            "TU-MA",
+            "PA-TA-NE",
+            "DE-DI",
+            "KE-KI-RU",
+            "SA-RU"
+          ],
+          "entry_count": 5,
+          "KU_RO_total": 5,
+          "exact": true
+        },
+        {
+          "document": "HT117a",
+          "scribe": "HT Scribe 9",
+          "KI_RO_header": "MA-KA-RI-TE KI-RO U-MI-NA-SI",
+          "entries": [
+            "U-SU",
+            "MI-TU",
+            "KU-RA-MU",
+            "MA-RU",
+            "KU-PA3-NU",
+            "TU-JU-MA",
+            "U-DI-MI",
+            "MI-RU-TA-RA-RE",
+            "TE-JA-RE",
+            "NA-DA-RE"
+          ],
+          "entry_count": 10,
+          "KU_RO_total": 10,
+          "exact": true
+        }
+      ],
+      "conclusion": "Three separate Haghia Triada tablets have a KI-RO heading followed by one-unit name entries whose count equals the closing KU-RO total. This independently supports a roster/list function and is compatible with Uchitel's missing-personnel/deficit hypothesis. It does not prove the literal meaning 'missing', 'owed' or any Semitic etymology."
     }
   },
   "conclusion": {
