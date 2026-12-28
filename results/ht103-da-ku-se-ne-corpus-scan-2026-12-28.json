@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "source": {
+    "commit": "43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a",
+    "sha256": "4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c"
+  },
+  "analysis_field": "transliteratedWords",
+  "query": "DA-KU-SE-NE plus DA-KU- family",
+  "summary": {
+    "document_records": 1721,
+    "exact_DA_KU_SE_NE_tokens": 2,
+    "exact_DA_KU_SE_NE_documents": [
+      "HT103"
+    ],
+    "composite_DA_KU_SE_NE_tokens": 1,
+    "composite_documents": [
+      "HT104"
+    ],
+    "DA_KU_family_token_count": 4,
+    "DA_KU_family_documents": [
+      "HT103",
+      "HT104"
+    ]
+  },
+  "exact": [
+    {
+      "document": "HT103",
+      "site": "Haghia Triada",
+      "token": "DA-KU-SE-NE",
+      "index": 7,
+      "row": [
+        "DA-KU-SE-NE",
+        "6",
+        "¹⁄₂"
+      ],
+      "previous": [
+        "PA3",
+        "\n"
+      ],
+      "next": [
+        "6",
+        "¹⁄₂"
+      ]
+    },
+    {
+      "document": "HT103",
+      "site": "Haghia Triada",
+      "token": "DA-KU-SE-NE",
+      "index": 17,
+      "row": [
+        "DA-KU-SE-NE",
+        "1"
+      ],
+      "previous": [
+        "1",
+        "\n"
+      ],
+      "next": [
+        "1",
+        "\n"
+      ]
+    }
+  ],
+  "composite": [
+    {
+      "document": "HT104",
+      "site": "Haghia Triada",
+      "token": "DA-KU-SE-NE-TI",
+      "index": 5,
+      "row": [
+        "DA-KU-SE-NE-TI",
+        "45",
+        "¹⁄₂"
+      ],
+      "previous": [
+        "𐄁",
+        "\n"
+      ],
+      "next": [
+        "45",
+        "¹⁄₂"
+      ]
+    }
+  ],
+  "family": [
+    {
+      "document": "HT103",
+      "site": "Haghia Triada",
+      "token": "DA-KU-SE-NE",
+      "index": 7,
+      "row": [
+        "DA-KU-SE-NE",
+        "6",
+        "¹⁄₂"
+      ],
+      "previous": [
+        "PA3",
+        "\n"
+      ],
+      "next": [
+        "6",
+        "¹⁄₂"
+      ]
+    },
+    {
+      "document": "HT103",
+      "site": "Haghia Triada",
+      "token": "DA-KU-NA",
+      "index": 14,
+      "row": [
+        "DA-KU-NA",
+        "1"
+      ],
+      "previous": [
+        "13",
+        "\n"
+      ],
+      "next": [
+        "1",
+        "\n"
+      ]
+    },
+    {
+      "document": "HT103",
+      "site": "Haghia Triada",
+      "token": "DA-KU-SE-NE",
+      "index": 17,
+      "row": [
+        "DA-KU-SE-NE",
+        "1"
+      ],
+      "previous": [
+        "1",
+        "\n"
+      ],
+      "next": [
+        "1",
+        "\n"
+      ]
+    },
+    {
+      "document": "HT104",
+      "site": "Haghia Triada",
+      "token": "DA-KU-SE-NE-TI",
+      "index": 5,
+      "row": [
+        "DA-KU-SE-NE-TI",
+        "45",
+        "¹⁄₂"
+      ],
+      "previous": [
+        "𐄁",
+        "\n"
+      ],
+      "next": [
+        "45",
+        "¹⁄₂"
+      ]
+    }
+  ],
+  "limitations": [
+    "Transliteration string scan only; not an epigraphic sign-level segmentation.",
+    "Repeated forms may be personal names, labels, or lexical items; no semantic class assigned."
+  ]
+}
