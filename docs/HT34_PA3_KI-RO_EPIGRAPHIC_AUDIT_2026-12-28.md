@@ -107,3 +107,6 @@ HT 34.6 is compatible with "70 delivered, 30 outstanding", but the key premises 
 
 
 Related sign-function control: [PA₃/AB56 context audit](PA3_AB56_CONTEXT_AUDIT_2026-12-28.md) and [machine-readable context matrix](../results/pa3-ab56-context-audit-2026-12-28.json).
+
+
+Full-corpus PA₃ token distribution and segmentation controls: [PA₃/AB56 full-corpus scan](PA3_AB56_FULL_CORPUS_SCAN_2026-12-28.md) and [machine-readable scan](../results/pa3-ab56-full-corpus-scan-2026-12-28.json).
