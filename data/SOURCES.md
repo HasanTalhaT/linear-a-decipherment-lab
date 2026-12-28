@@ -78,3 +78,12 @@ Third-party transcriptions, photographs, drawings and databases retain their own
 - lineara.eu, [HT 118 object-level transcription](https://lineara.eu/documents/HT-118/) and [walkthrough](https://lineara.eu/walkthrough/HT-118/): last sign is KI before 15, with a damage marker; not a full written KI-RO.
 - Ariana Linear A Project, [HT 118 transcription](https://www.andrewklong.com/ArianaLinearAProject/texts/ht-118/): same final sequence KU-RO 30, KI 15. Contrasts with Palmer's 1995 interpretation and with the current Plasma lexicon's proposed abbreviation.
 - Plasma/Ya Diktu, [HT 118 page](https://linear-a.ai/texts/HT118/): labels written token KI; gloss “owed(?)” and “abbreviation of KI-RO” are Candidate, not a confirmed word reading.
+
+## Single KI sign and abbreviation proposals
+
+- Barbara Montecchi, “Note d'analisi testuale delle tavolette in lineare A di Haghia Triada,” *Annuario della Scuola Archeologica di Atene e delle Missioni Italiane in Oriente* 86 (2008; printed 2010), 313–326. Bibliographic entry: https://linear-a.ai/bibliography/?w=src_258
+- PAITO Project, HT 118 analysis: distinguishes a context-specific KI = KI-RO abbreviation in the pig-account from other KI roster uses: https://www.paitoproject.it/tavolette/
+- Ariana Project, HT 118 transcription and bibliography of the abbreviation proposal (Raison & Pope 1978, pp.147–148): https://www.andrewklong.com/ArianaLinearAProject/texts/ht-118/
+- Linear A Lexicon, KI entry: written sign KI, proposed owed/abbreviation function is Candidate: https://linear-a.ai/lexicon/KI/
+- Linear A Lexicon, KI sign page (conventional AB67 sign identification): https://linear-a.ai/signs/KI/
+- Schürr, “Linear A KI.KI.RA.JA,” *Kadmos* 15 (1976), 31–39; alternative analysis is cited in the HT 94 accounting study.
