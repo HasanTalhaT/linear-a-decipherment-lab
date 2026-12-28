@@ -21,10 +21,10 @@ LOSS_MARK = chr(0x1076B)
 
 def _row_bounds(labels: list[str], index: int) -> tuple[int, int]:
     start = index
-    while start > 0 and labels[start - 1] != "\\n":
+    while start > 0 and labels[start - 1] != "\n":
         start -= 1
     end = index + 1
-    while end < len(labels) and labels[end] != "\\n":
+    while end < len(labels) and labels[end] != "\n":
         end += 1
     return start, end
 
@@ -69,11 +69,11 @@ def audit_ab81(docs: dict[str, dict]) -> dict[str, Any]:
             row_start, row_end = _row_bounds(labels, index)
             previous = [
                 labels[pos] for pos in range(max(0, index - 12), index)
-                if labels[pos] != "\\n"
+                if labels[pos] != "\n"
             ][-3:]
             following = []
             for pos in range(index + 1, min(len(labels), index + 13)):
-                if labels[pos] == "\\n":
+                if labels[pos] == "\n":
                     continue
                 following.append(labels[pos])
                 if len(following) == 3:
@@ -194,7 +194,7 @@ def main(argv: list[str] | None = None) -> int:
         result = audit_source(args.source.read_bytes())
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(
-            json.dumps(result, ensure_ascii=False, indent=2) + "\\n",
+            json.dumps(result, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8",
         )
     except (OSError, ValueError, KeyError) as exc:
