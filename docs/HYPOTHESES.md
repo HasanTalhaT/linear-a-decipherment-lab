@@ -77,6 +77,8 @@ Tom di Mino's December 2026 preprint proposes that Linear A records an archaic C
 
 **Paleographic correction:** the Kaphtor transliteration field lists HT 49a as TA-NA-TI without an underdot. Its own epigraphic note citing GORILA I 93 gives the form as ]TẠ-NA-TI, with the first sign underdotted. Therefore HT 49a must not be counted as a fully secure instance in a strict reading sample. This demonstrates that the machine-readable `linear_a` field is not always a fully diplomatic transcription.
 
+**Additional Aegean comparison for A-TA-NA-TE:** ZA 10a also records A-TA-NA-TE as a separate entry beside TA-NA-TE. Linear B has the unique form A-TA-NA-PO-TI-NI-JA. Gulizio, Pluta and Palaima argue that A-TA-NA is most likely a genitive toponym referring to Athens, yielding "Mistress of Athens", rather than necessarily the goddess Athena. This is not a decipherment of A-TA-NA-TE, but it shows that the Aegean sequence A-TA-NA has a plausible place-name/cult-title comparison independent of the proposed Semitic root √y-t-n. The Linear B form is not a secure equation and the two writing systems need not encode identical phonetic values. See docs/ONOMASTIC_CASE_TA-NA.md.
+
 **Competing explanations:**
 1. an Aegean/Pre-Greek personal name continued or adapted into Linear B as TA-NA-TO;
 2. a Semitic or contact-derived theonym/person-name related to later TNT;
