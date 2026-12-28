@@ -104,3 +104,6 @@ HT 34.6 is compatible with "70 delivered, 30 outstanding", but the key premises 
 - [lineara.eu HT 34 source comparison](https://lineara.eu/documents/HT-34/).
 - [Ariana Project HT 34 transcription](https://www.andrewklong.com/ArianaLinearAProject/texts/ht-34/).
 - [Linear A Lexicon HT 34](https://linear-a.ai/texts/HT34/); this page adopts the GORILA-style 30⟦7⟧ reading.
+
+
+Related sign-function control: [PA₃/AB56 context audit](PA3_AB56_CONTEXT_AUDIT_2026-12-28.md) and [machine-readable context matrix](../results/pa3-ab56-context-audit-2026-12-28.json).
