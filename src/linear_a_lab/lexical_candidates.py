@@ -32,6 +32,8 @@ def audit_candidate_tokens(docs: dict[str, dict]) -> dict[str, Any]:
     result: dict[str, Any] = {}
     for form in CANDIDATE_FORMS:
         occurrences = []
+        embedded_occurrences = []
+        target_parts = form.split("-")
         for doc_id, doc in docs.items():
             labels = [normalize_label(token) for token in doc["transliteratedWords"]]
             for index, label in enumerate(labels):
@@ -72,12 +74,57 @@ def audit_candidate_tokens(docs: dict[str, dict]) -> dict[str, Any]:
                     "following_tokens": following,
                 })
 
+            for index, label in enumerate(labels):
+                if label == form:
+                    continue
+                parts = label.split("-")
+                if len(parts) < len(target_parts):
+                    continue
+                if not any(
+                    parts[start:start + len(target_parts)] == target_parts
+                    for start in range(len(parts) - len(target_parts) + 1)
+                ):
+                    continue
+                row_start = index
+                while row_start > 0 and labels[row_start - 1] != "\\n":
+                    row_start -= 1
+                row_end = index + 1
+                while row_end < len(labels) and labels[row_end] != "\\n":
+                    row_end += 1
+                previous = []
+                for pos in range(index - 1, -1, -1):
+                    if labels[pos] != "\\n":
+                        previous.append(labels[pos])
+                        if len(previous) == 3:
+                            break
+                following = []
+                for pos in range(index + 1, len(labels)):
+                    if labels[pos] != "\\n":
+                        following.append(labels[pos])
+                        if len(following) == 3:
+                            break
+                embedded_occurrences.append({
+                    "document": doc_id,
+                    "object": object_id(doc_id),
+                    "site": doc.get("site"),
+                    "support": doc.get("support"),
+                    "scribe": doc.get("scribe"),
+                    "token_index": index,
+                    "composite_token": label,
+                    "row": labels[row_start:row_end],
+                    "previous_tokens": list(reversed(previous)),
+                    "following_tokens": following,
+                })
+
         result[form] = {
             "token_occurrences": len(occurrences),
             "document_records": len({item["document"] for item in occurrences}),
             "physical_objects_after_face_join": len({item["object"] for item in occurrences}),
             "sites": dict(Counter(item["site"] for item in occurrences)),
             "occurrences": occurrences,
+            "embedded_component_occurrences": len(embedded_occurrences),
+            "embedded_documents": len({item["document"] for item in embedded_occurrences}),
+            "embedded_in_composite_tokens": embedded_occurrences,
         }
 
     return {
