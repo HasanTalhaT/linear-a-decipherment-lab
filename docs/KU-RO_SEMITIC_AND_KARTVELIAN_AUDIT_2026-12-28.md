@@ -37,7 +37,7 @@ Gia Kvashilava presents a more developed comparison than a one-word resemblance.
 
 The proposed suffix is `*-oj`. The author invokes the Kartvelian “principle of monovocalism”: adding a suffixal morpheme triggers a reduced/zero grade in the root, producing the surface forms. The 2021 *Pro Georgia* article (vol. 31, pp. 83–100) repeats and expands the proposal. It reads `PO-TO-KU-RO` as a compound of `*pot-oj` (“wide/general”) plus `*kur-oj` (“gather/add”), hence “general/grand total”.
 
-The 2021 article then extends the proposal to personal names, toponyms and vessel labels: `MA-KA-RI-TE` as Macris/Euboea or a Colchian person; `PA-I-TO` as Phaistos; `KU-KU-DA-RA` as a Colchian person; and `KA-TI`, `KA-DI`, `QA-PA3` as vessel names. This broader ambition is important: it makes the hypothesis testable against more than two mathematical labels.
+The 2021 article then extends the proposal to personal names, toponyms and vessel labels: `MA-KA-RI-TE` as Macris/Euboea or a Colchian person; `PA-I-TO` as Phaistos; `KU-KU-DA-RA` as a Colchian person; and `KA-TI`, `KA-DI`, `QA-PA3` as vessel names. In its HT31 discussion it explicitly places `QA-PA3` over a vessel ideogram; our digital transcription records that sequence as part of the composite token `*815-QA-PA3`, not as a separate token. This broader ambition is important: it makes the hypothesis testable against more than two mathematical labels.
 
 The proposal deserves to be tested on its actual claims, not waved away as a superficial `KU-RO` lookalike. But its claimed decipherment is not independently validated merely because the comparison appears in more than one publication by the same author. The 2015 and 2021 treatments are related iterations of one research programme, not independent replications by separate teams.
 
@@ -55,11 +55,11 @@ The exact-string scan in `results/comparative-anchor-frequencies-2026-12-28.json
 | `MA-KA-RI-TE` | 2 | 2 | 2 | HT87 and HT117a; HT117a places it in a line with `KI-RO` and `U-MI-NA-SI` |
 | `KA-TI` | 1 | 1 | 1 | HT63, followed by 1 |
 | `KA-DI` | 2 | 2 | 2 | ZA4a and ZA15b; the latter also has wine (`VIN`) in the row |
-| `QA-PA3` | 0 | 0 | 0 | No exact normalized token in this snapshot |
+| `QA-PA3` | 0 standalone | 0 | 0 | One embedded occurrence in the composite `*815-QA-PA3` on HT31, above a vessel ideogram; this matches the location discussed in Kvashilava's 2021 article |
 | `A-JA` | 3 | 3 | 3 | MA4b, PEZc4 and SYZa2; readings and contexts differ |
 | `KU-TA` | 1 | 1 | 1 | HT115b |
 
-The “joined objects” number removes simple face suffixes such as `a`/`b`; it does not solve every object-identification problem. The scan is a transcription count, not a facsimile re-edition.
+The “joined objects” number removes simple face suffixes such as `a`/`b`; it does not solve every object-identification problem. The scan is a transcription count, not a facsimile re-edition. It also separates standalone tokens from syllabic strings embedded inside composite labels: `KU-RO` occurs as the final component of `PO-TO-KU-RO` twice; `KI-RO` occurs inside `A-KI-RO` once; `QA-PA3` occurs inside `*815-QA-PA3` once on HT31. The latter is especially important because Kvashilava's 2021 article identifies the sequence on HT31 above a vessel ideogram. The exact standalone count is zero, but the sign-sequence is present as a component.
 
 Three points follow.
 
@@ -67,7 +67,7 @@ Three points follow.
 
 **Second**, several forms Kvashilava identifies as names or labels occur in administrative rows with numerals. That is not fatal to a toponymic or anthroponymic reading, but the interpretation needs a clear account of how a place name or ethnonym functions in that row. The context must independently support the proposed referent.
 
-**Third**, `QA-PA3` is absent as an exact normalized string in this pinned export. That may reflect an alternative transcription, ligature, restoration or a difference between the author's edition and the current export. Until reconciled sign-by-sign, it cannot count as a confirmed corpus match.
+**Third**, the `QA-PA3` claim is not absent from the object. It is not an independent token in the export; rather, the syllabic sequence is embedded in `*815-QA-PA3` on HT31, where the sign group is written above a vessel ideogram. This gives the author's vessel-name interpretation a real epigraphic context, but the segmentation between the logogram and the syllabic sequence still requires inspection of the facsimile.
 
 ### Related strings that should not be retrofitted into the Kartvelian proof
 
@@ -142,3 +142,17 @@ The most important outcome of this audit is methodological: the language family 
 - Gia Kvashilava, “On the Decipherment of the Linear A Words Ku-Ro and Ki-Ro in the Common Kartvelian Language,” *Proceedings of the 2nd International Conference on Social Sciences in the 21st Century* (2020). [Conference abstract](https://www.ics21.org/abstract-of-2nd-round/12-611/).
 - Robert Bender, “Chance CVC Correspondences in Unrelated Languages,” *Language* 45 (1969), 519–531, cited and discussed by Duhoux.
 - Pinned Linear A transcription source: [mwenge/lineara.xyz, commit 43fe7cf](https://github.com/mwenge/lineara.xyz/tree/43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a).
+
+
+## 9. Standalone words versus embedded sign sequences
+
+The frequency scanner now reports embedded component strings separately. This prevents a mistaken zero-count claim where an author's proposed sequence is present as part of a larger token:
+
+- `KU-RO`: 37 standalone occurrences, plus two as the final component of `PO-TO-KU-RO` (HT122b, HT131b).
+- `KI-RO`: 16 standalone occurrences, plus one inside `A-KI-RO` (ARKH4b).
+- `QA-PA3`: zero standalone occurrences, but one as the final component of `*815-QA-PA3` (HT31).
+- `A-JA`: three standalone occurrences, plus two composite occurrences (`RE-A-JA` on KH97a and a longer composite on KNZf13).
+- `KU-TA`: one standalone occurrence, plus one inside `I-KU-TA` (HT35).
+- `SA-RA2`: 20 standalone occurrences, plus one inside `A-SA-RA2` (HT89).
+
+The HT31 result matters particularly: Kvashilava (2021, pp.94–95) reads the syllabic sequence `QA-PA3` on HT31 above a vessel ideogram. The digital transcription attaches it to the preceding logogram as `*815-QA-PA3`. The appropriate conclusion is not “the word is absent”; it is “the sequence occurs as a component of a composite token, and the segmentation should be checked against the facsimile”. 
