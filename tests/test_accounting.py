@@ -94,3 +94,39 @@ def test_visible_number_followed_by_terminal_break_is_reported_separately():
     assert {row["document"] for row in positions} == {"HT123+124a", "HT123+124b"}
     assert {row["visible_quantity"] for row in positions} == {5, 6}
     assert "HT118" not in {row["document"] for row in positions}
+
+
+def test_single_ki_usage_audit_distinguishes_direct_intervening_and_non_numeric_contexts():
+    from linear_a_lab.accounting import audit_single_ki_usage
+
+    ki = chr(0x10638)
+    extra_sign = chr(0x10600)
+    docs = {
+        "D1": {
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "transliteratedWords": ["KI", "3", "\\n", "KI-RO", "5", "\\n"],
+            "words": [ki, _aegean_integer(3), "\\n", ki + chr(0x10601), _aegean_integer(5), "\\n"],
+        },
+        "D2": {
+            "site": "Khania",
+            "support": "Tablet",
+            "transliteratedWords": ["KI", "*334", "4", "\\n"],
+            "words": [ki, extra_sign, _aegean_integer(4), "\\n"],
+        },
+        "D3": {
+            "site": "Zakros",
+            "support": "Clay vessel",
+            "transliteratedWords": ["KI", "\\n"],
+            "words": [ki, "\\n"],
+        },
+    }
+    result = audit_single_ki_usage(docs)
+    assert result["single_KI_occurrences"] == 3
+    assert result["counts_by_context"] == {
+        "immediate_quantity": 1,
+        "quantity_after_intervening_sign": 1,
+        "no_quantity_in_same_row": 1,
+    }
+    first = next(row for row in result["occurrences"] if row["document"] == "D1")
+    assert first["record_also_contains_full_KI_RO"] is True
