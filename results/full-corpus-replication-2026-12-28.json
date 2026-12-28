@@ -1,0 +1,486 @@
+{
+  "audit_id": "LA-LAB-FULL-CORPUS-M2-A301-2026-12-28-001",
+  "date": "2026-12-28",
+  "source": {
+    "repository": "mwenge/lineara.xyz",
+    "path": "LinearAInscriptions.js",
+    "commit": "43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a",
+    "sha256": "4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c",
+    "git_blob_sha": "ef41c58802a3135f295072ba60fc0df39450a10c",
+    "bytes": 1519917,
+    "licence_note": "Upstream source is not copied into this repository; download the pinned version independently."
+  },
+  "corpus": {
+    "map_pairs": 1722,
+    "document_records_after_last_key_wins": 1721,
+    "duplicate_keys": [
+      {
+        "id": "KH101",
+        "policy": "last entry wins, matching JavaScript Map semantics"
+      }
+    ],
+    "alignment_mismatches": 1,
+    "review_exclusions": 10,
+    "unflagged_multisign_types": 599,
+    "unflagged_multisign_occurrences": 877,
+    "flagged_types": 386,
+    "flagged_occurrences": 430
+  },
+  "morphology_method": {
+    "test": "M2 length x vowel-group fixed-margin hypergeometric ending test",
+    "type_unit": "unique transliteration types, not token occurrences",
+    "strata": "word length x conventional vowel group of non-initial sign positions",
+    "test_statistic": "word-final label count; exact hypergeometric distributions convolved across strata",
+    "correction": "Holm within each model/scope, over all tested sign labels",
+    "limits": [
+      "Conventional Linear B-derived vowel groups are assumptions, not recovered Linear A phonology.",
+      "Type exchangeability does not control all lexical, genre, site or scribal dependencies.",
+      "Multiple scope/model selection is not globally corrected.",
+      "A significant edge distribution does not prove a morpheme, function, meaning or language family."
+    ]
+  },
+  "m2_scopes": {
+    "all": {
+      "types": 599,
+      "tested_signs": 108,
+      "selected": {
+        "JA": {
+          "observed": 29,
+          "expected": 19.862750515181492,
+          "p": 0.0005819365232518758,
+          "holm_p": 0.06284914451120258
+        },
+        "TI": {
+          "observed": 30,
+          "expected": 20.946120616921466,
+          "p": 0.0011797801951362026,
+          "holm_p": 0.12623648087957368
+        },
+        "TE": {
+          "observed": 32,
+          "expected": 27.280328680328683,
+          "p": 0.055837228990905735,
+          "holm_p": 1
+        },
+        "NA": {
+          "observed": 31,
+          "expected": 23.212888794695445,
+          "p": 0.015378022378154188,
+          "holm_p": 1
+        },
+        "RO": {
+          "observed": 17,
+          "expected": 15.571428571428573,
+          "p": 0.1988795518207283,
+          "holm_p": 1
+        },
+        "ME": {
+          "observed": 8,
+          "expected": 6.8885555885555885,
+          "p": 0.33233049962502015,
+          "holm_p": 1
+        }
+      }
+    },
+    "tablets": {
+      "types": 437,
+      "tested_signs": 101,
+      "selected": {
+        "JA": {
+          "observed": 19,
+          "expected": 12.025776602775942,
+          "p": 0.0011045592027608287,
+          "holm_p": 0.1115604794788437
+        },
+        "TI": {
+          "observed": 20,
+          "expected": 15.178745644599303,
+          "p": 0.027633390993015657,
+          "holm_p": 1
+        },
+        "TE": {
+          "observed": 20,
+          "expected": 15.52121212121212,
+          "p": 0.027792488909175822,
+          "holm_p": 1
+        },
+        "NA": {
+          "observed": 26,
+          "expected": 17.784453466779972,
+          "p": 0.0029013386094152247,
+          "holm_p": 0.2901338609415225
+        }
+      }
+    },
+    "tablets_without_HT104": {
+      "types": 433,
+      "tested_signs": 101,
+      "selected": {
+        "JA": {
+          "observed": 19,
+          "expected": 12.050802139037433,
+          "p": 0.0011550956301656196,
+          "holm_p": 0.11666465864672758
+        },
+        "TI": {
+          "observed": 17,
+          "expected": 13.959824231010671,
+          "p": 0.1135081252129635,
+          "holm_p": 1
+        },
+        "TE": {
+          "observed": 20,
+          "expected": 15.849417249417248,
+          "p": 0.03860478888677465,
+          "holm_p": 1
+        },
+        "NA": {
+          "observed": 26,
+          "expected": 17.83092946269417,
+          "p": 0.0030625499508720525,
+          "holm_p": 0.3062549950872052
+        }
+      }
+    },
+    "Haghia_Triada": {
+      "types": 327,
+      "tested_signs": 92,
+      "selected": {
+        "JA": {
+          "observed": 19,
+          "expected": 13.785714285714286,
+          "p": 0.010352809747330745,
+          "holm_p": 0.9524584967544285
+        },
+        "TI": {
+          "observed": 16,
+          "expected": 12.454761904761906,
+          "p": 0.04696277805557366,
+          "holm_p": 1
+        },
+        "TE": {
+          "observed": 7,
+          "expected": 5.251461988304094,
+          "p": 0.18447406682700798,
+          "holm_p": 1
+        },
+        "NA": {
+          "observed": 19,
+          "expected": 13.596153846153847,
+          "p": 0.017938313366595956,
+          "holm_p": 1
+        }
+      }
+    },
+    "non_Haghia_Triada": {
+      "types": 288,
+      "tested_signs": 85,
+      "selected": {
+        "JA": {
+          "observed": 10,
+          "expected": 7.189124965054515,
+          "p": 0.08382715180126613,
+          "holm_p": 1
+        },
+        "TI": {
+          "observed": 14,
+          "expected": 9.11323877068558,
+          "p": 0.017280440377512522,
+          "holm_p": 1
+        },
+        "TE": {
+          "observed": 25,
+          "expected": 23.125753573121994,
+          "p": 0.25923566135781884,
+          "holm_p": 1
+        },
+        "NA": {
+          "observed": 12,
+          "expected": 10.648715276895315,
+          "p": 0.35475851485457277,
+          "holm_p": 1
+        }
+      }
+    },
+    "Haghia_Triada_tablets": {
+      "types": 299,
+      "tested_signs": 89,
+      "selected": {
+        "JA": {
+          "observed": 16,
+          "expected": 11.312299465240642,
+          "p": 0.0131597178865362,
+          "holm_p": 1
+        },
+        "TI": {
+          "observed": 15,
+          "expected": 12.064127764127765,
+          "p": 0.08003171833411808,
+          "holm_p": 1
+        },
+        "TE": {
+          "observed": 7,
+          "expected": 5.28,
+          "p": 0.1882988764803384,
+          "holm_p": 1
+        },
+        "NA": {
+          "observed": 18,
+          "expected": 12.171657754010695,
+          "p": 0.008336142777133643,
+          "holm_p": 0.7419167071648942
+        }
+      }
+    },
+    "non_Haghia_Triada_tablets": {
+      "types": 150,
+      "tested_signs": 74,
+      "selected": {
+        "JA": {
+          "observed": 3,
+          "expected": 1.5976190476190475,
+          "p": 0.18194430713461857,
+          "holm_p": 1
+        },
+        "TI": {
+          "observed": 5,
+          "expected": 3.791111111111111,
+          "p": 0.2931020838169779,
+          "holm_p": 1
+        },
+        "TE": {
+          "observed": 13,
+          "expected": 11.433333333333334,
+          "p": 0.2338709518895279,
+          "holm_p": 1
+        },
+        "NA": {
+          "observed": 8,
+          "expected": 5.671755368814193,
+          "p": 0.13072786181650747,
+          "holm_p": 1
+        }
+      }
+    },
+    "stone_and_clay_vessels": {
+      "types": 73,
+      "tested_signs": 50,
+      "selected": {
+        "JA": {
+          "observed": 5,
+          "expected": 2.9149069884364005,
+          "p": 0.08141219394416326,
+          "holm_p": 1
+        },
+        "TI": {
+          "observed": 4,
+          "expected": 2.575,
+          "p": 0.13801136363636363,
+          "holm_p": 1
+        },
+        "TE": {
+          "observed": 7,
+          "expected": 7.1,
+          "p": 0.7095238095238094,
+          "holm_p": 1
+        },
+        "NA": {
+          "observed": 3,
+          "expected": 3.9879336349924586,
+          "p": 0.8310003145643284,
+          "holm_p": 1
+        }
+      }
+    },
+    "nodules": {
+      "types": 12,
+      "tested_signs": 22,
+      "interpretation": "Too small for useful morphological inference; exploratory only."
+    }
+  },
+  "affix_pair_audit": {
+    "unique_unflagged_types": 599,
+    "total_candidate_suffix_pairs_width_1_or_2": 59,
+    "counts": {
+      "TI": 3,
+      "TE": 2,
+      "JA": 5,
+      "ME": 1,
+      "NA": 2,
+      "RO": 2
+    },
+    "TI_pairs": [
+      {
+        "base": "DA-KU-SE-NE",
+        "extended": "DA-KU-SE-NE-TI",
+        "base_docs": [
+          "HT103"
+        ],
+        "extended_docs": [
+          "HT104"
+        ],
+        "same_objects": [],
+        "same_scribes": []
+      },
+      {
+        "base": "JA-KU",
+        "extended": "JA-KU-TI",
+        "base_docs": [
+          "MA2b"
+        ],
+        "extended_docs": [
+          "KN1a"
+        ],
+        "same_objects": [],
+        "same_scribes": []
+      },
+      {
+        "base": "RI-RU-MA",
+        "extended": "RI-RU-MA-TI",
+        "base_docs": [
+          "HT118"
+        ],
+        "extended_docs": [
+          "PH(?)31b"
+        ],
+        "same_objects": [],
+        "same_scribes": []
+      }
+    ],
+    "TE_pairs": [
+      {
+        "base": "I-JA",
+        "extended": "I-JA-TE",
+        "base_docs": [
+          "CR(?)Zf1"
+        ],
+        "extended_docs": [
+          "PHZb4"
+        ],
+        "same_objects": [],
+        "same_scribes": []
+      },
+      {
+        "base": "SI-RU",
+        "extended": "SI-RU-TE",
+        "base_docs": [
+          "HT55a"
+        ],
+        "extended_docs": [
+          "IOZa2",
+          "KOZa1",
+          "SYZa3",
+          "VRYZa1"
+        ],
+        "same_objects": [],
+        "same_scribes": []
+      }
+    ],
+    "interpretation": "Candidate string pairs only; no productive suffix paradigm established."
+  },
+  "a301": {
+    "total": {
+      "tokens": 288,
+      "documents": 288,
+      "objects": 288
+    },
+    "standalone": {
+      "tokens": 238,
+      "documents": 238,
+      "objects": 238,
+      "by_support": {
+        "Nodule": 231,
+        "Tablet": 6,
+        "Sealing": 1
+      }
+    },
+    "embedded": {
+      "tokens": 50,
+      "documents": 50,
+      "objects": 50,
+      "by_support": {
+        "Stone vessel": 17,
+        "Roundel": 11,
+        "Tablet": 10,
+        "Nodule": 5,
+        "Clay vessel": 3,
+        "Stone object": 2,
+        "Metal object": 1,
+        "Inked inscription": 1
+      },
+      "by_position": {
+        "medial": 38,
+        "initial": 6,
+        "final": 6
+      }
+    },
+    "quality": {
+      "tokens_with_raw_loss_marker": 13,
+      "standalone_loss_marked": 2,
+      "embedded_loss_marked": 11,
+      "editorially_marked": 1,
+      "contains_fraction_sign": 2
+    },
+    "one_sign_nodules": {
+      "all_single_sign_tokens": 841,
+      "distinct_labels": 22,
+      "top": [
+        [
+          "*301",
+          231
+        ],
+        [
+          "KU",
+          152
+        ],
+        [
+          "KA",
+          150
+        ],
+        [
+          "SI",
+          92
+        ],
+        [
+          "RO",
+          89
+        ],
+        [
+          "ZE",
+          46
+        ],
+        [
+          "TE",
+          26
+        ],
+        [
+          "I",
+          25
+        ],
+        [
+          "TA",
+          12
+        ]
+      ]
+    },
+    "interpretation": "A301 is the most frequent single-sign label in the nodule subset, but it is not the only single-sign nodule mark; 5 embedded occurrences also occur on nodules. Distribution does not establish sign value or meaning."
+  },
+  "external_comparison": {
+    "m2_method_source": "https://github.com/emollick/linear-A/blob/main/scripts/phase5.py",
+    "conditional_affix_source": "https://github.com/emollick/linear-A/blob/main/scripts/conditional_affix_controls.py",
+    "a301_register": "https://lineara.eu/signs/A301/",
+    "thesis": "Gareth Alun Owens, From Linear A to Linear B: A Diachronic Study of the Scripts of Late Minoan Crete (UCL thesis; 2016 ProQuest release; original study 1986-1991), esp. p.41 discussion of single-sign nodules and A301.",
+    "caveats": [
+      "M2 reimplementation reproduces a published diagnostic; it is not independent evidence of a decipherment.",
+      "A301 proposals in the register are not accepted values.",
+      "Owens discusses nodule signs as possible abbreviations; other sign-value ideas are hypothetical."
+    ]
+  },
+  "conclusion": {
+    "language_identification": "not tested by this M2 and A301 replication",
+    "productive_TI_suffix": "not established; only 3 type pairs, no same object/scribe; test sensitive to HT104",
+    "productive_TE_suffix": "not established; only 2 type pairs, no same object/scribe",
+    "A301": "context-sensitive/possibly polyvalent notation deserves further epigraphic testing; /na/ remains unverified",
+    "linear_A_status": "undeciphered"
+  }
+}
