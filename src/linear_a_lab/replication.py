@@ -311,7 +311,7 @@ def audit_a301(docs: dict[str, dict]) -> dict[str, Any]:
                 "objects": len({row["object"] for row in occurrences})},
         "standalone": {"tokens": len(standalone),
                        "documents": len({row["document"] for row in standalone}),
-                       "objects": len({row["object"] for row in standalone),
+                       "objects": len({row["object"] for row in standalone}),
                        "by_support": grouped(standalone, "support"),
                        "by_site": grouped(standalone, "site")},
         "embedded": {"tokens": len(embedded),
