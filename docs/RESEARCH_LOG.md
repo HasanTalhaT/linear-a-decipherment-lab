@@ -333,3 +333,10 @@ Thus the 152 nodule `KU` labels are not 152 independent raw phonetic attestation
 The contrast with tablets is important: all 37 `KU-RO` records have nonempty source transcriptions, and all 16 standalone single-token `KU` tablet entries do too. HT117a and ZA10a also show AB81 inside longer word sequences. Therefore AB81 does have tablet contexts suitable for phonetic investigation; the nodules' derived one-sign `KU` labels should not be used as decisive phonetic evidence.
 
 Added a source-transcription status cross-tab to `sign_values.py`, regression assertions for 150/1/1 nodule categories, and machine output in `results/ab81-phonetic-value-audit-2026-12-28.json`. This provenance control preserves the distinction between an archaeological sign occurrence and an editor-supplied phonetic label.
+
+
+## 2026-12-28 — HT103: repeated DA-KU-SE-NE as an internal segmentation control
+
+Ran a corpus-wide exact/substring scan for DA-KU-SE-NE and the broader DA-KU- family in the pinned 1,721-record word layer. HT103 itself repeats DA-KU-SE-NE after an initial PA₃-marked occurrence: first `PA₃ DA-KU-SE-NE 6½`, later `DA-KU-SE-NE 1`. This is a useful within-tablet contrast. If the possible interpunct after PA₃ is real, the marker may be a separate relational/assignment/custody marker; if not, PA₃ may be part of the first compound label. The exact and composite corpus distribution is stored in results/ht103-da-ku-se-ne-corpus-scan-2026-12-28.json, with interpretation in docs/HT103_DA-KU-SE-NE_REPETITION_AUDIT_2026-12-28.md.
+
+Palaima (2000, p.264) supplies a functional Mycenaean control: `pa-ro + personal/institutional name` may mark goods under a person's or institution's possession/control. This remains a functional analogy, not a phonetic or cognate equation. H-008 is kept low confidence pending direct resolution of the HT103 word boundary.
