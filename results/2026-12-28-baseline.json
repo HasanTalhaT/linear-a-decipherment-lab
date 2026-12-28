@@ -38,7 +38,16 @@
     "token_occurrences_with_question_mark": 68,
     "document_records_with_question_mark": 56,
     "strict_alphabetic_multisign_strings": 732,
-    "strict_alphabetic_multisign_unique_forms": 508
+    "strict_alphabetic_multisign_unique_forms": 508,
+    "strict_alphabetic_multisign_strings_in_export": 732,
+    "strict_alphabetic_multisign_strings_after_known_epigraphic_exclusion": 731,
+    "known_epigraphic_exception": {
+      "document": "HT49a",
+      "form": "TA-NA-TI",
+      "issue": "Kaphtor linear_a field omits the underdot on the initial TA noted in GORILA I 93",
+      "effect": "one token removed from manually adjusted strict multi-sign diagnostic sample",
+      "scope_caveat": "only a known exception; no full facsimile re-audit of every record has been completed"
+    }
   },
   "a301_in_this_subset": {
     "tokens_containing_star301": 271,
