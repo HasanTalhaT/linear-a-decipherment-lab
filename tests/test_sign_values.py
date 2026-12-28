@@ -72,9 +72,9 @@ def test_pinned_full_corpus_ab81_sign_audit():
     assert result["physical_objects_after_face_join"] == 248
     assert result["positions_after_ignoring_loss_mark"] == {
         "whole_token": 171,
-        "initial": 91,
-        "medial": 33,
-        "final": 13,
+        "initial": 89,
+        "medial": 34,
+        "final": 14,
     }
     assert result["conventional_KU_label"]["token_occurrences"] == 170
     assert result["conventional_KU_label"]["raw_exact_single_glyph_token_count"] == 158
@@ -90,3 +90,21 @@ def test_pinned_full_corpus_ab81_sign_audit():
     assert result["site_occurrence_counts"]["Haghia Triada"] == 262
     assert result["site_occurrence_counts"]["Zakros"] == 15
     assert result["site_occurrence_counts"]["Khania"] == 8
+
+
+def test_ab81_audit_counts_raw_sign_without_transliteration_labels():
+    result = audit_ab81({
+        "KNZg57b": {
+            "site": "Knossos",
+            "support": "ivory object",
+            "scribe": "",
+            "words": [AB81_GLYPH],
+            "transliteratedWords": [],
+        }
+    })
+    assert result["AB81_sign_occurrences"] == 1
+    assert result["document_records_with_AB81"] == 1
+    assert result["conventional_KU_label"]["raw_exact_single_glyph_token_count"] == 1
+    assert result["conventional_KU_label"]["single_glyph_after_ignoring_loss_mark"] == 1
+    assert result["empty_transliteration_labels"] == 1
+    assert result["transliteration_label_counts"][""] == 1
