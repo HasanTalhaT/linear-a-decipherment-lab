@@ -152,3 +152,15 @@ The pinned 1,721-record Explorer source contains 19 one-sign KI entries in 15 do
 The important HT118 pattern is exact: 10+4+1=15. The pig account's recipient quantities total 35 while KU-RO gives 30; the three KI amounts and final KI 15 form a separately balanced column. Montecchi (2008; printed 2010, pp.313–326), as summarized by the PAITO Project, argues that KI is an abbreviation of KI-RO in HT118. Ariana records the same proposal (citing Raison & Pope 1978, pp.147–148). However, Montecchi is also summarized as treating KI in HT49a/HT97a/HT100 differently, plausibly as a roster/person-category sign. TY3a is an oil/commodity context; KH7a has an intervening *334 sign. The same written KI should therefore not be universally expanded to KI-RO.
 
 This audit provides evidence for a context-specific abbreviated deficit marker in HT118; it does not establish a universal KI-RO equivalence. See docs/SINGLE_KI_CONTEXT_AUDIT_2026-12-28.md.
+
+## 2026-12-28 — KI-RO cross-document reconciliation and administrative-label co-occurrence
+
+A pinned-source scan found 16 full written KI-RO tokens in 12 record IDs: HT1, HT15, HT30, HT34, HT37, HT55a, HT88, HT93b, HT94b, HT117a, HT123+124a and HT123+124b. Uchitel (2002–2003, p.84 n.9) argues HT1 KI-RO 197 is probably a spelling error for the personal name KI-DA-RO. Excluding that one entry leaves 15 occurrences in 11 record faces; joining the HT123+124a and b faces leaves ten physical tablets. This reconciles the raw source count with the current Plasma/Ya Diktu page's 15 occurrences on ten tablets.
+
+The cross-tab gives:
+- no KI-RO tablet has a separate exact token TE;
+- KI-RO co-occurs with SA-RA₂ on HT30 and HT34;
+- KI-RO co-occurs with KU-RO on HT88, HT94b, HT117a, HT123+124a and HT123+124b;
+- exact TE-token absence does not mean -TE is absent from words on the same tablets: HT34 has DA-JU-TE; HT94b DE-ME-TE; HT117a MA-KA-RI-TE and TE-JA-RE.
+
+The no-TE result therefore needs a precise operational definition: TE as a separate logogram/administrative label, not TE as a word-final transliteration group. The same-document SA-RA₂ and KU-RO overlaps support an administrative contrast hypothesis, but exact syntactic/column structure must be inspected before assigning paid-in, due, deficit or total meanings. See docs/KI-RO_DEFICIT_CONTEXT_AUDIT_2026-12-28.md and results/ki-ro-context-audit-2026-12-28.json.
