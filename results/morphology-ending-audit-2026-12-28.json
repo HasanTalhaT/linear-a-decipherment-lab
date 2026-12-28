@@ -9,7 +9,8 @@
   "method": {
     "normalization": "NFKC, Unicode dash normalization, uppercase, remove square brackets and whitespace for comparison only",
     "strict_sample": "at least two alphabetic transliteration groups; excludes restoration brackets, question marks, underdots, ellipses, special signs, logogram separators and one-sign groups",
-    "glosses_or_proposed_readings_used": false
+    "glosses_or_proposed_readings_used": false,
+    "filter_limitation": "This is a string-shape filter only. It does not prove that the transliterated groups are syllabograms or CV syllables and may retain logograms."
   },
   "counts": {
     "document_records": 716,
@@ -17,8 +18,8 @@
     "unique_comparison_forms": 1054,
     "previous_baseline_reported_forms": 1052,
     "normalization_discrepancy": "unresolved; same source snapshot and documented comparison normalization must be traced before final publication",
-    "strict_syllabic_tokens": 732,
-    "strict_syllabic_unique_forms": 508
+    "strict_alphabetic_multisign_strings": 732,
+    "strict_alphabetic_multisign_unique_forms": 508
   },
   "endings": [
     {
