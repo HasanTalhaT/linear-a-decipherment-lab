@@ -2,17 +2,26 @@
 
 This register contains testable proposals, not accepted translations.
 
-## H-001 — A301 may have context-sensitive roles
+## H-001 — A301 may have context-sensitive or polyvalent roles
 
-In the 716-record annotated subset, `*301` occurs in 271 token records across 269 document records: 239 standalone tokens in 237 records and 32 embedded tokens in 32 records. 234 standalone tokens are on nodules. No embedded occurrence in this subset is on a nodule.
+**Kaphtor subset (716 records):** `*301` occurs in 271 token records across 269 document records: 239 standalone and 32 embedded. 234 standalone tokens are on nodules; no embedded token in that subset is on a nodule.
 
-**Proposal:** standalone and embedded contexts may not be functionally identical.
+**Pinned Explorer source (1,721 records):** `*301` occurs 288 times: 238 standalone and 50 embedded. Of the standalone examples, 231 are nodules, 6 tablets and 1 sealing. Of the embedded examples, 17 are on stone vessels, 11 roundels, 10 tablets, 5 nodules, 3 clay vessels, 2 stone objects, 1 metal object and 1 inked inscription. Embedded positions are 38 medial, 6 initial and 6 final. Thus the earlier subset's zero embedded nodules does not generalize to the wider source.
 
-**Alternatives:** one phonetic value with standalone abbreviation; standalone logogram versus embedded syllabogram; catalogue segmentation or nodule conventions; uncertain readings.
+**Proposal:** A301's distribution is strongly context-conditioned, but the sign may have more than one function. Its single-sign nodule use, embedded sign-group use and sign-role classification must be analysed separately.
 
-**Tests:** reconstruct SigLA position-level role, certainty, face, erasure and layout; reconcile GORILA/RILA-S1 joins; inspect facsimiles; compare role with support and text position.
+**Competing hypotheses:**
+1. **Syllabic use in sign-groups.** Owens (1993, pp. 60–61, citing GORILA V p. 282) states that A301 in `A301-AB41` has a syllabic sound value, while its exact value is unknown.
+2. **Abbreviatory administrative use.** Owens (1993, pp. 36–37, 40–41) argues that single-sign nodule entries may abbreviate the transaction/item represented; at Haghia Triada he counts 818 one-sign nodules among 862.
+3. **Logogram/classifier use.** The current lineara.eu sign register labels A301 a logogram, but says its source proposals have not been checked against the objects.
+4. **Possible missing PE/WE value.** Owens (1993, p. 114) proposes this only as a possibility, based on the defective Linear A syllabic grid.
+5. **Semitic /na/ proposal.** Di Mino assigns /na/ within the Tinitic hypothesis; this is not an independent value confirmation.
 
-**Falsification:** if physical sign-position analysis reveals no systematic role/layout difference and one phonetic analysis explains both distributions without extra assumptions, the function-conditioned model is unnecessary.
+**Tests:** inspect every SigLA tracing and GORILA plate; classify standalone/embedded, object support, face, sign position, damage and scribe; compare the same sign in secure groups such as `A301-AB41`; test all proposed values against held-out contexts.
+
+**Falsification:** a universal /na/ or universal logogram model weakens if secure contexts require different independent functions. A universal syllabic account weakens if standalone administrative cases behave as abbreviations/classifiers and cannot be incorporated into phonetic strings. A polyvalent model weakens if one function explains all secure occurrences without contextual residuals.
+
+**Status:** sign role unresolved; potentially polyvalent. No phonetic value or semantic gloss accepted in this lab. See [full-corpus A301 audit](A301_FULL_CORPUS_AUDIT_2026-12-28.md).
 
 ## H-002 — -TE is an ending candidate
 
@@ -20,9 +29,15 @@ An earlier broad scan found 38 tokens across 36 records. That filter differs fro
 
 ## H-003 — -TI may be a suffix or classifier
 
-Treat `-TI` as unresolved. A verbal-person interpretation is only one possible model. Test repeated stems with and without -TI and compare their syntactic slots. A stable paradigm would support verbal morphology; incompatible positions weaken a single-morpheme analysis.
+Treat `-TI` as unresolved. A verbal-person interpretation is only one possible model.
 
-**New distribution audit (2026-12-28):** in the 716-record raw export, -TI occurs 33 times in 26 documents and -TE 35 times in 34 documents. The known GORILA underdot correction for HT49a reduces the epigraphically unmarked -TI total to 32 tokens in 25 documents. The only exact preceding string shared by both endings is TA-NA: TA-NA-TE once at ZA10a and TA-NA-TI four times in the export, but only three are unmarked after the HT49a correction. The December 2026 Ya Diktu preprint interprets these as Tanat/Tanati, a divine-name variant, and compares Linear B ta-na-to. This is a useful lexical/onomastic candidate, but not evidence for a productive general -TE/-TI suffix paradigm. See docs/MORPHOLOGY_ENDING_AUDIT_2026-12-28.md.
+**Kaphtor subset (716 records):** -TI has 33 token occurrences in 26 records and -TE 35 in 34 records. The only exact base shared by these endings is TA-NA: `TA-NA-TE` once at ZA10a and `TA-NA-TI` four times at HT7a, HT10b, HT49a and HT98a. The HT49a first TA is underdotted in GORILA I 93, although the Kaphtor string field omits the dot. The December *Ya Diktu* preprint interprets these as Tanat/Tanati, a divine-name hypothesis, not a productive general suffix.
+
+**Pinned full-corpus M2 replication (599 unique unflagged types):** the fixed-margin, length × vowel-group test yields -TI = 30 observed / 20.946 expected, raw p = 0.00118, Holm p = 0.12624. In the tablet-only scope it is 20 / 15.179, p = 0.02763, Holm p = 1.0. Removing HT104 lowers the tablet count to 17 / 13.960, p = 0.11351. HT104 supplies three distinct -TI forms on one tablet. None of the tested scopes yields an -TI result that survives within-scope Holm correction.
+
+**Candidate base/extended pairs:** only three exact pairs occur in the full 599-type sample: `DA-KU-SE-NE / DA-KU-SE-NE-TI` (HT103/HT104), `JA-KU / JA-KU-TI` (MA2b/KN1a), and `RI-RU-MA / RI-RU-MA-TI` (HT118/PH(?)31b). No pair shares an object or assigned scribe. The last record has uncertain provenance.
+
+These results justify retaining -TI as a candidate ending, but do not establish a suffix, a person/tense value or a Semitic morpheme. The test is exploratory, uses conventional Linear B-derived vowel groups, and does not fully control lexical, genre, site or scribal dependence. See [full-corpus replication](FULL_CORPUS_REPLICATION_2026-12-28.md) and [morphology audit](MORPHOLOGY_ENDING_AUDIT_2026-12-28.md).
 
 ## H-004 — A-/JA- alternation in a libation-formula slot
 
