@@ -225,3 +225,6 @@ A raw sign-shape audit over the pinned 1,721-record source finds 308 AB81 signs 
 **Falsification/refinement:** H-012's phonetic anchor weakens substantially if AB81 cannot be shown to represent a K/u-like sound independently. It strengthens if object-level and internal-distribution tests establish a regular phonetic value compatible with the Kartvelian reconstruction across independent contexts.
 
 See [AB81 phonetic-value audit](AB81_PHONETIC_VALUE_AUDIT_2026-12-28.md) and [full-corpus AB81 data](../results/ab81-phonetic-value-audit-2026-12-28.json).
+
+
+**Source-layer control (2026-12-28):** among the 152 nodule records whose derived transliteration is exactly `KU`, 150 have an empty source `transcription` field, one (HTWa1471) is a superscript group listing of other record IDs, and only one (HTWd1617) has a direct source transcription consisting of the AB81 glyph. By contrast, all 16 tablet tokens labelled exactly KU and all 37 KU-RO records have nonempty source transcription fields. AB81 is not restricted to nodules: HT117a and ZA10a contain it in longer word sequences. The critical point is that isolated nodule KU labels are overwhelmingly derived-layer assignments, not 152 independent raw phonetic attestations. See the [source-layer audit](AB81_PHONETIC_VALUE_AUDIT_2026-12-28.md).
