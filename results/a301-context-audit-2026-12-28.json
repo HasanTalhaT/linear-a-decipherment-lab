@@ -1,0 +1,20 @@
+{
+  "audit_id": "LA-LAB-A301-2026-12-28-001",
+  "source_blob_sha": "9d4d94181d9bbc94215bc0c278cd289d100e08bd",
+  "subset_only": true,
+  "counts": {
+    "all_tokens_containing_star301": 271,
+    "document_records_containing_star301": 269,
+    "standalone_star301_tokens": 239,
+    "standalone_star301_documents": 237,
+    "embedded_star301_tokens": 32,
+    "embedded_star301_documents": 32,
+    "standalone_star301_on_nodules": 234
+  },
+  "observations": [
+    "Every A301 occurrence on a nodule in this subset is standalone; no embedded A301 token occurs on a nodule.",
+    "This is a support association, not proof of logographic or phonetic function.",
+    "Token totals and document totals are not interchangeable."
+  ],
+  "caution": "716 annotated records only; not the complete corpus."
+}
