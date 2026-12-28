@@ -76,3 +76,5 @@ Current lab position: serious testable hypothesis; Semitic identification provis
 - [KI-RO context data](results/ki-ro-context-audit-2026-12-28.json)
 
 - [KI-RO deficit/missing and cross-document audit](docs/KI-RO_DEFICIT_CONTEXT_AUDIT_2026-12-28.md)
+
+- [KI-RO deficit/missing-personnel and headcount test](docs/KI-RO_DEFICIT_CONTEXT_AUDIT_2026-12-28.md)
