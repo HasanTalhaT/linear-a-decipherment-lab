@@ -188,3 +188,28 @@ Cash & Cash (2012) instead model each KI-RO figure as K=(O-V)/5+(T-W), with row 
 The personnel-list interpretation from Uchitel and the HT88/HT94b/HT117a count closures remains contextually plausible. HT123 does not independently establish a universal "deficit" meaning. The current working functional category for KI-RO is "administrative variance/balance/differential", with direction determined by transaction context.
 
 See docs/HT123_COMPETING_KI-RO_MODELS_2026-12-28.md and results/ht123-competing-models-2026-12-28.json.
+
+
+## 2026-12-28 — Duhoux Semitic control and Kvashilava Kartvelian proposal audit
+
+Read Duhoux (2012) against the primary 2015 and 2021 Kvashilava publications. Duhoux separates chance resemblance, borrowing and genetic relationship for KU-RO ~ Semitic kl/kull. He notes phonetic uncertainty (possible velar voicing/aspiration, liquid r/l, unwritten consonants), semantic uncertainty (KU-RO introduces a total but may mean “so much” rather than “all”), and the unresolved PO-TO- element in PO-TO-KU-RO. He argues that a genetic Semitic proposal needs additional isoglosses across the full corpus, especially votive texts; a single match could be a loanword.
+
+Kvashilava's 2015 and 2021 works offer a stronger, morphological alternative: CK *kṛ-oj (bind/gather/collect/add) for KU-RO and *ḱil-oj (fault/defect/lessen/subtract) for KI-RO, with suffix *-oj and the principle of monovocalism. The 2021 article extends this to PO-TO-KU-RO, MA-KA-RI-TE, PA-I-TO, KU-KU-DA-RA, KA-TI, KA-DI and QA-PA3. The 2015 discussion itself also compares the gather/defect roots with Indo-European, Afroasiatic/Semitic and Nostratic roots, so the semantic parallels are not uniquely Kartvelian by themselves.
+
+A new fixed-list scan over all 1,721 pinned records gives:
+- KU-RO 37 tokens / 34 record faces / 29 joined objects;
+- KI-RO 16 / 12 / 11 (15 / 11 / 10 if HT1 is excluded as Uchitel's probable KI-DA-RO name error);
+- PO-TO-KU-RO 2 / 2 / 2;
+- PA-I-TO 2 / 2 / 2;
+- KU-KU-DA-RA 1 / 1 / 1;
+- MA-KA-RI-TE 2 / 2 / 2;
+- KA-TI 1 / 1 / 1;
+- KA-DI 2 / 2 / 2;
+- QA-PA3 0;
+- A-JA 3 / 3 / 3;
+- KU-TA 1 / 1 / 1.
+The other strings KI-RI-SI (1), KI-RI-TA2 (2) and SA-RA2 (20) remain separate exploratory comparanda; the 2015/2021 core papers do not establish them as members of the *kṛ-oj / *ḱil-oj derivation.
+
+The exact-string scanner has been extended with source grouping so the published Kartvelian forms are distinguished from additional unassigned strings. It preserves zeros and contexts. The result is not a phonological or semantic test yet. Next step: freeze sign values and sound-change rules, test the full candidate set on facsimiles, then run blind held-out predictions and frequency-preserving nulls.
+
+See docs/KU-RO_SEMITIC_AND_KARTVELIAN_AUDIT_2026-12-28.md and results/comparative-anchor-frequencies-2026-12-28.json.
