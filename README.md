@@ -95,3 +95,7 @@ Expected SHA-256: `4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a577
 - [Independent Kartvelian phonology audit: sonants, ablaut and Zan l/r](docs/KARTVELIAN_PHONOLOGICAL_EVIDENCE_AUDIT_2026-12-28.md)
 
 - [Kartvelian KU/KI CV-spelling bridge and sign-value tests](docs/KARTVELIAN_PHONOLOGICAL_EVIDENCE_AUDIT_2026-12-28.md)
+
+
+- [HT34 PA₃/KI-RO epigraphic and 30/37 audit](docs/HT34_PA3_KI-RO_EPIGRAPHIC_AUDIT_2026-12-28.md)
+- [HT34 machine-readable scenario results](results/ht34-pa3-ki-ro-audit-2026-12-28.json)
