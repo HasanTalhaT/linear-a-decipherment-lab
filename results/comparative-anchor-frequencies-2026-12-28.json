@@ -1,0 +1,1671 @@
+{
+  "audit_id": "LA-LAB-COMPARATIVE-ANCHOR-FREQUENCIES-2026-12-28-001",
+  "date": "2026-12-28",
+  "source": {
+    "repository": "mwenge/lineara.xyz",
+    "file": "LinearAInscriptions.js",
+    "commit": "43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a",
+    "source_sha256": "4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c"
+  },
+  "document_records": 1721,
+  "forms": {
+    "KU-RO": {
+      "tokens": 37,
+      "document_records": 34,
+      "physical_objects_after_face_join": 29,
+      "site_counts": {
+        "Haghia Triada": 35,
+        "Phaistos": 1,
+        "Zakros": 1
+      },
+      "occurrences": [
+        {
+          "document": "HT9a",
+          "object": "HT9",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "KU-RO",
+            "31",
+            "³⁄4"
+          ],
+          "previous_tokens": [
+            "A-RU",
+            "4",
+            "¹⁄4"
+          ],
+          "following_tokens": [
+            "31",
+            "³⁄4"
+          ]
+        },
+        {
+          "document": "HT9b",
+          "object": "HT9",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "KU-RO",
+            "24"
+          ],
+          "previous_tokens": [
+            "2",
+            "DI-NA-U",
+            "4"
+          ],
+          "following_tokens": [
+            "24"
+          ]
+        },
+        {
+          "document": "HT11a",
+          "object": "HT11",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 24",
+          "row": [
+            "KU-RO",
+            "10"
+          ],
+          "previous_tokens": [
+            "2",
+            "*322-RI",
+            "1"
+          ],
+          "following_tokens": [
+            "10",
+            "A-SU-JA",
+            "1"
+          ]
+        },
+        {
+          "document": "HT11b",
+          "object": "HT11",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 24",
+          "row": [
+            "KU-RO",
+            "180"
+          ],
+          "previous_tokens": [
+            "𐄁",
+            "KA",
+            "30"
+          ],
+          "following_tokens": [
+            "180"
+          ]
+        },
+        {
+          "document": "HT13",
+          "object": "HT13",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 8",
+          "row": [
+            "KU-RO",
+            "130",
+            "¹⁄2"
+          ],
+          "previous_tokens": [
+            "19",
+            "I-DU-NE-SI",
+            "5"
+          ],
+          "following_tokens": [
+            "130",
+            "¹⁄2"
+          ]
+        },
+        {
+          "document": "HT25b",
+          "object": "HT25",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "KU-RO",
+            "16"
+          ],
+          "previous_tokens": [
+            "𐝫",
+            "𐝫"
+          ],
+          "following_tokens": [
+            "16",
+            "WI-TE-RO",
+            "𐄁"
+          ]
+        },
+        {
+          "document": "HT25b",
+          "object": "HT25",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "KU-RO",
+            "52"
+          ],
+          "previous_tokens": [
+            "28",
+            "VIR+[?]",
+            "24"
+          ],
+          "following_tokens": [
+            "52"
+          ]
+        },
+        {
+          "document": "HT27a",
+          "object": "HT27",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 11",
+          "row": [
+            "KU-RO",
+            "335"
+          ],
+          "previous_tokens": [
+            "5",
+            "VIR+[?]",
+            "42"
+          ],
+          "following_tokens": [
+            "335",
+            "CYP",
+            "9"
+          ]
+        },
+        {
+          "document": "HT39",
+          "object": "HT39",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 12",
+          "row": [
+            "KU-RO",
+            "*414+A",
+            "100"
+          ],
+          "previous_tokens": [
+            "SA-MA-TI",
+            "10",
+            "KU-RE"
+          ],
+          "following_tokens": [
+            "*414+A",
+            "100",
+            "KU+[ ]"
+          ]
+        },
+        {
+          "document": "HT40",
+          "object": "HT40",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 2",
+          "row": [
+            "KU-RO"
+          ],
+          "previous_tokens": [
+            "𐄁",
+            "GRA",
+            "134"
+          ],
+          "following_tokens": [
+            "KU",
+            "𐝫"
+          ]
+        },
+        {
+          "document": "HT46a",
+          "object": "HT46",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "KU-RO",
+            "43",
+            "¹⁄2"
+          ],
+          "previous_tokens": [
+            "𐝫",
+            "MU-RU",
+            "1"
+          ],
+          "following_tokens": [
+            "43",
+            "¹⁄2"
+          ]
+        },
+        {
+          "document": "HT67",
+          "object": "HT67",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 23",
+          "row": [
+            "KU-RO",
+            "420"
+          ],
+          "previous_tokens": [
+            "𐝫",
+            "𐝫"
+          ],
+          "following_tokens": [
+            "420",
+            "NI",
+            "𐄁"
+          ]
+        },
+        {
+          "document": "HT74",
+          "object": "HT74",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 24",
+          "row": [
+            "KU-RO",
+            "20"
+          ],
+          "previous_tokens": [
+            "𐝫",
+            "𐝫"
+          ],
+          "following_tokens": [
+            "20",
+            "𐝫"
+          ]
+        },
+        {
+          "document": "HT85a",
+          "object": "HT85",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 9",
+          "row": [
+            "KU-RO",
+            "66"
+          ],
+          "previous_tokens": [
+            "3",
+            "DA-RE",
+            "4"
+          ],
+          "following_tokens": [
+            "66"
+          ]
+        },
+        {
+          "document": "HT88",
+          "object": "HT88",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 7",
+          "row": [
+            "KU-RO",
+            "6"
+          ],
+          "previous_tokens": [
+            "1",
+            "DA-TA-RE",
+            "1"
+          ],
+          "following_tokens": [
+            "6"
+          ]
+        },
+        {
+          "document": "HT89",
+          "object": "HT89",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 2",
+          "row": [
+            "KU-RO",
+            "87"
+          ],
+          "previous_tokens": [
+            "13",
+            "TA-RA",
+            "5"
+          ],
+          "following_tokens": [
+            "87",
+            "CYP",
+            "2"
+          ]
+        },
+        {
+          "document": "HT94a",
+          "object": "HT94",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 9",
+          "row": [
+            "KU-RO",
+            "110"
+          ],
+          "previous_tokens": [
+            "18",
+            "TA",
+            "4"
+          ],
+          "following_tokens": [
+            "110",
+            "SA-RA2",
+            "CYP"
+          ]
+        },
+        {
+          "document": "HT94b",
+          "object": "HT94",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 9",
+          "row": [
+            "KU-RO",
+            "5"
+          ],
+          "previous_tokens": [
+            "1",
+            "SA-RU",
+            "1"
+          ],
+          "following_tokens": [
+            "5",
+            "*86",
+            "𐄁"
+          ]
+        },
+        {
+          "document": "HT100",
+          "object": "HT100",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "KU-RO",
+            "97"
+          ],
+          "previous_tokens": [
+            "5",
+            "VIR+*313a",
+            "16"
+          ],
+          "following_tokens": [
+            "97",
+            "SA-RA2",
+            "CYP"
+          ]
+        },
+        {
+          "document": "HT102",
+          "object": "HT102",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 5",
+          "row": [
+            "KU-RO",
+            "1060"
+          ],
+          "previous_tokens": [
+            "10",
+            "I-KA",
+            "5"
+          ],
+          "following_tokens": [
+            "1060"
+          ]
+        },
+        {
+          "document": "HT104",
+          "object": "HT104",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 5",
+          "row": [
+            "KU-RO",
+            "95"
+          ],
+          "previous_tokens": [
+            "¹⁄2",
+            "PA-DA-SU-TI",
+            "29"
+          ],
+          "following_tokens": [
+            "95"
+          ]
+        },
+        {
+          "document": "HT109",
+          "object": "HT109",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 7",
+          "row": [
+            "KU-RO",
+            "129"
+          ],
+          "previous_tokens": [
+            "𐝫",
+            "TA",
+            "4"
+          ],
+          "following_tokens": [
+            "129",
+            "A-RA-JU",
+            "123"
+          ]
+        },
+        {
+          "document": "HT110a",
+          "object": "HT110",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "KU-RO",
+            "100"
+          ],
+          "previous_tokens": [
+            "20",
+            "KU-PA",
+            "1"
+          ],
+          "following_tokens": [
+            "100",
+            "NI",
+            "15"
+          ]
+        },
+        {
+          "document": "HT116b",
+          "object": "HT116",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "KU-RO",
+            "GRA",
+            "100"
+          ],
+          "previous_tokens": [],
+          "following_tokens": [
+            "GRA",
+            "100",
+            "*304"
+          ]
+        },
+        {
+          "document": "HT117a",
+          "object": "HT117",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 9",
+          "row": [
+            "KU-RO",
+            "10"
+          ],
+          "previous_tokens": [
+            "1",
+            "NA-DA-RE",
+            "1"
+          ],
+          "following_tokens": [
+            "10",
+            "—",
+            "SA-TA"
+          ]
+        },
+        {
+          "document": "HT118",
+          "object": "HT118",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 3",
+          "row": [
+            "KU-RO",
+            "30"
+          ],
+          "previous_tokens": [
+            "1",
+            "RI-RU-MA",
+            "10"
+          ],
+          "following_tokens": [
+            "30",
+            "KI",
+            "15"
+          ]
+        },
+        {
+          "document": "HT119",
+          "object": "HT119",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 9",
+          "row": [
+            "KU-RO",
+            "160"
+          ],
+          "previous_tokens": [
+            "2",
+            "*327-JU",
+            "8"
+          ],
+          "following_tokens": [
+            "160"
+          ]
+        },
+        {
+          "document": "HT122a",
+          "object": "HT122",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 9",
+          "row": [
+            "KU-RO",
+            "31"
+          ],
+          "previous_tokens": [
+            "1",
+            "DA-RI-DA",
+            "1"
+          ],
+          "following_tokens": [
+            "31",
+            "KU-DA",
+            "1"
+          ]
+        },
+        {
+          "document": "HT122b",
+          "object": "HT122",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 9",
+          "row": [
+            "KU-RO",
+            "65"
+          ],
+          "previous_tokens": [
+            "2",
+            "DA-RE",
+            "2"
+          ],
+          "following_tokens": [
+            "65",
+            "PO-TO-KU-RO",
+            "97"
+          ]
+        },
+        {
+          "document": "HT123+124a",
+          "object": "HT123+124",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 6",
+          "row": [
+            "KU-RO",
+            "OLIV",
+            "93",
+            "¹⁄2"
+          ],
+          "previous_tokens": [
+            "¹⁄4",
+            "KI-RO",
+            "³⁄4"
+          ],
+          "following_tokens": [
+            "OLIV",
+            "93",
+            "¹⁄2"
+          ]
+        },
+        {
+          "document": "HT123+124a",
+          "object": "HT123+124",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 6",
+          "row": [
+            "KU-RO",
+            "25",
+            "≈ ¹⁄₆"
+          ],
+          "previous_tokens": [
+            "¹⁄2",
+            "*308",
+            "𐄁"
+          ],
+          "following_tokens": [
+            "25",
+            "≈ ¹⁄₆",
+            "KI-RO"
+          ]
+        },
+        {
+          "document": "HT123+124b",
+          "object": "HT123+124",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 6",
+          "row": [
+            "KU-RO",
+            "20"
+          ],
+          "previous_tokens": [
+            "≈ ¹⁄₆",
+            "DU-MA-I-NA",
+            "³⁄₈"
+          ],
+          "following_tokens": [
+            "20",
+            "KI-RO",
+            "5"
+          ]
+        },
+        {
+          "document": "HT127b",
+          "object": "HT127",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "KU-RO",
+            "*307",
+            "156"
+          ],
+          "previous_tokens": [
+            "𐝫",
+            "NE",
+            "13"
+          ],
+          "following_tokens": [
+            "*307",
+            "156",
+            "KU"
+          ]
+        },
+        {
+          "document": "HT127b",
+          "object": "HT127",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "KU-RO",
+            "292"
+          ],
+          "previous_tokens": [
+            "11",
+            "KI+MU",
+            "14"
+          ],
+          "following_tokens": [
+            "292"
+          ]
+        },
+        {
+          "document": "HT130",
+          "object": "HT130",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 19",
+          "row": [
+            "KU-RO"
+          ],
+          "previous_tokens": [
+            "CYP",
+            "𐝫",
+            "RA2"
+          ],
+          "following_tokens": [
+            "—",
+            "SI-CYP",
+            "8"
+          ]
+        },
+        {
+          "document": "PH(?)31a",
+          "object": "PH(?)31",
+          "site": "Phaistos",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "KU-RO",
+            "CAPm+KU",
+            "1"
+          ],
+          "previous_tokens": [
+            "1",
+            "PA-TA-DA",
+            "1"
+          ],
+          "following_tokens": [
+            "CAPm+KU",
+            "1",
+            "*21M"
+          ]
+        },
+        {
+          "document": "ZA15b",
+          "object": "ZA15",
+          "site": "Zakros",
+          "support": "Tablet",
+          "scribe": "ZA Scribe 5",
+          "row": [
+            "KU-RO",
+            "𐄁",
+            "VIN",
+            "78"
+          ],
+          "previous_tokens": [
+            "VIN",
+            "3",
+            "—"
+          ],
+          "following_tokens": [
+            "𐄁",
+            "VIN",
+            "78"
+          ]
+        }
+      ]
+    },
+    "PO-TO-KU-RO": {
+      "tokens": 2,
+      "document_records": 2,
+      "physical_objects_after_face_join": 2,
+      "site_counts": {
+        "Haghia Triada": 2
+      },
+      "occurrences": [
+        {
+          "document": "HT122b",
+          "object": "HT122",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 9",
+          "row": [
+            "PO-TO-KU-RO",
+            "97"
+          ],
+          "previous_tokens": [
+            "2",
+            "KU-RO",
+            "65"
+          ],
+          "following_tokens": [
+            "97"
+          ]
+        },
+        {
+          "document": "HT131b",
+          "object": "HT131",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "PO-TO-KU-RO",
+            "452",
+            "¹⁄2"
+          ],
+          "previous_tokens": [
+            "2",
+            "VIN+SA",
+            "—"
+          ],
+          "following_tokens": [
+            "452",
+            "¹⁄2"
+          ]
+        }
+      ]
+    },
+    "KI-RO": {
+      "tokens": 16,
+      "document_records": 12,
+      "physical_objects_after_face_join": 11,
+      "site_counts": {
+        "Haghia Triada": 16
+      },
+      "occurrences": [
+        {
+          "document": "HT1",
+          "object": "HT1",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 21",
+          "row": [
+            "KI-RO",
+            "197"
+          ],
+          "previous_tokens": [
+            "QE-RA2-U",
+            "𐄁"
+          ],
+          "following_tokens": [
+            "197",
+            "ZU-SU",
+            "70"
+          ]
+        },
+        {
+          "document": "HT15",
+          "object": "HT15",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "*188",
+            "𐄁",
+            "KI-RO",
+            "400"
+          ],
+          "previous_tokens": [
+            "570",
+            "*188",
+            "𐄁"
+          ],
+          "following_tokens": [
+            "400",
+            "𐝫"
+          ]
+        },
+        {
+          "document": "HT30",
+          "object": "HT30",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 1",
+          "row": [
+            "KI-RO",
+            "𐄁",
+            "CYP",
+            "8"
+          ],
+          "previous_tokens": [
+            "¹⁄2",
+            "*23M",
+            "1"
+          ],
+          "following_tokens": [
+            "𐄁",
+            "CYP",
+            "8"
+          ]
+        },
+        {
+          "document": "HT34",
+          "object": "HT34",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "KI-RO",
+            "37"
+          ],
+          "previous_tokens": [
+            "100",
+            "PA3",
+            "70"
+          ],
+          "following_tokens": [
+            "37",
+            "E+KA",
+            "¹⁄₁₆"
+          ]
+        },
+        {
+          "document": "HT37",
+          "object": "HT37",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "KI-RO",
+            "𐄁"
+          ],
+          "previous_tokens": [
+            "𐝫",
+            "KI-*310-RE",
+            "1"
+          ],
+          "following_tokens": [
+            "𐄁",
+            "KA-KI",
+            "11"
+          ]
+        },
+        {
+          "document": "HT55a",
+          "object": "HT55",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "KI-RO",
+            "𐄁"
+          ],
+          "previous_tokens": [],
+          "following_tokens": [
+            "𐄁",
+            "MA-RE",
+            "1"
+          ]
+        },
+        {
+          "document": "HT88",
+          "object": "HT88",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 7",
+          "row": [
+            "KI-RO",
+            "𐄁"
+          ],
+          "previous_tokens": [
+            "𐄁",
+            "KI-KI-NA",
+            "7"
+          ],
+          "following_tokens": [
+            "𐄁",
+            "KU-PA3-PA3",
+            "1"
+          ]
+        },
+        {
+          "document": "HT93b",
+          "object": "HT93",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 5",
+          "row": [
+            "KI-RO"
+          ],
+          "previous_tokens": [
+            "165",
+            "≈ ¹⁄₆"
+          ],
+          "following_tokens": []
+        },
+        {
+          "document": "HT94b",
+          "object": "HT94",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 9",
+          "row": [
+            "KI-RO",
+            "𐄁"
+          ],
+          "previous_tokens": [],
+          "following_tokens": [
+            "𐄁",
+            "TU-MA",
+            "1"
+          ]
+        },
+        {
+          "document": "HT117a",
+          "object": "HT117",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 9",
+          "row": [
+            "MA-KA-RI-TE",
+            "𐄁",
+            "KI-RO",
+            "𐄁",
+            "U-MI-NA-SI",
+            "𐄁"
+          ],
+          "previous_tokens": [
+            "MA-KA-RI-TE",
+            "𐄁"
+          ],
+          "following_tokens": [
+            "𐄁",
+            "U-MI-NA-SI",
+            "𐄁"
+          ]
+        },
+        {
+          "document": "HT123+124a",
+          "object": "HT123+124",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 6",
+          "row": [
+            "KI-RO",
+            "1",
+            ".3"
+          ],
+          "previous_tokens": [
+            "*308",
+            "8",
+            "¹⁄4"
+          ],
+          "following_tokens": [
+            "1",
+            ".3",
+            "PU-VIN"
+          ]
+        },
+        {
+          "document": "HT123+124a",
+          "object": "HT123+124",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 6",
+          "row": [
+            "KI-RO",
+            ".3"
+          ],
+          "previous_tokens": [
+            "*308",
+            "8",
+            "³⁄4"
+          ],
+          "following_tokens": [
+            ".3",
+            "SA-RU",
+            "OLIV"
+          ]
+        },
+        {
+          "document": "HT123+124a",
+          "object": "HT123+124",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 6",
+          "row": [
+            "KI-RO",
+            "³⁄4"
+          ],
+          "previous_tokens": [
+            "*308",
+            "4",
+            "≈ ¹⁄₆"
+          ],
+          "following_tokens": [
+            "³⁄4",
+            "DA-TU",
+            "OLIV"
+          ]
+        },
+        {
+          "document": "HT123+124a",
+          "object": "HT123+124",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 6",
+          "row": [
+            "KI-RO",
+            "³⁄4"
+          ],
+          "previous_tokens": [
+            "*308",
+            "4",
+            "¹⁄4"
+          ],
+          "following_tokens": [
+            "³⁄4",
+            "KU-RO",
+            "OLIV"
+          ]
+        },
+        {
+          "document": "HT123+124a",
+          "object": "HT123+124",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 6",
+          "row": [
+            "KI-RO",
+            "6"
+          ],
+          "previous_tokens": [
+            "KU-RO",
+            "25",
+            "≈ ¹⁄₆"
+          ],
+          "following_tokens": [
+            "6"
+          ]
+        },
+        {
+          "document": "HT123+124b",
+          "object": "HT123+124",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 6",
+          "row": [
+            "KI-RO",
+            "5"
+          ],
+          "previous_tokens": [
+            "³⁄₈",
+            "KU-RO",
+            "20"
+          ],
+          "following_tokens": [
+            "5"
+          ]
+        }
+      ]
+    },
+    "KI-RI-SI": {
+      "tokens": 1,
+      "document_records": 1,
+      "physical_objects_after_face_join": 1,
+      "site_counts": {
+        "Tylissos": 1
+      },
+      "occurrences": [
+        {
+          "document": "TY3b",
+          "object": "TY3",
+          "site": "Tylissos",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "KI-RI-SI",
+            "OLE+MI",
+            "6"
+          ],
+          "previous_tokens": [],
+          "following_tokens": [
+            "OLE+MI",
+            "6",
+            "—"
+          ]
+        }
+      ]
+    },
+    "KI-RI-TA2": {
+      "tokens": 2,
+      "document_records": 2,
+      "physical_objects_after_face_join": 2,
+      "site_counts": {
+        "Haghia Triada": 2
+      },
+      "occurrences": [
+        {
+          "document": "HT114a",
+          "object": "HT114",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 4",
+          "row": [
+            "KI-RI-TA2"
+          ],
+          "previous_tokens": [],
+          "following_tokens": [
+            "SA-RA2",
+            "GRA",
+            "10"
+          ]
+        },
+        {
+          "document": "HT121",
+          "object": "HT121",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 4",
+          "row": [
+            "KI-RI-TA2",
+            "OLE+QE+DI",
+            "10"
+          ],
+          "previous_tokens": [],
+          "following_tokens": [
+            "OLE+QE+DI",
+            "10",
+            "SA-RA2"
+          ]
+        }
+      ]
+    },
+    "SA-RA2": {
+      "tokens": 20,
+      "document_records": 20,
+      "physical_objects_after_face_join": 19,
+      "site_counts": {
+        "Haghia Triada": 20
+      },
+      "occurrences": [
+        {
+          "document": "HT18",
+          "object": "HT18",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 20",
+          "row": [
+            "SA-RA2",
+            "GRA",
+            "10"
+          ],
+          "previous_tokens": [
+            "2",
+            "*304",
+            "3"
+          ],
+          "following_tokens": [
+            "GRA",
+            "10",
+            "NI"
+          ]
+        },
+        {
+          "document": "HT28a",
+          "object": "HT28",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 13",
+          "row": [
+            "SA-RA2",
+            "OLE+DI",
+            "1"
+          ],
+          "previous_tokens": [
+            "1",
+            "OLE+TU",
+            "𐝉"
+          ],
+          "following_tokens": [
+            "OLE+DI",
+            "1",
+            "NI"
+          ]
+        },
+        {
+          "document": "HT28b",
+          "object": "HT28",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 13",
+          "row": [
+            "SA-RA2",
+            "GRA",
+            "20"
+          ],
+          "previous_tokens": [
+            "𐄁",
+            "U-MI-NA-SI",
+            "𐄁"
+          ],
+          "following_tokens": [
+            "GRA",
+            "20",
+            "OLE+DI"
+          ]
+        },
+        {
+          "document": "HT30",
+          "object": "HT30",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 1",
+          "row": [
+            "SA-RA2",
+            "CYP"
+          ],
+          "previous_tokens": [
+            "SI",
+            "4"
+          ],
+          "following_tokens": [
+            "CYP",
+            "14",
+            "¹⁄2"
+          ]
+        },
+        {
+          "document": "HT32",
+          "object": "HT32",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 1",
+          "row": [
+            "SA-RA2",
+            "𐄁",
+            "*308",
+            "¹⁄2"
+          ],
+          "previous_tokens": [
+            "*307"
+          ],
+          "following_tokens": [
+            "𐄁",
+            "*308",
+            "¹⁄2"
+          ]
+        },
+        {
+          "document": "HT33",
+          "object": "HT33",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 1",
+          "row": [
+            "SA-RA2",
+            "𐄁",
+            "*401+*304"
+          ],
+          "previous_tokens": [],
+          "following_tokens": [
+            "𐄁",
+            "*401+*304",
+            "QA2+[?]+RE+PU"
+          ]
+        },
+        {
+          "document": "HT34",
+          "object": "HT34",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "SA-RA2",
+            "𐄁",
+            "MI+JA+KA"
+          ],
+          "previous_tokens": [
+            "𐄁",
+            "SI-*516",
+            "𐄁"
+          ],
+          "following_tokens": [
+            "𐄁",
+            "MI+JA+KA",
+            "𐝫"
+          ]
+        },
+        {
+          "document": "HT90",
+          "object": "HT90",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 2",
+          "row": [
+            "SA-RA2",
+            "GRA",
+            "20"
+          ],
+          "previous_tokens": [
+            "I-KU-RI-NA"
+          ],
+          "following_tokens": [
+            "GRA",
+            "20",
+            "NI"
+          ]
+        },
+        {
+          "document": "HT93a",
+          "object": "HT93",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 5",
+          "row": [
+            "SA-RA2",
+            "20"
+          ],
+          "previous_tokens": [
+            "I-GRA+PA",
+            "26",
+            "³⁄4"
+          ],
+          "following_tokens": [
+            "20",
+            "QA-QA-RU",
+            "𐄁"
+          ]
+        },
+        {
+          "document": "HT94a",
+          "object": "HT94",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 9",
+          "row": [
+            "SA-RA2",
+            "CYP",
+            "5"
+          ],
+          "previous_tokens": [
+            "4",
+            "KU-RO",
+            "110"
+          ],
+          "following_tokens": [
+            "CYP",
+            "5",
+            "NI"
+          ]
+        },
+        {
+          "document": "HT97b",
+          "object": "HT97",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 7",
+          "row": [
+            "SA-RA2"
+          ],
+          "previous_tokens": [],
+          "following_tokens": []
+        },
+        {
+          "document": "HT99a",
+          "object": "HT99",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 2",
+          "row": [
+            "SA-RA2",
+            "CYP",
+            "4"
+          ],
+          "previous_tokens": [
+            "A-DU",
+            "𐄁"
+          ],
+          "following_tokens": [
+            "CYP",
+            "4",
+            "NI"
+          ]
+        },
+        {
+          "document": "HT100",
+          "object": "HT100",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "SA-RA2",
+            "CYP",
+            "5",
+            "¹⁄4"
+          ],
+          "previous_tokens": [
+            "16",
+            "KU-RO",
+            "97"
+          ],
+          "following_tokens": [
+            "CYP",
+            "5",
+            "¹⁄4"
+          ]
+        },
+        {
+          "document": "HT101",
+          "object": "HT101",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 2",
+          "row": [
+            "SA-RA2",
+            "GRA",
+            "41"
+          ],
+          "previous_tokens": [
+            "8",
+            "OLE+KI",
+            "2"
+          ],
+          "following_tokens": [
+            "GRA",
+            "41",
+            "OLE"
+          ]
+        },
+        {
+          "document": "HT102",
+          "object": "HT102",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 5",
+          "row": [
+            "SA-RA2",
+            "GRA",
+            "976"
+          ],
+          "previous_tokens": [
+            "KA-PA"
+          ],
+          "following_tokens": [
+            "GRA",
+            "976",
+            "PA3-NI"
+          ]
+        },
+        {
+          "document": "HT105",
+          "object": "HT105",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "SA-RA2",
+            "𐄁",
+            "VIR+[?]",
+            "235"
+          ],
+          "previous_tokens": [
+            "𐝫",
+            "VIR+[?]",
+            "234"
+          ],
+          "following_tokens": [
+            "𐄁",
+            "VIR+[?]",
+            "235"
+          ]
+        },
+        {
+          "document": "HT114a",
+          "object": "HT114",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 4",
+          "row": [
+            "SA-RA2",
+            "GRA",
+            "10"
+          ],
+          "previous_tokens": [
+            "KI-RI-TA2"
+          ],
+          "following_tokens": [
+            "GRA",
+            "10",
+            "OLE"
+          ]
+        },
+        {
+          "document": "HT121",
+          "object": "HT121",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 4",
+          "row": [
+            "SA-RA2",
+            "GRA",
+            "5"
+          ],
+          "previous_tokens": [
+            "KI-RI-TA2",
+            "OLE+QE+DI",
+            "10"
+          ],
+          "following_tokens": [
+            "GRA",
+            "5",
+            "OLE"
+          ]
+        },
+        {
+          "document": "HT125a",
+          "object": "HT125",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "SA-RA2",
+            "GRA",
+            "2"
+          ],
+          "previous_tokens": [
+            "OLE+MI",
+            "1",
+            "¹⁄2"
+          ],
+          "following_tokens": [
+            "GRA",
+            "2",
+            "OLE"
+          ]
+        },
+        {
+          "document": "HT130",
+          "object": "HT130",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 19",
+          "row": [
+            "SA-RA2",
+            "CYP"
+          ],
+          "previous_tokens": [
+            "𐝫",
+            "SI",
+            "3"
+          ],
+          "following_tokens": [
+            "CYP",
+            "𐝫",
+            "RA2"
+          ]
+        }
+      ]
+    }
+  },
+  "limits": [
+    "Exact normalized transcription-string counts, not secure independent phonetic readings.",
+    "Subscript numerals are normalized for matching only.",
+    "No phonological reconstruction, morpheme segmentation or semantic translation is inferred by this frequency scan.",
+    "The candidate list is selected from published Kartvelian and Semitic proposals, not a blind or exhaustive lexicon.",
+    "The digital corpus is not a fresh facsimile re-edition; damaged, uncertain and restored readings remain as supplied."
+  ]
+}
