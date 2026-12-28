@@ -1,0 +1,253 @@
+{
+  "audit_id": "LA-LAB-ACCOUNTING-CONTROL-2026-12-28-001",
+  "date": "2026-12-28",
+  "source": {
+    "repository": "mwenge/lineara.xyz",
+    "file": "LinearAInscriptions.js",
+    "commit": "43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a",
+    "sha256": "4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c",
+    "git_blob_sha": "ef41c58802a3135f295072ba60fc0df39450a10c"
+  },
+  "method": {
+    "parsed_as_data_only": true,
+    "no_javascript_execution": true,
+    "arithmetic": "exact rational fractions; positive Aegean integers decoded from raw sign characters",
+    "row_eligibility": "quantity follows the text labels with no gaps; rows with loss, restoration or uncertainty marks are excluded",
+    "match_rule": "labelled quantity equals sum of 2 to 12 immediately preceding eligible row quantities within same continuous block",
+    "support": "Tablet",
+    "external_reference": "emollick/linear-A/scripts/fraction_accounting.py",
+    "limitations": [
+      "This is a retrospective structural test, not a blind decipherment.",
+      "Parsed rows inherit the upstream dataset's row segmentation and are not guaranteed to reproduce physical tablet lines in every case.",
+      "A matching total supports a summation-marker function, but does not by itself prove a lexical translation.",
+      "The permutation p-values cited below belong to the external reference repository's 4,999-permutation analysis; this independent pass reproduced exact sums and object matches, not the random permutation run."
+    ]
+  },
+  "corpus": {
+    "document_records": 1721,
+    "tablet_eligible_rows": 758,
+    "integer_rows": 606,
+    "fractional_rows": 152,
+    "continuous_blocks_minimum_three_rows": 97,
+    "objects_with_blocks": 76,
+    "KU_RO_eligible_numeric_positions": 19,
+    "KI_RO_eligible_numeric_positions": 4
+  },
+  "KU_RO": {
+    "matching_objects": 8,
+    "matches": [
+      {
+        "document": "HT9b",
+        "object": "HT9",
+        "addends": [
+          "3",
+          "3",
+          "8",
+          "2",
+          "2",
+          "2",
+          "4"
+        ],
+        "total": "24"
+      },
+      {
+        "document": "HT11b",
+        "object": "HT11",
+        "addends": [
+          "40",
+          "30",
+          "50",
+          "30",
+          "30"
+        ],
+        "total": "180"
+      },
+      {
+        "document": "HT88",
+        "object": "HT88",
+        "addends": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "total": "6"
+      },
+      {
+        "document": "HT89",
+        "object": "HT89",
+        "addends": [
+          "23",
+          "22",
+          "24",
+          "13",
+          "5"
+        ],
+        "total": "87"
+      },
+      {
+        "document": "HT94b",
+        "object": "HT94",
+        "addends": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "total": "5"
+      },
+      {
+        "document": "HT104",
+        "object": "HT104",
+        "addends": [
+          "45+1/2",
+          "20+1/2",
+          "29"
+        ],
+        "total": "95"
+      },
+      {
+        "document": "HT117a",
+        "object": "HT117",
+        "addends": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "total": "10"
+      },
+      {
+        "document": "HT127b",
+        "object": "HT127",
+        "addends": [
+          "156",
+          "72",
+          "24",
+          "15",
+          "11",
+          "14"
+        ],
+        "total": "292"
+      }
+    ],
+    "HT104": {
+      "scribe": "HT Scribe 5",
+      "rows": [
+        {
+          "label": "DA-KU-SE-NE-TI",
+          "quantity": "45+1/2"
+        },
+        {
+          "label": "I-DU-TI",
+          "quantity": "20+1/2"
+        },
+        {
+          "label": "PA-DA-SU-TI",
+          "quantity": "29"
+        },
+        {
+          "label": "KU-RO",
+          "quantity": "95"
+        }
+      ],
+      "exact_equation": "45+1/2 + 20+1/2 + 29 = 95"
+    },
+    "external_reference_permutation_result": {
+      "permutations": 4999,
+      "seed": 20260914,
+      "matching_objects": 8,
+      "permutation_p": 0.0002,
+      "max_statistic_adjusted_p": 0.0002,
+      "excluding_HT127_matching_objects": 7,
+      "excluding_HT127_permutation_p": 0.0002
+    },
+    "unmatched_positions": [
+      {
+        "document": "HT9a",
+        "quantity": "31+3/4"
+      },
+      {
+        "document": "HT11a",
+        "quantity": "10"
+      },
+      {
+        "document": "HT13",
+        "quantity": "130+1/2"
+      },
+      {
+        "document": "HT94a",
+        "quantity": "110"
+      },
+      {
+        "document": "HT100",
+        "quantity": "97"
+      },
+      {
+        "document": "HT102",
+        "quantity": "1060"
+      },
+      {
+        "document": "HT118",
+        "quantity": "30"
+      },
+      {
+        "document": "HT119",
+        "quantity": "160"
+      },
+      {
+        "document": "HT122a",
+        "quantity": "31"
+      },
+      {
+        "document": "HT122b",
+        "quantity": "65"
+      },
+      {
+        "document": "HT123+124a",
+        "quantity": "93+1/2"
+      }
+    ],
+    "interpretation": "Strong evidence that KU-RO functions as a summation/total marker in these administrative accounts. Does not identify the language family or fix the phonetic/etymological value."
+  },
+  "KI_RO": {
+    "eligible_numeric_positions": [
+      {
+        "document": "HT15",
+        "quantity": "400",
+        "context": "*188 / KI-RO / 400"
+      },
+      {
+        "document": "HT30",
+        "quantity": "8",
+        "context": "KI-RO / CYP / 8"
+      },
+      {
+        "document": "HT34",
+        "quantity": "37",
+        "context": "KI-RO / 37"
+      },
+      {
+        "document": "HT123+124a",
+        "quantity": "3/4",
+        "context": "KI-RO / 3/4"
+      }
+    ],
+    "exact_sum_closure_matches": 0,
+    "interpretation": "The tested contexts do not behave like KU-RO in this backward-sum closure test. KI-RO remains semantically unresolved; deficit, balance, outstanding amount or another administrative function remain hypotheses only."
+  },
+  "conclusion": {
+    "KU_RO_function": "summation/total marker strongly supported by 8 exact accounting closures",
+    "KI_RO_function": "not established; no closure match in 4 eligible numeric positions",
+    "broader_linear_A_decipherment": "not achieved by this accounting test"
+  }
+}
