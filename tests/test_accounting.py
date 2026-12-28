@@ -58,3 +58,23 @@ def test_fractional_ku_ro_sum_is_exact():
     assert observed == {"KU-RO": 1}
     assert matches[0]["terms"] == ["45+1/2", "20+1/2", "29"]
     assert matches[0]["total"] == "95"
+
+
+def test_visible_number_followed_by_terminal_break_is_reported_separately():
+    from linear_a_lab.accounting import terminal_break_quantity_positions
+
+    loss = chr(0x1076B)
+    docs = {
+        "HT123+124b": {
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "scribe": "HT Scribe 6",
+            "transliteratedWords": ["KU-RO", "20", "\n", "KI-RO", "5", "\n"],
+            "words": [chr(0x10600), _aegean_integer(20), "\n",
+                      chr(0x10601), _aegean_integer(5) + loss, "\n"],
+        }
+    }
+    positions = terminal_break_quantity_positions(docs, "KI-RO")
+    assert len(positions) == 1
+    assert positions[0]["visible_quantity"] == 5
+    assert positions[0]["document"] == "HT123+124b"
