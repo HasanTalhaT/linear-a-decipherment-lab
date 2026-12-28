@@ -93,3 +93,5 @@ Expected SHA-256: `4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a577
 - [Kartvelian correspondence ledger and falsifiable sound-change tests](docs/KARTVELIAN_CORRESPONDENCE_LEDGER_2026-12-28.md)
 - [Machine-readable Kartvelian correspondence ledger](results/kartvelian-correspondence-ledger-2026-12-28.json)
 - [Independent Kartvelian phonology audit: sonants, ablaut and Zan l/r](docs/KARTVELIAN_PHONOLOGICAL_EVIDENCE_AUDIT_2026-12-28.md)
+
+- [Kartvelian KU/KI CV-spelling bridge and sign-value tests](docs/KARTVELIAN_PHONOLOGICAL_EVIDENCE_AUDIT_2026-12-28.md)
