@@ -1,0 +1,115 @@
+{
+  "audit_id": "LA-LAB-KI-RO-CONTEXT-AUDIT-2026-12-28-001",
+  "date": "2026-12-28",
+  "source": {
+    "repo": "mwenge/lineara.xyz",
+    "file": "LinearAInscriptions.js",
+    "commit": "43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a",
+    "sha256": "4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c"
+  },
+  "counts": {
+    "raw_full_KI_RO_tokens": 16,
+    "document_records": 12,
+    "HT1_contested": "Uchitel 2002-2003 p.84 n.9 argues HT1 ki-ro is likely a misspelling of personal name ki-da-ro; do not treat as secure lexical attestation.",
+    "other_raw_tokens": 15
+  },
+  "attestations": [
+    {
+      "document": "HT1",
+      "occurrences": 1,
+      "form": "KI-RO 197",
+      "context": "followed by names and amounts",
+      "status": "contested; Uchitel suggests misspelling of KI-DA-RO"
+    },
+    {
+      "document": "HT15",
+      "occurrences": 1,
+      "form": "*188 KI-RO 400",
+      "context": "administrative numeric list",
+      "status": "full written form; exact function remains context-specific"
+    },
+    {
+      "document": "HT30",
+      "occurrences": 1,
+      "form": "KI-RO heading",
+      "context": "paired agricultural commodity lists under SA-RA2 and KI-RO; Uchitel argues these lists clarify deficit meaning",
+      "status": "full written heading"
+    },
+    {
+      "document": "HT34",
+      "occurrences": 1,
+      "form": "KI-RO 37",
+      "context": "numeric list",
+      "status": "full written form"
+    },
+    {
+      "document": "HT37",
+      "occurrences": 1,
+      "form": "KI-RO heading",
+      "context": "followed by items and quantities",
+      "status": "full written heading"
+    },
+    {
+      "document": "HT55a",
+      "occurrences": 1,
+      "form": "KI-RO heading",
+      "context": "followed by word/quantity list",
+      "status": "full written heading"
+    },
+    {
+      "document": "HT88",
+      "occurrences": 1,
+      "form": "KI-RO heading",
+      "context": "personal names followed by 1; list interpreted by Uchitel as missing personnel; total at end",
+      "status": "full written heading"
+    },
+    {
+      "document": "HT93b",
+      "occurrences": 1,
+      "form": "KI-RO",
+      "context": "at broken end of tablet",
+      "status": "text ends at sign; no secure quantity attached"
+    },
+    {
+      "document": "HT94b",
+      "occurrences": 1,
+      "form": "KI-RO heading",
+      "context": "names TU-MA 1 and PA-TA-NE 1 under KI-RO; Uchitel interprets as missing persons from KA-PA personnel list",
+      "status": "full written heading"
+    },
+    {
+      "document": "HT117a",
+      "occurrences": 1,
+      "form": "MA-KA-RI-TE KI-RO U-MI-NA-SI",
+      "context": "followed by list of names with 1; Uchitel suggests phrase explains worker absence",
+      "status": "full written phrase"
+    },
+    {
+      "document": "HT123+124a",
+      "occurrences": 5,
+      "form": "KI-RO with quantities",
+      "context": "recipient/account rows and closing KI-RO 6; contrasted with KU-RO totals; A711 X value unknown",
+      "status": "full written forms; quantitative reconstruction uncertain"
+    },
+    {
+      "document": "HT123+124b",
+      "occurrences": 1,
+      "form": "KI-RO 5",
+      "context": "after KU-RO20 at broken end",
+      "status": "full written form but terminal break and disputed arithmetic"
+    }
+  ],
+  "external_scholarship": {
+    "Uchitel_2002_2003": "Interprets KI-RO as deficit opposite KU-RO; HT94b/HT88 mark missing personnel; HT117 contains a possible explanation of worker absence; HT30 and HT123 provide commodity/total contrasts. Also treats HT1 as probably misspelled KI-DA-RO.",
+    "Palmer_1995": "Suggests KI-RO may function like Linear B o-pe-ro 'owing' in some contexts and says KI-RO amounts can be added on HT123; cautions the proposed gloss does not fit all contexts and is not universally known.",
+    "Cash_and_Cash_2012": "Propose fiscal/shortfall reconstruction of HT123a, but depend on disputed sign readings and fraction values.",
+    "Corazza_et_al_2021": "Exclude HT123b from the fraction sample due doubtful readings and arithmetic.",
+    "HT118_single_KI": "The written form is KI, not KI-RO; Montecchi/PAITO/Ariana propose context-specific abbreviation of KI-RO in the deficit column."
+  },
+  "synthesis": {
+    "functional_range": "deficit / missing / shortfall / outstanding amount may be a shared functional range in some administrative lists",
+    "owed_gloss": "possible narrower fiscal interpretation in some contexts, not universal translation",
+    "kiro_v_kuro": "The data support a contextual contrast in some accounts, but not a single invariant syntactic role.",
+    "language_family": "the function of an administrative label does not identify the language family"
+  }
+}
