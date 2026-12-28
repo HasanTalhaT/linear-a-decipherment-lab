@@ -130,3 +130,39 @@ def test_single_ki_usage_audit_distinguishes_direct_intervening_and_non_numeric_
     }
     first = next(row for row in result["occurrences"] if row["document"] == "D1")
     assert first["record_also_contains_full_KI_RO"] is True
+
+
+def test_kiro_context_audit_separates_exact_te_from_final_te_words():
+    from linear_a_lab.accounting import audit_kiro_document_contexts
+
+    base = {
+        "support": "Tablet",
+        "site": "Haghia Triada",
+        "words": [],
+    }
+    docs = {
+        "HT1": {
+            **base,
+            "transliteratedWords": ["KI-RO", "197", "\\n"],
+            "words": [chr(0x10638) + chr(0x10601), _aegean_integer(197), "\\n"],
+        },
+        "HT30": {
+            **base,
+            "transliteratedWords": ["SA-RA₂", "KI-RO", "CYP", "8", "\\n"],
+            "words": [chr(0x10600), chr(0x10638) + chr(0x10601), chr(0x10601), _aegean_integer(8), "\\n"],
+        },
+        "HT94b": {
+            **base,
+            "transliteratedWords": ["KI-RO", "DE-ME-TE", "1", "KU-RO", "5", "\\n"],
+            "words": [chr(0x10638) + chr(0x10601), chr(0x10600), _aegean_integer(1),
+                      chr(0x10642) + chr(0x10601), _aegean_integer(5), "\\n"],
+        },
+    }
+    result = audit_kiro_document_contexts(docs)
+    assert result["raw_full_KI_RO_tokens"] == 3
+    assert result["excluding_HT1"]["full_KI_RO_tokens"] == 2
+    assert result["excluding_HT1"]["objects_after_face_join"] == 2
+    assert result["cooccurrence"]["exact_TE_documents"] == []
+    assert result["cooccurrence"]["final_TE_word_documents"] == ["HT94b"]
+    assert result["cooccurrence"]["SA_RA2_documents"] == ["HT30"]
+    assert result["cooccurrence"]["KU_RO_documents"] == ["HT94b"]
