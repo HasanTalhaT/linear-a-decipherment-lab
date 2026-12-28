@@ -20,6 +20,7 @@ linear-a-lab = "linear_a_lab.cli:main"
 linear-a-replicate = "linear_a_lab.replication:main"
 linear-a-accounting = "linear_a_lab.accounting:main"
 linear-a-lexical-audit = "linear_a_lab.lexical_candidates:main"
+linear-a-pa3-audit = "linear_a_lab.pa3_audit:main"
 linear-a-sign-audit = "linear_a_lab.sign_values:main"
 
 [tool.setuptools.packages.find]
