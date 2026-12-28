@@ -213,3 +213,14 @@ The other strings KI-RI-SI (1), KI-RI-TA2 (2) and SA-RA2 (20) remain separate ex
 The exact-string scanner has been extended with source grouping so the published Kartvelian forms are distinguished from additional unassigned strings. It preserves zeros and contexts. The result is not a phonological or semantic test yet. Next step: freeze sign values and sound-change rules, test the full candidate set on facsimiles, then run blind held-out predictions and frequency-preserving nulls.
 
 See docs/KU-RO_SEMITIC_AND_KARTVELIAN_AUDIT_2026-12-28.md and results/comparative-anchor-frequencies-2026-12-28.json.
+
+
+## 2026-12-28 — Full-corpus lexical scanner: live pinned-source CI and embedded-component audit
+
+The exact-string scanner was strengthened in two ways. First, it now separates independent tokens from syllabic sequences embedded in composite labels. This matters for HT31: `QA-PA3` is not an independent token, but appears in the written transcription as `*815-QA-PA3` above a vessel ideogram. Kvashilava 2021, pp.94–95, discusses this as the HT31 vessel-name sequence. It is not valid to report QA-PA3 simply absent. The same component audit detects `KU-RO` in `PO-TO-KU-RO` (HT122b/HT131b), `KI-RO` in `A-KI-RO` (ARKH4b), `A-JA` in `RE-A-JA` (KH97a) and a long composite on KNZf13, `KU-TA` in `I-KU-TA` (HT35), and `SA-RA2` in `A-SA-RA2` (HT89).
+
+Second, the scanner's row-boundary handling was corrected. The exact token counts had not changed, but the earlier escaped newline comparison could merge a document's rows in the context output. A full-corpus regression now asserts the HT31 row is exactly `*815-QA-PA3 10` and that the embedded KU-RO matches are on HT122b and HT131b.
+
+The GitHub Actions workflow now downloads the pinned upstream file at commit `43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a`, verifies SHA-256 `4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c`, runs the full 1,721-record regression test, and executes the `linear-a-lexical-audit` CLI. The first end-to-end run passed on Python 3.10, 3.11 and 3.12. This validates the real pinned input rather than synthetic fixtures alone.
+
+Source data remain external and are fetched ephemerally in CI; the repository does not redistribute the full GORILA-derived transcription.
