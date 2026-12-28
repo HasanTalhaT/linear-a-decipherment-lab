@@ -147,6 +147,9 @@ Our strict arithmetic audit found four fully eligible KI-RO numeric positions wi
 
 See [KU-RO/KI-RO accounting control](ACCOUNTING_CONTROL_KU-RO_KI-RO_2026-12-28.md) and the machine-readable output in `results/accounting-control-2026-12-28.json`.
 
+**Personnel-list test (2026-12-28):** three separate tablets give an exact count closure from KI-RO heading to KU-RO total. HT88 has six one-unit name entries and KU-RO 6; HT94b has five and KU-RO 5; HT117a has ten and KU-RO 10. This independently reproduces the count relationships discussed by Uchitel (2002–2003, pp.84–85). The arithmetic supports a personnel-list function; the interpretation that these are missing workers still depends on HT94a's KA-PA roster and the wider tablet layout. It does not by itself establish a universal gloss for commodity accounts. See [the KI-RO deficit context audit](KI-RO_DEFICIT_CONTEXT_AUDIT_2026-12-28.md).
+
+
 
 ## H-010 — Single-sign KI may abbreviate KI-RO in HT 118, but is not universally interchangeable
 
