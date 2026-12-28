@@ -236,17 +236,17 @@ def audit_kiro_unit_rosters(docs: dict[str, dict]) -> dict[str, Any]:
                 if not is_lexical(labels[0]):
                     continue
                 entries.append(labels[0])
-            total = next(
-                (
-                    raw_integer(token["raw"])
-                    for token in rows[ku_index]
-                    if token["label"] == "KU-RO"
-                    for following in rows[ku_index]
-                    if following["label"].isdigit()
-                    for token in [following]
-                ),
+            ku_row = rows[ku_index]
+            ku_position = next(
+                (i for i, token in enumerate(ku_row) if token["label"] == "KU-RO"),
                 None,
             )
+            total = None
+            if ku_position is not None:
+                for token in ku_row[ku_position + 1:]:
+                    total = raw_integer(token["raw"])
+                    if total is not None:
+                        break
             row = {
                 "document": doc_id,
                 "object": object_id(doc_id),
