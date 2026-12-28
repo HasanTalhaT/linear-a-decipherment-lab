@@ -108,3 +108,5 @@ Expected SHA-256: `4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a577
 - [Reproducible PA₃ scan module](src/linear_a_lab/pa3_audit.py)
 - [AB81 / conventional KU phonetic-value audit](docs/AB81_PHONETIC_VALUE_AUDIT_2026-12-28.md)
 - [AB81 corpus sign-shape data](results/ab81-phonetic-value-audit-2026-12-28.json)
+
+- AB81 source-layer audit: of 152 single-sign KU-labelled nodules, 150 have blank source transcription, one is a group listing and one is directly transcribed.
