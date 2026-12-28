@@ -147,6 +147,11 @@ def test_candidate_token_audit_normalizes_subscripts_and_joins_faces():
     assert result["forms"]["KA-DI"]["sites"] == {"Zakros": 1}
     assert result["forms"]["QA-PA3"]["token_occurrences"] == 0
     assert "Kvashilava_2021_extended_claims" in result["form_groups"]
+    assert result["form_groups"]["Kvashilava_2021_extended_claims"] == [
+        "PA-I-TO", "KU-KU-DA-RA", "MA-KA-RI-TE",
+        "KA-TI", "KA-DI", "QA-PA3", "A-JA",
+    ]
+    assert result["form_groups"]["Kvashilava_2018_extended_claims"] == ["KU-TA"]
 
 
 def test_candidate_audit_separates_exact_tokens_from_embedded_components():
