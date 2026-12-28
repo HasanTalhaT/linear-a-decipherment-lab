@@ -12,7 +12,7 @@
 | KI-RO / KI-LO | `*ḱil-oj`, derived from the root family `*ḱel-/*ḱal-/*ḱl-`; LA sign read as `ro/*lo` | `*kir-oj / *kil-oj` | Does the Linear A sign have an /l/ value in the required contexts, or does the proposal require /l/ > /r/ or deletion? The edition's /ro/ and proposed /lo/ readings must not be switched ad hoc. |
 | PO-TO-KU-RO | not the main derivation in the 2015 article | `*pot-oj + *kur-oj`, written in the text as `*po-to-ku-roj` | Explain the morphology of the compound: the segmentation proposes two `*-oj` formations, while the printed compound reconstruction shows only one final `-oj`. Is this a compositional allomorphy rule or a notational shortening? |
 
-The notation shift is not, by itself, proof of error. But a reproducible decipherment must state whether it is a change of analysis, a phonetic normalization, or two alternative reconstructions. Until that is clarified, the 2015 and 2021 forms must be stored as separate claims, not merged into one frozen rule set.
+The notation shift is not, by itself, proof of error. The 2015 derivation gives intermediate reduced-grade forms (*ḳr-w-ej/*ḳr-w-aj; *ḳl-w-ej/*ḳl-w-aj); the 2021 article gives canonical CV(S)-root plus -VS-suffix forms (*kur-oj; *kir-oj/*kil-oj). Proto-Kartvelian syllabic sonants can surface with dialectal vowels, so these may be two representations of related stages rather than competing reconstructions. The bridge is plausible, but it must be made explicit for each root. Keep both notations in the data until the paper's phonetic correspondence is demonstrably reconstructed.
 
 ## 2. KU-RO: the 2015 derivation as actually stated
 
@@ -105,3 +105,19 @@ But the crucial mappings still rely on sign values borrowed from Linear B/Cyprio
 - Peruzzi, Emilio. 1956. “Greco miceneo ka-ti.” *Minos* 4, 166.
 - Neumann, Günter. 1961. “Zur Deutung der Zeichenkombinationen 𐀏𐀂 und 𐀏𐀎.” *Kadmos* 1, 175–177.
 - Beekes, Robert. 2010. *Etymological Dictionary of Greek*. Brill, entries for κώθων and κάδος.
+
+
+## 9. Reassessment after independent Kartvelian phonology control
+
+The preliminary ledger described several rules as potentially “high flexibility”. That wording is too blunt. The underlying CK processes have independent support:
+
+- Proto-Kartvelian sonants include syllabic and nonsyllabic allophones; *r̥ and *l̥ occur in defined environments (Gamkrelidze 2008, pp.155–156; Butskhrikidze 2002, pp.89–91).
+- CK nominal ablaut/monovocalism is conditioned by the full versus zero-vocalic form of the suffix and by nominal case paradigms. It is not arbitrary vowel deletion (Gamkrelidze & Machavariani 1965, pp.259, 279, 283, 309; Kvashilava 2016, pp.111–113).
+- The Zan development *l > *r between consonants is a stated, conditioned sound law with comparative examples (Gamkrelidze & Machavariani 1965, p.95; Kvashilava 2015, p.152 n.23).
+- Later CK *o is reported as uncommon and often derived from *we/*wa; this provides a historical route for the K15 *-w-ej/*-w-aj > *-oj analysis (Gamkrelidze & Machavariani 1965, pp.366–368; Kvashilava 2016, p.111 n.4).
+
+The two Kvashilava notations may therefore be compatible representations: K15 exposes the reduced-grade root and the *w-ej/*w-aj development; K21 gives a canonical surface root-plus-suffix notation. That equivalence is plausible, not yet a demonstrated sign-by-sign reconstruction.
+
+The outstanding issue is now more precisely located: **script application**, not the existence of the Kartvelian phonology. The syllabary's Linear B-based K readings do not independently distinguish the CK glottalized/ejective velar *ḳ; the second LA sign has a RO/LO uncertainty because Mycenaean is compared as RO and Cypriot as LO; and no independent sign-level control yet proves that LA KU/KI spell syllabic *r̥/*l̥. The exact C_C environment for each *l > *r application must also be demonstrated.
+
+See [the independent phonological evidence audit](KARTVELIAN_PHONOLOGICAL_EVIDENCE_AUDIT_2026-12-28.md) and [its machine-readable evidence ledger](../results/kartvelian-correspondence-ledger-2026-12-28.json).
