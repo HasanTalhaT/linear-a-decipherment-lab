@@ -42,7 +42,8 @@ def audit_ab81(docs: dict[str, dict]) -> dict[str, Any]:
     docs_with_glyph: set[str] = set()
     objects_with_glyph: set[str] = set()
     docs_by_support: dict[str, set[str]] = {}
-    raw_single_sign_ku = 0
+    raw_exact_single_glyph = 0
+    visible_single_glyph = 0
     empty_transliteration_labels = 0
     alignment_warnings: list[dict[str, Any]] = []
 
@@ -80,6 +81,10 @@ def audit_ab81(docs: dict[str, dict]) -> dict[str, Any]:
                     break
 
             visible = [char for char in raw if char != LOSS_MARK]
+            if raw == AB81_GLYPH:
+                raw_exact_single_glyph += 1
+            if visible == [AB81_GLYPH]:
+                visible_single_glyph += 1
             glyph_positions = [
                 pos for pos, char in enumerate(visible) if char == AB81_GLYPH
             ]
@@ -101,8 +106,6 @@ def audit_ab81(docs: dict[str, dict]) -> dict[str, Any]:
             support_counts[support] += count
             if label == "KU":
                 ku_label_support[support] += 1
-                if visible == [AB81_GLYPH]:
-                    raw_single_sign_ku += 1
             elif label == "":
                 empty_transliteration_labels += count
             if label == "KU-RO":
@@ -148,7 +151,8 @@ def audit_ab81(docs: dict[str, dict]) -> dict[str, Any]:
         },
         "conventional_KU_label": {
             "token_occurrences": label_counts.get("KU", 0),
-            "raw_single_glyph_after_ignoring_loss_mark": raw_single_sign_ku,
+            "raw_exact_single_glyph_token_count": raw_exact_single_glyph,
+            "single_glyph_after_ignoring_loss_mark": visible_single_glyph,
             "support_counts": dict(ku_label_support),
         },
         "KU_RO_control": {
