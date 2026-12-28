@@ -33,3 +33,10 @@ jobs:
           linear-a-sign-audit \
             --source "$LINEAR_A_SOURCE_PATH" \
             --output "$RUNNER_TEMP/ab81-sign-value-audit.json"
+
+      - name: Run PA3 exact-token audit on the pinned corpus
+        run: |
+          linear-a-pa3-audit \
+            --source "$LINEAR_A_SOURCE_PATH" \
+            --output "$RUNNER_TEMP/pa3-ab56-full-corpus-scan.json" \
+            --assert-expected
