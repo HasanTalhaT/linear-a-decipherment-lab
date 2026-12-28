@@ -19,22 +19,22 @@ def test_ab81_audit_counts_glyph_shape_without_assigning_ku_sound():
                 AB81_GLYPH + chr(0x10601),
                 chr(0x10607) + AB81_GLYPH + chr(0x10633),
                 AB81_GLYPH + LOSS_MARK,
-                "\\n",
+                "\n",
             ],
             "transliteratedWords": [
                 "KU",
                 "KU-RO",
                 "A-KU-TA",
                 "KU",
-                "\\n",
+                "\n",
             ],
         },
         "HTWa1": {
             "site": "Haghia Triada",
             "support": "Nodule",
             "scribe": "Wa Scribe 1",
-            "words": [AB81_GLYPH, "\\n"],
-            "transliteratedWords": ["KU", "\\n"],
+            "words": [AB81_GLYPH, "\n"],
+            "transliteratedWords": ["KU", "\n"],
         },
     }
 
