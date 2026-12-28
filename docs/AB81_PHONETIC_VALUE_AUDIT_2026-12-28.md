@@ -59,7 +59,7 @@ We counted the sign shape U+10642 in the raw `words` array, not merely occurrenc
 | AB81 sign occurrences | 308 |
 | Record entries containing AB81 | 265 |
 | Joined physical objects | 248 |
-| Token positions, after ignoring loss marks | 171 whole-token; 91 initial; 33 medial; 13 final |
+| Token positions, after ignoring loss marks | 171 whole-token; 89 initial; 34 medial; 14 final |
 | Transliteration label exactly `KU` | 170 token occurrences |
 | `KU-RO` | 37 token occurrences, 34 record faces, 29 joined objects |
 | `PO-TO-KU-RO` | 2 token occurrences |
@@ -80,9 +80,9 @@ Thus 152 of the 170 one-sign `KU` labels (89.4%) occur on nodules. A single sign
 
 All 37 `KU-RO` records in the pinned source are tablets: 35 from Haghia Triada, one from Phaistos and one from Zakros. The raw sign sequence for each is AB81 followed by AB02, with occasional adjacent loss marks. This is strong evidence for the repeated **written sequence** and its accounting distribution. It is not independent proof that AB81 was pronounced /ku/.
 
-The lineara.eu sign-by-sign layer lists 307 AB81 occurrences in 265 documents. Our pinned raw-word scan finds 308 in the same 265 record entries. The one-token difference is retained as a source-layer discrepancy rather than silently forced to match; the current catalogue itself warns that its word-list, sign-by-sign and SigLA layers come from different sources.
+The lineara.eu sign-by-sign layer lists 307 AB81 occurrences in 265 documents. Our pinned raw-word scan finds 308 in the same 265 record entries. One unlabelled AB81 on KNZg57b is retained from the raw words array; the remaining one-token difference is recorded as a source-layer discrepancy rather than silently forced to match. The current catalogue itself warns that its word-list, sign-by-sign and SigLA layers come from different sources.
 
-Full token-level output and provenance are in `results/ab81-phonetic-value-audit-2026-12-28.json`. The new `linear-a-sign-audit` command reproduces the count from the pinned corpus, and CI now runs it.
+Full token-level output and provenance are in `results/ab81-phonetic-value-audit-2026-12-28.json`. The `linear-a-sign-audit` command now scans every raw word token even when a record has no transliteration labels; CI runs the full-corpus regression. The KNZg57b alignment gap is preserved as a warning rather than dropped.
 
 ## 6. Consequence for the Kartvelian hypothesis
 
