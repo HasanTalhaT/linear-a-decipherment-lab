@@ -175,3 +175,16 @@ All three tablet records close exactly:
 - HT117a: ten entries (U-SU, MI-TU, KU-RA-MU, MA-RU, KU-PA3-NU, TU-JU-MA, U-DI-MI, MI-RU-TA-RA-RE, TE-JA-RE, NA-DA-RE) and KU-RO 10.
 
 This reproduces the count relation in Uchitel's paper and strengthens the personnel-list/deficit interpretation. The arithmetic establishes only that the listed one-unit entries equal the final total. Interpreting those people as absent workers depends on the separate KA-PA roster on HT94a and the wider tablet structure. It does not prove a universal meaning for KIRO in HT123 commodity accounts.
+
+
+## 2026-12-28 — HT123 KI-RO competing-model sensitivity analysis
+
+Added a separate exact-rational test module and two regression tests for HT123a. It keeps the literal GORILA/Explorer-style sum scenario distinct from Cash & Cash's Table 8 differential model.
+
+Under the literal KI-RO amounts 1+X, X, 3/4, 3/4 and a final total of 6, the equation forces X=7/4. If the final total is corrected to 5, it forces X=5/4. If the second entry is read as 2+X and the total remains 6, X=3/4. This shows that the inferred fraction value depends on the contested second-row reading and final numeral.
+
+Cash & Cash (2012) instead model each KI-RO figure as K=(O-V)/5+(T-W), with row baselines (30,7) and (15,3.5), and Table 8 values J=1/2, E=1/4, A=1/20, H=3/10, X=9/20. Exact-rational verification reproduces their rows: 1.45, 2.05, 0.75 and 0.75, total 5. Their preferred solution requires the second KI-RO row to read 2+A rather than the simpler X-only form, and requires the visible final 6[ to be corrected to 5. Monti (2012, Kadmos 51) argues these positive residuals are surpluses, not deficits.
+
+The personnel-list interpretation from Uchitel and the HT88/HT94b/HT117a count closures remains contextually plausible. HT123 does not independently establish a universal "deficit" meaning. The current working functional category for KI-RO is "administrative variance/balance/differential", with direction determined by transaction context.
+
+See docs/HT123_COMPETING_KI-RO_MODELS_2026-12-28.md and results/ht123-competing-models-2026-12-28.json.
