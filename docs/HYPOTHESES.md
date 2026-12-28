@@ -146,3 +146,23 @@ Our strict arithmetic audit found four fully eligible KI-RO numeric positions wi
 **Falsification:** the “owed” model weakens if complete, securely read contexts show KI-RO quantities functioning independently of debts, deficits or fiscal obligations, or if the HT 123/118 relations disappear after reliable re-edition. It would strengthen if independent tablets repeatedly show KI-RO amounts as calculated residuals/obligations under a consistent, pre-registered accounting rule.
 
 See [KU-RO/KI-RO accounting control](ACCOUNTING_CONTROL_KU-RO_KI-RO_2026-12-28.md) and the machine-readable output in `results/accounting-control-2026-12-28.json`.
+
+
+## H-010 — Single-sign KI may abbreviate KI-RO in HT 118, but is not universally interchangeable
+
+**Status:** strong context-specific abbreviation proposal for HT 118; other uses unresolved.
+
+The pinned 1,721-record corpus contains 19 standalone `KI` occurrences in 15 documents. Ten occur in numeric rows: nine are followed directly by a quantity and one (KH7a) has an intervening sign before the quantity. Nine further occurrences have no quantity in the same parsed row. All ten numeric contexts are tablets; eight are from Haghia Triada, one from Tylissos and one from Khania. None of the records containing a standalone KI in this scan also contains a full written `KI-RO` token.
+
+HT 118 provides the strongest case for an abbreviation:
+`KI 10`, `KI 4`, `KI 1`, then final `KI 15`; the first three values sum exactly to the last (10+4+1=15). In the pig account, this appears to form a deficit/shortfall column. Montecchi (2008; printed 2010, pp.313–326) is summarized by the PAITO Project as arguing that KI is certainly an abbreviation of KI-RO in HT 118. The Ariana Project also records the proposal, citing Raison & Pope (1978, pp.147–148).
+
+The expansion should not be generalized automatically. Montecchi is summarized as treating HT49a, HT97a and HT100 as possible roster/category labels rather than the same abbreviation. TY3a's KI 5 appears among oil/commodity entries. KH7a has KI followed by *334 and then 4. Nine other occurrences have no same-row quantity. Thus the sign may have several functions across text types.
+
+**Competing models:** (1) KI is a short spelling/abbreviation of KI-RO meaning deficit/owed in HT118; (2) KI is a personnel/category label on roster tablets; (3) KI is a commodity or transaction classifier in TY3a/KH7a; (4) KI has more than one function in different administrative genres; (5) the sign is syllabic in other lexical contexts.
+
+**Tests:** compare all 19 sign positions with SigLA and GORILA; reconstruct the HT118 column layout; test roster, commodity and deficit contexts separately; do not replace KI with KI-RO in any new text unless the accounting syntax independently supports it.
+
+**Falsification:** a universal KI=KI-RO expansion is falsified by secure contexts in which KI behaves as a distinct category/commodity marker. The HT118-specific abbreviation weakens if the facsimile or re-edition shows that KI is not in the deficit column or the 10+4+1=15 alignment is not original.
+
+See [single-KI context audit](SINGLE_KI_CONTEXT_AUDIT_2026-12-28.md) and its machine-readable counts in `results/single-KI-context-audit-2026-12-28.json`.
