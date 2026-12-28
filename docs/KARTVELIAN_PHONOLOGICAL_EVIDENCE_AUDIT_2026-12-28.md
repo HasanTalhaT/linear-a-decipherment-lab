@@ -178,3 +178,18 @@ For the proposed CK `*ḳr-w-ej/*ḳr-w-aj > *ḳr-oj` comparison, the conventio
 The appropriate conclusion is therefore not that the Kartvelian proposal is refuted. It is that **AB81=KU is a prerequisite sign-value hypothesis**, not a settled input. The Kartvelian etymology must be scored conditionally until that value is independently supported.
 
 The full sign-shape data, with the source checksum and counts, are in [the AB81 audit](AB81_PHONETIC_VALUE_AUDIT_2026-12-28.md) and [machine-readable results](../results/ab81-phonetic-value-audit-2026-12-28.json).
+
+
+## 11. Distinguish derived one-sign nodule labels from primary tablet transcriptions
+
+The 152 one-sign nodule tokens that the digital layer labels `KU` are not 152 independent phonetic attestations. A source-field audit shows that 150 have an empty `transcription` field; HTWa1471 has a superscript group listing (not a direct transcription of each referenced object); only HTWd1617 has a nonempty source transcription consisting of AB81 alone. The same source separately marks several nodule pages as derived because the raw transcription is empty or is a group list (e.g. HTWa1471 and HTWa1587).
+
+This means the conventional `KU` label on those nodules is a derived-layer assignment, not a direct transcription attested independently from the object text. It cannot be used as 152 confirmations of /ku/.
+
+The tablet evidence is better:
+- All 37 `KU-RO` occurrences have nonempty source transcription, and all use the raw sequence AB81+AB02.
+- All 16 single-token `KU` tablet entries have nonempty source transcription.
+- HT117a has six AB81 sign positions in a longer text, including `KU-RO`, `KU-RA-MU`, two AB81 signs in `KU-KU-DA-RA` and `DA-NE-KU-TI`.
+- ZA10a has AB81 in `A-KU-MI-NA` and `A-DU-KU-MI-NA`.
+
+The core challenge therefore narrows: can the phonetic value of AB81 be independently established from its use in secure, primary tablet transcriptions, without importing the Linear B KU value? The nodules remain useful for paleographic distribution and scribal habits, but their derived `KU` labels should be down-weighted in a phonetic test.
