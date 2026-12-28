@@ -97,3 +97,12 @@ Third-party transcriptions, photographs, drawings and databases retain their own
 - Orazio Monti, “Observations sur Quelques Tablettes en Linéaire A,” *Kadmos* 51 (2012), 33–49, DOI: https://doi.org/10.1515/kadmos-2012-0003. Challenges a universal deficit reading of KI-RO on the basis of the positive residuals in Cash & Cash's HT123a model.
 - Barbara Montecchi, *Contare a Haghia Triada. Le tavolette in lineare A, i documenti sigillati e il sistema economico-amministrativo nel TM IB* (2019), pp.147–149 on HT123/fractions; institutional record: https://iris.cnr.it/handle/20.500.14243/362416
 - Independent 2026 computational audit and its explicit prior-art review: https://github.com/deemkeen/linear-a-arithmetic/blob/main/LITERATUR.md and https://github.com/deemkeen/linear-a-arithmetic/blob/main/test_kiro_columns.py
+
+## Semitic and Common Kartvelian comparisons
+
+- Yves Duhoux, “Linéaire A ku-ro, ‘total’ vel sim.: sémitique ou langue ‘exotique’?”, *Kadmos* 50 (2012), 1–13. [De Gruyter issue record](https://www.degruyterbrill.com/journal/key/kadm/50/1/html); [full-text copy](https://www.academia.edu/26457469/Lin%C3%A9aire_A_ku_ro_total_vel_sim_s%C3%A9mitique_ou_langue_exotique_).
+- Gia Kvashilava, “Interpretation of the Common Kartvelian Linear A Script Sequences ku-ro and ki-ro,” *Issues of Linguistics*, Ivane Javakhishvili Tbilisi State University (2015), pp.139–160: https://press.tsu.ge/data/file_db/elzhurnalebi/Enatmecniereba-2015.pdf
+- Gia Kvashilava, “On Decipherment of the Inscriptions of Linear A in the Common Kartvelian Language,” *Pro Georgia: Journal of Kartvelological Studies* 31 (2021), 83–100: https://iverieli.nplg.gov.ge/bitstream/1234/529060/1/Pro_Georgia_2021_N31.pdf
+- Gia Kvashilava, “On The Decipherment of Linear A Words Ku-Ro and Ki-Ro in the Common Kartvelian Language,” GLOCAL COMELA 2021 conference-session abstract: https://glocal.soas.ac.uk/comela2021-55/
+- Gia Kvashilava, “On the Decipherment of the Linear A Words Ku-Ro and Ki-Ro in the Common Kartvelian Language,” *Proceedings of the 2nd International Conference on Social Sciences in the 21st Century* (2020): https://www.ics21.org/abstract-of-2nd-round/12-611/
+- Robert Bender, “Chance CVC Correspondences in Unrelated Languages,” *Language* 45 (1969), 519–531. Cited by Duhoux for chance-match baselines.
