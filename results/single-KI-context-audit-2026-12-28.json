@@ -1,0 +1,165 @@
+{
+  "audit_id": "LA-LAB-SINGLE-KI-CONTEXT-AUDIT-2026-12-28-001",
+  "date": "2026-12-28",
+  "source": {
+    "repo": "mwenge/lineara.xyz",
+    "file": "LinearAInscriptions.js",
+    "commit": "43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a",
+    "sha256": "4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c"
+  },
+  "counts": {
+    "single_KI_occurrences": 19,
+    "document_records": 15,
+    "followed_immediately_by_quantity": 9,
+    "quantity_after_intervening_sign": 1,
+    "no_quantity_in_same_row": 9,
+    "full_KI_RO_numeric_rows_same_source": 9,
+    "all_single_KI_rows_in_same_document_as_full_KI_RO": 0
+  },
+  "site_counts": {
+    "Haghia Triada": 11,
+    "Zakros": 2,
+    "Kea": 1,
+    "Khania": 1,
+    "Thera": 1,
+    "Tylissos": 1,
+    "Arkhalkhori": 1,
+    "Kalo Chorafi": 1
+  },
+  "support_counts": {
+    "Tablet": 17,
+    "Clay vessel": 2
+  },
+  "numeric_contexts": [
+    {
+      "doc": "HT49a",
+      "scribe": null,
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "form": "KI 1",
+      "occurrences": 2,
+      "certainty": "one quantity is followed by terminal break marker; record notes several damaged entries",
+      "context": "short allocation/roster sequence"
+    },
+    {
+      "doc": "HT97a",
+      "scribe": "HT Scribe 7",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "form": "KI 3",
+      "occurrences": 1,
+      "context": "personnel/commodity roster after JU 15 and before ZU 5"
+    },
+    {
+      "doc": "HT100",
+      "scribe": null,
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "form": "KI 2",
+      "occurrences": 1,
+      "context": "administrative list preceding KU-RO 97; nearby entries include VIR+KA, TI+A, *305, VIR+*313a"
+    },
+    {
+      "doc": "HT118",
+      "scribe": "HT Scribe 3",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "form": "KI 10 / KI 4 / KI 1 / KI 15",
+      "occurrences": 4,
+      "context": "pig-account deficit column; 10+4+1=15; first three KI rows correspond to named recipients, final KI15 repeats the sum"
+    },
+    {
+      "doc": "TY3a",
+      "scribe": null,
+      "site": "Tylissos",
+      "support": "Tablet",
+      "form": "KI 5",
+      "occurrences": 1,
+      "context": "appears among OLE/olive-oil labels"
+    },
+    {
+      "doc": "KH7a",
+      "scribe": "KH Scribe 2",
+      "site": "Khania",
+      "support": "Tablet",
+      "form": "KI *334 4",
+      "occurrences": 1,
+      "context": "KI and *334 precede amount 4; quantity is not adjacent to KI"
+    }
+  ],
+  "non_numeric_contexts": [
+    {
+      "doc": "HT54b",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "form": "KI"
+    },
+    {
+      "doc": "HT81",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "form": "KI"
+    },
+    {
+      "doc": "HT154.",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "form": "KI"
+    },
+    {
+      "doc": "KEZb3",
+      "site": "Kea",
+      "support": "Clay vessel",
+      "form": "KI"
+    },
+    {
+      "doc": "THEfr.1",
+      "site": "Thera",
+      "support": "Tablet",
+      "form": "KI"
+    },
+    {
+      "doc": "ZA21b",
+      "site": "Zakros",
+      "support": "Tablet",
+      "form": "KI"
+    },
+    {
+      "doc": "ZA26a",
+      "site": "Zakros",
+      "support": "Tablet",
+      "form": "KI"
+    },
+    {
+      "doc": "ARKH1a",
+      "site": "Arkhalkhori",
+      "support": "Tablet",
+      "form": "KI"
+    },
+    {
+      "doc": "KKHZb1",
+      "site": "Kalo Chorafi",
+      "support": "Clay vessel",
+      "form": "KI"
+    }
+  ],
+  "external_interpretations": {
+    "HT118": "Montecchi 2008 (volume dated 2008, printed 2010, pp.313–326) argues AB67/KI is certainly an abbreviation of KI-RO in this pig-account, where KI quantities total the deficit: 10+4+1=15. The PAITO project presents this as a context-specific reading, not a universal meaning.",
+    "other_rosters": "Montecchi 2008 is summarized as treating KI on HT49a, HT97a and HT100 differently, plausibly as a label for a group/category of people, rather than an abbreviation of KI-RO in every case.",
+    "TY3a": "KI 5 occurs among oil entries, and may be a commodity/category marker; its function is not established.",
+    "other_uses": "Single KI also occurs without a number on tablets, seals/vessels and other records, showing that the sign is not restricted to an owed-amount abbreviation.",
+    "Raison_Pope": "The Ariana Project records the proposal that KI abbreviates KI-RO in HT118 (Raison & Pope 1978, pp.147–148)."
+  },
+  "conclusions": {
+    "context_specific_HT118_abbreviation": "plausible and supported by the exact 10+4+1=15 deficit-column structure and scholarly commentary",
+    "universal_KI_equals_KI_RO": "not supported",
+    "other_KI_number_contexts": "ambiguous; may mark people, categories or commodities",
+    "sign_value": "The written sign is AB67 / conventional KI; a logographic abbreviation function in HT118 does not establish its phonetic or lexical value elsewhere.",
+    "language_identification": "not determined by this contextual sign-role audit"
+  },
+  "method_limits": [
+    "Counts derive from a pinned transcription dataset, not a fresh facsimile re-edition.",
+    "The classifications of rosters and commodity rows are editorial context, not translated content.",
+    "A sign may be syllabic in words and logographic/abbreviatory in administrative contexts."
+  ]
+}
