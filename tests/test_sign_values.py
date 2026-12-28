@@ -50,6 +50,8 @@ def test_ab81_audit_counts_glyph_shape_without_assigning_ku_sound():
     assert result["transliteration_label_counts"]["KU"] == 3
     assert result["transliteration_label_counts"]["KU-RO"] == 1
     assert result["KU_RO_control"]["all_occurrences_use_AB81_plus_AB02_after_ignoring_loss_marks"] is True
+    assert result["conventional_KU_label"]["raw_exact_single_glyph_token_count"] == 2
+    assert result["conventional_KU_label"]["single_glyph_after_ignoring_loss_mark"] == 3
     assert result["conventional_KU_label"]["support_counts"] == {
         "Tablet": 2,
         "Nodule": 1,
@@ -75,7 +77,8 @@ def test_pinned_full_corpus_ab81_sign_audit():
         "final": 13,
     }
     assert result["conventional_KU_label"]["token_occurrences"] == 170
-    assert result["conventional_KU_label"]["raw_single_glyph_after_ignoring_loss_mark"] == 158
+    assert result["conventional_KU_label"]["raw_exact_single_glyph_token_count"] == 158
+    assert result["conventional_KU_label"]["single_glyph_after_ignoring_loss_mark"] == 171
     assert result["conventional_KU_label"]["support_counts"] == {
         "Tablet": 16,
         "Nodule": 152,
