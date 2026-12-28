@@ -30,3 +30,56 @@ Do not select a language family from lexical resemblance; use no glosses in toke
 A focused pass returned 271 tokens across 269 document records: 239 standalone tokens in 237 records and 32 embedded tokens in 32 records. 234 standalone occurrences are on nodules. No embedded occurrence in this subset is on a nodule.
 
 This supports a support-conditioned function hypothesis, but does not prove standalone A301 is a logogram or embedded A301 is phonetic. The next decisive step is to compare SigLA position-level role, certainty, face and erasure data against facsimiles and GORILA/RILA-S1 readings.
+
+  
+## 2026-12-28 — External audit of the Semitic/Tinitic proposal
+
+The current December 2026 preprint and its A-M language-identification suite were reviewed alongside the earlier August 2026 version and an independent September 2026 reproducibility audit. This was a documentary/methodological review; the December A-M code was not independently rerun in this pass.
+
+### Current December 2026 claim
+
+Tom di Mino's December preprint classifies Linear A as "Tinitic", an independent Central Semitic branch. It proposes a full reading of the Iouktas libation formula and a large lexicon. The publication identifies itself as a preprint. Its claimed sign values, word meanings and translations remain hypotheses pending independent assessment.
+
+### A-M test suite: what the author's own results support
+
+- A (word shape) and B (Kober trios): Semitic ranks first, but neither passes its permutation test.
+- C (liturgy cohesion), E (verbal edge frames) and I (bound-affix morphology): explicitly exploratory/inconclusive.
+- D (pre-linguistic semantic anchors): strong Semitic signal on a small, curated anchor set; the reported result is notable but does not by itself establish grammatical productivity or a language branch.
+- F (ligature acrophony): an auxiliary result on a small sample; requires independent paleographic and phonological replication.
+- G (formula variants): reports fits to a small set of formula pairs but does not score rival languages, so it cannot identify a language family.
+- H (onomastics): weakens under a frequency-safe null and does not provide robust branch identification.
+- J (dictionary audit) and K (fraction audit): useful alternative checks, but their inputs overlap the same semantic anchor material used elsewhere. Do not count D, J and K as three independent confirmations.
+- L (backward-projection stress test): a useful safeguard, but it is an internal model check rather than an external decipherment key.
+- M (QAP / auxiliary analysis): described by the author as conditional and overlapping earlier evidence; the whole-corpus QAP result is exploratory.
+
+The suite's positive results are meaningful enough to warrant replication. The weaker and inconclusive tests matter just as much: the current evidence does not yet establish a stable productive grammar, and the specifically Central Semitic classification is more specific than the tests securely demonstrate.
+
+### External September audit: scope and results
+
+Kris Bennett's public project, "A fair test of Ya Diktu", audited the August 12, 2026 preprint version. It is not an audit of the December 2026 60-page revision. Its own stated scope is spelling/root matching; it did not test contextual meaning, and its author explicitly says it cannot decide whether Linear A is Semitic.
+
+The audit reproduced most corpus counts and many of the paper's readings, which is a positive result. It also reverse-engineered 66 spelling rules, 19 of which were used in the earlier paper without being stated explicitly. Its matcher reproduced 86 of 89 readings using the recovered rules. In a broad word-root matching exercise, real Linear A, shuffled words and synthetic words matched Hebrew roots at similar rates. For the earlier version's *301=/na/ claim, the proposed value ranked fifth among 27 candidate values in the audit's metric; the audit's own controls also showed that its metric could rank a known sign value very poorly, so this result weakens the claimed uniqueness but does not disprove /na/.
+
+The most important circularity test concerned rules introduced only in the passage where the matching word was interpreted. Of the 31 readings that survived using only explicitly stated rules, 11 depended on at least one rule introduced in the same passage; none of those 11 survived when that rule was switched off. The three k-n-s readings and the earlier *301=/na/ reading were among these cases. This is a serious warning against counting a word-specific rule and the reading it enables as independent evidence.
+
+The audit also identifies disputed segmentations and an inconsistent treatment of PK Za 11. These must be rechecked against the December revision and primary editions before being carried forward as current objections.
+
+### Our existing A301 observation
+
+Our separate 716-record annotated subset contained 271 *301 tokens: 239 standalone and 32 embedded; 234 of 239 standalone cases were attached to nodules, and no embedded case in this subset occurred on a nodule. This is compatible with a support-conditioned or polyvalent sign role. It does not independently demonstrate that the embedded sign is /na/ or that the standalone sign means "dwelling/temple".
+
+### Working conclusion
+
+The Semitic/Tinitic proposal is a serious, testable research hypothesis with publicly inspectable code and a more sophisticated validation suite than the early version. It is not yet a demonstrated decipherment. The positive semantic evidence deserves replication; the grammar and branch assignment remain underdetermined; the older external audit is a useful challenge but does not directly evaluate the December revision.
+
+### Next experimental priorities
+
+1. Freeze the December corpus snapshot, sign table, segmentation and every reading rule.
+2. Independently reproduce tests A-M from source files, then repeat with a genuinely held-out set of documents.
+3. Count overlapping source observations across tests and correct for dependence and multiple comparisons.
+4. Construct null strings preserving sign frequencies, bigrams/trigrams, word length, site, genre and scribal distribution.
+5. Obtain blind semantic anchors from epigraphists who do not know the proposed language family.
+6. Test paradigms and syntax on non-ritual administrative material, not only repeated liturgical formulae.
+7. Compare Akkadian, Amorite, Ugaritic, Hebrew, Aramaic and other branches separately before assigning Central Semitic status.
+8. Re-audit *301 position by position against SigLA, facsimiles and primary editions.
+9. Pre-register predictions for unseen inscriptions and publish the predictions before decoding them.
