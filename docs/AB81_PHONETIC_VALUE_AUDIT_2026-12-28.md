@@ -123,3 +123,45 @@ This does not refute the Kartvelian hypothesis. It identifies the first sign-val
 - Maurizio Del Freo, Marie-Louise Nosch and Françoise Rougemont, “The Terminology of the Linear B Tablets, including Some Considerations on Linear A Logograms and Abbreviations,” in Cécile Michel and Marie-Louise Nosch (eds.), *Textile Terminologies in the Ancient Near East and Mediterranean from the Third to the First Millennia BC*, Ancient Textiles Series 8 (Oxbow Books, 2010), chapter 17, especially p.353. They state that AB81's phonetic value cannot be ascertained with confidence and that the transcription KU is a hypothesis. [HAL record](https://hal-hprints.archives-ouvertes.fr/hprints-01056228); [chapter text](https://paperzz.com/doc/8175528/textile-terminologies-in-the-ancient-near-east-and).
 - [Linear A Lexicon / lineara.eu, AB81 sign page](https://www.lineara.eu/signs/AB81/). It records the conventional KU value and its Linear B graphic comparison, distinguishes the word-list, sign-by-sign and SigLA occurrence layers, and explicitly says proposed values have not been checked against objects by that project.
 - Ester Salgarella and Simon Castellan, [SigLA: The Signs of Linear A](https://sigla.phis.me/), sign tracings and object-level database.
+
+
+## 8. Raw-source versus derived-transcription audit of one-sign KU nodules
+
+A second pass examined the source record's `transcription` field separately from its derived `words` and `transliteratedWords` arrays. This is essential because a record can have an AB81 glyph in the derived sign layer even when the source transcription field is empty.
+
+Among the 152 nodule records whose derived transliteration is exactly `KU`:
+
+| Source `transcription` status | Records |
+|---|---:|
+| Empty | 150 |
+| Nonempty, containing superscript record markers | 1 |
+| Nonempty, no superscript markers | 1 |
+| **Total** | **152** |
+
+The two nonempty cases are not equivalent:
+
+- **HT Wa 1471** has a source transcription containing AB81 followed by superscript record references (1490, 1518, 1547 and 1582). The lineara.eu object page explicitly identifies this as a group listing of record numbers, not an independent ordinary transcription of each referenced nodule. Its derived text layer assigns `ku`, but that layer also includes signs of other records.
+- **HT Wd 1617** has a source transcription consisting of the AB81 glyph itself. This is the one nodule in the 152 whose source transcription directly supplies the isolated sign.
+
+The remaining 150 records have an empty source `transcription` field. Their one-sign `KU` comes from the derived transcription layer in this pinned digital source. An empty field does **not** mean the physical object lacks a mark; it means the digital record does not provide a nonempty source transcription string. The distinction is about the provenance of the transliteration, not the physical presence of the glyph.
+
+This matters for the phonetic-value debate: the 152 one-sign nodule labels are not 152 independent raw attestations of a phonetic syllable /ku/. Only one in this subgroup has a direct, nonempty single-glyph transcription; one is a group-listing record, and 150 are represented through the derived layer.
+
+### 8.1 The tablet evidence is different
+
+The 16 one-sign `KU` tokens on tablets all have nonempty source transcription fields. More importantly, all 37 `KU-RO` occurrences are on tablets and all 37 records have nonempty source transcriptions. The raw sign sequence in these records is AB81 followed by AB02. Thus the written sequence `AB81-AB02` and its accounting distribution are strongly evidenced on primary tablet transcriptions, even though the phonetic value of AB81 remains disputed.
+
+The sign also appears in longer sequences in tablets rather than only as a one-sign nodule mark. For example:
+- HT 117a has AB81 in `KU-RA-MU`, `KU-RO`, `KU-KU-DA-RA` (twice), `DA-NE-KU-TI` and elsewhere in the sign sequence. The source page records six AB81 positions in the tracing and presents its nine sign-lines and 18 word-list units.
+- ZA 10a has AB81 within `A-KU-MI-NA` and `A-DU-KU-MI-NA`, with two AB81 occurrences in the 29-sign tablet. The word segmentation and the conventional syllabic value remain editorial readings, but these are useful contexts for an independent sign-value analysis.
+
+The contrast is therefore not “AB81 only occurs on nodules”. It does not. The sharper conclusion is that **isolated one-sign KU tokens are dominated by nodule records whose raw source transcription is missing or group-derived, whereas multisyllabic and KU-RO sequences are attested on tablets with nonempty source transcription**. This makes the tablet occurrences the appropriate core sample for future phonetic testing.
+
+### 8.2 Full-corpus counts now preserve provenance
+
+The AB81 scanner now reports:
+- AB81 sign occurrences by source-transcription status: 150 in records with empty source transcription; 1 in a transcription with superscript group markers; 157 in nonempty transcriptions without superscript markers.
+- Exact one-sign `KU` labels: 150 empty; 1 group-listing; 19 nonempty without superscripts.
+- `KU-RO`: 37, all in nonempty source transcription records.
+
+The test suite pins these numbers. The machine-readable result includes the support-by-transcription-status cross-tab, and CI verifies the pinned raw source before running the scanner.
