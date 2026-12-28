@@ -83,3 +83,36 @@ The result is a context-sensitive system: one-sign KI may abbreviate KI-RO in HT
 - Michele Corazza et al., “The mathematical values of fraction signs in the Linear A script,” *Journal of Archaeological Science* 125 (2021), 105214, DOI: https://doi.org/10.1016/j.jas.2020.105214.
 - Barbara Montecchi, “Note d'analisi testuale delle tavolette in lineare A di Haghia Triada,” *Annuario della Scuola Archeologica di Atene e delle Missioni Italiane in Oriente* 86 (2008; printed 2010), 313–326.
 - PAITO Project, [HT 118 analysis](https://www.paitoproject.it/tavolette/), [HT 94 entry](https://www.paitoproject.it/tavolette/).
+
+## 7. Independent full-corpus cross-tab: KU-RO, KI-RO, TE and SA-RA₂
+
+A separate exact-token scan of the pinned 1,721-record source produced 16 full written KI-RO tokens in 12 record IDs:
+
+| Raw record | KI-RO tokens | Other exact labels |
+|---|---:|---|
+| HT 1 | 1 | none; likely personal-name typo KI-DA-RO per Uchitel |
+| HT 15 | 1 | none |
+| HT 30 | 1 | SA-RA₂ |
+| HT 34 | 1 | SA-RA₂; also the word DA-JU-TE |
+| HT 37 | 1 | none |
+| HT 55a | 1 | none |
+| HT 88 | 1 | KU-RO |
+| HT 93b | 1 | none |
+| HT 94b | 1 | KU-RO; also DE-ME-TE |
+| HT 117a | 1 | KU-RO; also MA-KA-RI-TE and TE-JA-RE |
+| HT 123+124a | 5 | KU-RO twice |
+| HT 123+124b | 1 | KU-RO |
+
+After excluding HT 1 as Uchitel's probable misspelling of KI-DA-RO, 15 full written KI-RO tokens remain on 11 record faces. Joining HT 123+124a and b as one physical tablet gives **10 objects**. This exactly reconciles the Plasma/Ya Diktu page's own count of 15 occurrences on ten Haghia Triada tablets.
+
+### Exact-token co-occurrence
+
+- No KI-RO record contains an independent token exactly equal to TE.
+- KI-RO co-occurs with SA-RA₂ on HT 30 and HT 34.
+- KI-RO co-occurs with KU-RO on HT 88, HT 94b, HT 117a, HT 123+124a and HT 123+124b.
+
+There is an important distinction: several KI-RO records contain words that end in the transliteration group -TE (DA-JU-TE on HT34; DE-ME-TE on HT94b; MA-KA-RI-TE on HT117a). These are words, not standalone TE tokens. Thus the statement that KI-RO never shares a tablet with TE can be reproduced only when TE is counted as a separate exact administrative token, not when every word-final -TE is treated as the same sign or label.
+
+### Interpretation
+
+The pattern is compatible with an administrative contrast among a paid-in/received category, a due/shortfall category and a total marker. It supports Uchitel's contextual deficit analysis and parts of Di Mino's accounting interpretation. But it does not prove a unique lexical translation for any of these labels. Same-tablet co-occurrence is not itself a semantic opposition; row layout, accounting columns, commodities and sign positions still have to be inspected.
