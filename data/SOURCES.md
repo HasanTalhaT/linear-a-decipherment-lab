@@ -51,3 +51,8 @@ Third-party transcriptions, photographs, drawings and databases retain their own
 - Jo Ann Hackett, “The Carthaginian Deity Tinit,” in *Biblical and Ancient Near Eastern Studies in Honor of P. Kyle McCarter Jr.* (SBL Press, 2022), pp. 347–355: https://repositorio.uca.edu.ar/bitstream/123456789/14120/1/biblical-ancient-near-eastern.pdf
 - Stevens Bernardin and François Bron, “Les destinataires: la déesse Tanit et le dieu Baʿal Ḥammon,” Louvre, *Les stèles puniques de Carthage*: https://livres.louvre.fr/steles-puniques-carthage/essai/4/index.html
 - “The name of the Isle of Thanet,” in *Germania Semitica* (De Gruyter, 2013), discussion of the disputed vocalization and etymology of Phoenician-Punic TNT: https://doi.org/10.1515/9783110301090.391
+
+
+## Linear B cult-title / A-TA-NA comparison
+
+- Joann Gulizio, Kevin Pluta and Thomas G. Palaima, “Religion in the Room of the Chariot Tablets,” in *Potnia: Deities and Religion in the Aegean Bronze Age* (Aegaeum 22, 2001), pp. 453–461. Discusses Linear B `a-ta-na-po-ti-ni-ja`; argues `a-ta-na` is probably a genitive toponym "of Athens", not necessarily the goddess Athena: https://www.academia.edu/ (see published Aegaeum 22 chapter; available PDF previously inspected).
