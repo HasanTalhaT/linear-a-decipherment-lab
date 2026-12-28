@@ -206,6 +206,62 @@ def format_quantity(value: Fraction) -> str:
     return (str(int(whole)) + "+" if whole else "") + f"{part.numerator}/{part.denominator}"
 
 
+def audit_kiro_document_contexts(docs: dict[str, dict]) -> dict[str, Any]:
+    """Cross-tab full KI-RO documents against KU-RO, exact TE and SA-RA2."""
+    rows = []
+    for doc_id, doc in docs.items():
+        labels = [normalize_label(label) for label in doc["transliteratedWords"]]
+        if any(label == "KI-RO" for label in labels):
+            exact_counts = {
+                form: labels.count(form)
+                for form in ("KI-RO", "KU-RO", "TE", "SA-RA2")
+            }
+            te_final = sorted({
+                label for label in labels
+                if label.endswith("-TE") and is_lexical(label)
+            })
+            rows.append({
+                "document": doc_id,
+                "object": object_id(doc_id),
+                "site": doc.get("site"),
+                "support": doc.get("support"),
+                "scribe": doc.get("scribe"),
+                "exact_counts": exact_counts,
+                "contains_exact_TE": exact_counts["TE"] > 0,
+                "contains_final_TE_word": bool(te_final),
+                "final_TE_words": te_final,
+                "contains_SA_RA2": exact_counts["SA-RA2"] > 0,
+                "contains_KU_RO": exact_counts["KU-RO"] > 0,
+                "likely_name_error_flag": doc_id == "HT1",
+            })
+    def matching(field: str) -> list[str]:
+        return sorted(row["document"] for row in rows if row[field])
+    raw_tokens = sum(row["exact_counts"]["KI-RO"] for row in rows)
+    clean_rows = [row for row in rows if not row["likely_name_error_flag"]]
+    return {
+        "raw_full_KI_RO_tokens": raw_tokens,
+        "raw_KI_RO_document_records": len(rows),
+        "raw_KI_RO_objects_after_face_join": len({row["object"] for row in rows}),
+        "excluding_HT1": {
+            "full_KI_RO_tokens": sum(row["exact_counts"]["KI-RO"] for row in clean_rows),
+            "document_records": len(clean_rows),
+            "objects_after_face_join": len({row["object"] for row in clean_rows}),
+        },
+        "cooccurrence": {
+            "exact_TE_documents": matching("contains_exact_TE"),
+            "final_TE_word_documents": matching("contains_final_TE_word"),
+            "SA_RA2_documents": matching("contains_SA_RA2"),
+            "KU_RO_documents": matching("contains_KU_RO"),
+        },
+        "records": rows,
+        "interpretive_caution": (
+            "Exact standalone TE (possibly a logogram) is counted separately from "
+            "a transliterated word ending in -TE. Co-occurrence on one tablet is "
+            "not by itself proof that the labels are semantic opposites."
+        ),
+    }
+
+
 def audit_single_ki_usage(docs: dict[str, dict]) -> dict[str, Any]:
     """Audit single-sign KI uses without assuming they abbreviate KI-RO."""
     occurrences = []
@@ -355,6 +411,7 @@ def audit_accounting(source_data: bytes) -> dict[str, Any]:
             "matches": [row for row in matches if row["form"] == "KU-RO"],
         },
         "single_KI_usage": audit_single_ki_usage(docs),
+        "KI_RO_document_contexts": audit_kiro_document_contexts(docs),
         "KI-RO": {
             "eligible_positions": positions("KI-RO"),
             "terminal_break_positions_excluded_from_strict_sample": terminal_break_quantity_positions(docs, "KI-RO"),
