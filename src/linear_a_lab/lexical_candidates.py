@@ -16,7 +16,10 @@ FORM_GROUPS = {
     ),
     "Kvashilava_2021_extended_claims": (
         "PA-I-TO", "KU-KU-DA-RA", "MA-KA-RI-TE",
-        "KA-TI", "KA-DI", "QA-PA3", "A-JA", "KU-TA",
+        "KA-TI", "KA-DI", "QA-PA3", "A-JA",
+    ),
+    "Kvashilava_2018_extended_claims": (
+        "KU-TA",
     ),
     "additional_unassigned_comparanda": (
         "KI-RI-SI", "KI-RI-TA2", "SA-RA2",
