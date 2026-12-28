@@ -1,0 +1,123 @@
+{
+  "audit_id": "LA-LAB-HT123-KI-RO-COMPETING-MODELS-2026-12-28-001",
+  "date": "2026-12-28",
+  "source_data": {
+    "corpus": "mwenge/lineara.xyz",
+    "file": "LinearAInscriptions.js",
+    "commit": "43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a",
+    "sha256": "4da8e8f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c",
+    "limitation": "The current export preserves lossy fraction transcriptions and damage marks; it is not a substitute for the GORILA facsimile."
+  },
+  "independent_reading": {
+    "Cash_and_Cash_2012": "Table 1 transcribes the four KI-RO rows as 1+X, Y, 3/4, 3/4 and a closing 6+x. They examine alternatives for Y and the damaged closing total.",
+    "Monti_2012_Kadmos51": "Argues that under the Cash & Cash Table 8 reconstruction, all HT123a KI-RO entries are sums of two positive differences, hence surpluses rather than deficits.",
+    "Gurdzhi_2026_repository": "Independent computational audit notes that Montecchi 2019's autopsy revises the damaged KI-RO and *308 readings; values obtained from the uncorrected web transcription are therefore reading-dependent."
+  },
+  "exact_controls": {
+    "olive_entries": [
+      "31",
+      "31.5",
+      "16",
+      "15"
+    ],
+    "olive_sum": "93.5",
+    "olive_total_written": "93.5",
+    "olive_control_exact": true
+  },
+  "literal_sum_scenario": {
+    "rows": [
+      "1+X",
+      "X",
+      "3/4",
+      "3/4"
+    ],
+    "visible_closing_total": "6[",
+    "equation": "1 + X + X + 3/4 + 3/4 = 6",
+    "solved_X_if_total_6": "7/4",
+    "solved_X_if_total_5": "5/4",
+    "equation_if_second_entry_read_2_plus_X": "1 + X + 2 + X + 3/4 + 3/4 = 6",
+    "solved_X_if_second_entry_2_plus_X": "3/4",
+    "interpretation": "The literal export plus a closing total of 6 forces X=7/4, not a proper fraction. Therefore at least one input (sign reading, row reading, value assignment, or total) must be revised before this is a valid fraction-value result."
+  },
+  "cash_cash_table_8_scenario": {
+    "model": "K = (O - V)/5 + (T - W)",
+    "parameters": {
+      "expected_olives_by_rows": [
+        "30",
+        "30",
+        "15",
+        "15"
+      ],
+      "expected_other_by_rows": [
+        "7",
+        "7",
+        "7/2",
+        "7/2"
+      ],
+      "fraction_values": {
+        "J": "1/2",
+        "E": "1/4",
+        "A": "1/20",
+        "H": "3/10",
+        "X": "9/20"
+      }
+    },
+    "rows": [
+      {
+        "olives": "31",
+        "other": "33/4",
+        "calculated_kiro": "29/20",
+        "decimal": 1.45,
+        "identity": "(31-30)/5 + (8.25-7)",
+        "exact": true
+      },
+      {
+        "olives": "63/2",
+        "other": "35/4",
+        "calculated_kiro": "41/20",
+        "decimal": 2.05,
+        "identity": "(31.5-30)/5 + (8.75-7)",
+        "exact": true
+      },
+      {
+        "olives": "16",
+        "other": "81/20",
+        "calculated_kiro": "3/4",
+        "decimal": 0.75,
+        "identity": "(16-15)/5 + (4.05-3.5)",
+        "exact": true
+      },
+      {
+        "olives": "15",
+        "other": "17/4",
+        "calculated_kiro": "3/4",
+        "decimal": 0.75,
+        "identity": "(15-15)/5 + (4.25-3.5)",
+        "exact": true
+      }
+    ],
+    "olive_total": "187/2",
+    "other_total": "253/10",
+    "calculated_kiro_total": "5",
+    "table_8_final_kiro_total": "5",
+    "exact_match": true,
+    "required_epigraphic_assumptions": [
+      "The second KI-RO entry is read as 2+A (A=1/20), rather than the simpler X-only reading in the current raw export.",
+      "The visible HT123a closing 6[ is treated as a mis-totalled 5; Cash & Cash explicitly posit an omitted/extra unit stroke.",
+      "Expected baselines and 1/5 weighting are inferred; they are not independently inscribed as a formula."
+    ],
+    "interpretation": "A fully reproducible alternative accounting model. It gives positive residuals (surpluses under the model's sign convention), not deficits. Exact arithmetic fit does not prove the fiscal model or the meaning of KI-RO."
+  },
+  "HT123b": {
+    "visible_closing": "KU-RO 20; KI-RO 5[",
+    "Cash_and_Cash_interpretation": "Their model notes that the two faces then share a KI-RO amount of 5; they attempt a deduction/tax interpretation but explicitly acknowledge uncertainty about line divisions, damaged signs and subtraction versus addition.",
+    "strict_quality": "Not a clean independent confirmation because the final KI-RO amount is followed by a break and the accounting reconstruction depends on uncertain numeral/fraction readings."
+  },
+  "synthesis": {
+    "personnel_context": "Uchitel's HT88/HT94b/HT117a examples support a missing-personnel/list interpretation in those roster texts.",
+    "HT123_context": "HT123 supports a broader balance/differential function; its direction (deficit vs surplus) depends on the economic model and paleographic readings.",
+    "preferred_working_gloss": "administrative variance / balance / differential (provisional functional label, not a lexical translation)",
+    "rejected_overclaim": "KI-RO universally means deficit, owed, or surplus.",
+    "decipherment_status": "No full Linear A decipherment established."
+  }
+}
