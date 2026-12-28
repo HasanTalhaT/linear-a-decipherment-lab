@@ -22,6 +22,8 @@ An earlier broad scan found 38 tokens across 36 records. That filter differs fro
 
 Treat `-TI` as unresolved. A verbal-person interpretation is only one possible model. Test repeated stems with and without -TI and compare their syntactic slots. A stable paradigm would support verbal morphology; incompatible positions weaken a single-morpheme analysis.
 
+**New distribution audit (2026-12-28):** in the strict 716-record sample, -TI occurs 33 times in 26 documents and -TE 35 times in 34 documents. The only exact preceding string shared by both endings is TA-NA: TA-NA-TE once at ZA10a and TA-NA-TI four times on Haghia Triada tablets. The December 2026 Ya Diktu preprint interprets these as Tanat/Tanati, a divine-name variant, and compares Linear B ta-na-to. This is a useful lexical/onomastic candidate, but not evidence for a productive general -TE/-TI suffix paradigm. See docs/MORPHOLOGY_ENDING_AUDIT_2026-12-28.md.
+
 ## H-004 — A-/JA- alternation in a libation-formula slot
 
 Both `JA-SA-SA-RA-ME` and `A-SA-SA-RA-ME` occur in the formula tradition. Compare exact formula positions, sign shapes, hands and non-ritual parallels. Different stems or formula positions would falsify a simple alternation analysis.
