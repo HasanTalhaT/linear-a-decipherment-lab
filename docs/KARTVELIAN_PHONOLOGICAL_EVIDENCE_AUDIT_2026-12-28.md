@@ -1,0 +1,116 @@
+# Kartvelian phonology audit: what is established, what is inferred, and what Linear A must still prove
+
+**Audit date:** 28 December 2026  
+**Scope:** the sound and morphology mechanisms behind Kvashilava's `KU-RO / KI-RO` proposal.  
+**Main correction to the earlier preliminary audit:** several Kartvelian processes used in the proposal are real, independently described comparative-historical processes. They must not be dismissed as ad hoc. The unresolved question is whether the Linear A spellings instantiate those processes in the proposed way.
+
+## 1. Independent Kartvelian evidence supports the root families
+
+### 1.1 `KU-RO`: the bind / tie / gather root
+
+Kvashilava (2015, pp.143–145) connects the Linear A form with a Common Kartvelian root written in his notation as `*ḳer- / *ḳar- / *ḳr-`, with meanings including “bind, tie, gather, collect”. He cites the comparative Kartvelian tradition and lists Georgian, Svan, Megrelian and Laz reflexes. Examples reproduced in the article include Georgian `še-v-ḳar-` “I bound”, Old Georgian `ḳr-v-` “bind”, Svan forms with `čär-/čr-` “bind/sew”, and Zan forms with `ḳor-/ḳur-/ḳir-` “bind, collect”.
+
+This is not a root invented solely to resemble Linear A. The historical-comparative Kartvelian etymological literature independently records a CK `*ḳar- : *ḳr-` “to bind” root and regular reflexes in Georgian, Megrelian, Laz and Svan (Fähnrich 2007, p.222; Gamkrelidze & Machavariani 1965). Kvashilava's 2015 article itself cites those standard works.
+
+**Assessment:** the Kartvelian root family and its semantics have independent support. What remains to be demonstrated is that the Linear A sign sequence is a reflex of that root rather than a chance resemblance, loan, or a different substrate word.
+
+### 1.2 `KI-RO`: the lack / fault / lessen root
+
+Kvashilava (2015, pp.150–152) connects `KI-RO / KI-LO` with CK `*ḳel- / *ḳal- / *ḳil- / *ḳl-`, meanings “lack, shortage, defect, fault, lessen, diminish”. The article supplies Georgian, Svan, Megrelian and Laz forms, including Georgian `ḳl-eb-a` “lessen”, `na-ḳl-i` “defect”, Svan forms meaning “is less / lacks / defect”, and Megrelian `ḳil-i` with variant `ḳir-s` “defect, fault”.
+
+The same CK root family is included in the comparative Kartvelian etymological tradition (Gordeziani 2007, II:188; Fähnrich 2007, pp.227–228 as cited by Kvashilava). Thus the “lack/defect” semantics are not an invention made to gloss the Linear A administrative label.
+
+**Assessment:** there is a real Kartvelian lexical family. The mapping of Linear A `KI-RO` to it remains a separate epigraphic and historical-comparative hypothesis.
+
+## 2. Syllabic sonants are an established Proto-Kartvelian feature
+
+Gamkrelidze (2008, pp.155–156) summarizes the Proto-Kartvelian phonemic system as containing sonants with syllabic and nonsyllabic allophones. The reconstructed sonants include `*r`, `*l`, `*m`, `*n`, and labial `*w`, with syllabic realizations in defined phonetic environments. The source explicitly lists syllabic `*r̥` and `*l̥` alongside nonsyllabic `*r` and `*l`.
+
+Butskhrikidze (2002, pp.89–91) independently reviews the historical and comparative evidence for syllabic Georgian sonants and reproduces Proto-Kartvelian correspondences across Georgian, Megrelian, Laz and Svan. Examples include clusters with syllabic `r/l` whose reflexes show vowel insertion or different cluster structures in daughter languages.
+
+This supports a central premise in Kvashilava's analysis: the reconstructed root need not have an ordinary vowel between its initial stop and liquid. A syllabic sonant can occupy the nucleus position.
+
+**Limit:** this does not itself prove that Linear A `KU` encodes `*ḳr̥` or `KI` encodes `*ḳl̥`. The Proto-Kartvelian distribution is an independent linguistic fact; the mapping of those allophones onto particular Linear A syllabograms is an additional script hypothesis.
+
+## 3. Monovocalism is a constrained nominal ablaut system, not free vowel deletion
+
+The earlier ledger correctly noted the need to constrain monovocalism but described it too broadly. Kvashilava's 2016 exposition of Gamkrelidze & Machavariani (1965) is more precise:
+
+- **State 1:** a full-vocalic root is followed by a zero/reduced-vocalic suffix.
+- **State 2:** a zero/reduced-vocalic root is followed by a full-vocalic suffix.
+- These two nominal states alternate in paradigms and are conditioned by the case suffixes.
+- The general “principle of monovocalism” is that only one morpheme in a polymorphemic stem is fully vocalic.
+
+This is a specific morphophonological alternation in the reconstructed CK nominal system (Gamkrelidze & Machavariani 1965, pp.259, 279, 283, 309; Kvashilava 2016, pp.111–113), not a license to remove any inconvenient vowel.
+
+### 3.1 The `*-w-ej / *-w-aj > *-oj` element
+
+The 2015 derivation uses a bimorphemic shape such as `*ḳr-w-ej / *ḳr-w-aj` for the “bind/gather” root. Under the monovocalism pattern, the root appears in reduced/zero grade when the full-vocalic suffix is present. The proposed surface sequence is then represented as `*ḳr-oj`.
+
+The 2016 exposition notes that CK `*o` is rare and that many later CK `*o` vowels arise from `*we/*wa` sequences (citing Gamkrelidze & Machavariani 1965, pp.366–367). This gives a historical route for the proposed `-oj` outcome.
+
+**Assessment:** the derivation has a genuine comparative-historical basis. However, the exact suffixal segmentation and its role in the proposed Linear A lexemes need to be shown to be the same CK morphological construction, not merely a formally possible one. The 2021 notation `*-oj` is a convenient canonical representation; the 2015 `*-w-ej / *-w-aj` derivation explains its proposed historical source. The two should be connected explicitly rather than treated as unrelated guesses.
+
+## 4. The `*l > *r` Zan development is conditioned, not an unrestricted optional rule
+
+Kvashilava (2015, p.152 n.23), citing Gamkrelidze & Machavariani 1965, p.95, states that Zan `*l` changes to `*r` **between consonants (C–C)**. His example is a reconstruction of the shape `*ḳl-d-aw` developing to Zan `*ḳr-d-ow`, reflected in Megrelian and Laz forms meaning “got less / diminishes”.
+
+The article also records Megrelian `ḳil-i` with oblique forms `ḳil-s / ḳir-s`, and explicitly says that Zan `-ir / -il` regularly corresponds to CK `*-il` (2015, p.152 n.21). The alternation is therefore constrained by a stated environment and supported by daughter-language forms.
+
+**Important correction:** it is not fair to characterize every `l/r` alternation in this proposal as ad hoc. The historical Zan development is real and conditioned.
+
+**What still needs testing:** the exact reconstructed environment in each Linear A etymology must contain the required C–C sequence. The rule cannot be applied where `l` is adjacent to a vowel, and it cannot be used as a free choice between /l/ and /r/ for every word. The Linear A sign value must be fixed independently before the rule is scored.
+
+## 5. The biggest unresolved link is the Linear A sign value
+
+Kvashilava (2015, pp.140 and 149–150) obtains the conventional readings `KU-RO` and `KI-RO` by comparing Linear A signs with Mycenaean Linear B and Cypriot syllabic signs. For the second sign in the relevant sequences, the comparison yields Linear B `ro` but Cypriot `lo`. The article therefore explicitly writes `ro/*lo` and `ku-ro/*ku-lo` / `ki-ro/*ki-lo`.
+
+This is crucial. The proposal can use the *l* outcome for the Kartvelian `*ḳl-` root, or the *r* outcome where the Zan development applies, but the Linear A sign's value is not independently fixed by the Linear B comparison alone. The second sign is conventionalized as `RO` in much of the corpus transcription, but Kvashilava's own comparative table records the `LO` possibility.
+
+A second issue is the initial velar. The Kartvelian root is written with a glottalized/ejective velar `*ḳ-`, whereas the Aegean syllabic value inherited from Linear B is conventionally written `ku/ki`. Proto-Kartvelian has a three-way stop contrast (voiced, aspirated/voiceless, glottalized); the Linear B-style syllabary does not independently demonstrate how that contrast was encoded in Linear A. An orthographic neutralization `*ḳ > k` is possible, but it must be stated and tested, not silently assumed.
+
+**Required control:** use a frozen sign-value inventory that labels each value as (a) independently established within Linear A, (b) inferred from Linear B, (c) inferred from Cypriot, or (d) disputed. Then test whether the same neutralization and `RO/LO` choice explain all relevant words, not just the two target forms.
+
+## 6. Semantic and comparative specificity remains a major issue
+
+The root families are real, but their meanings are not exclusive to Kartvelian:
+
+- Kvashilava (2015, pp.144–145 n.17) himself compares the bind/gather root with Indo-European `*kʷer-/*kʷor-/*kʷr-` meanings “gather, collect, take a handful / tie, bind”.
+- Kvashilava (2015, p.152 n.24) explicitly compares the lack/defect root with Proto-Afroasiatic, Semitic and Nostratic reconstructions of “take away, remove, diminish, be small, lack, insufficient”.
+
+These comparisons do not disprove a Kartvelian relationship. They mean that a semantic match to “gather” and “defect” is not a uniquely Kartvelian fingerprint. The language-family argument must be carried by regular sound correspondences, morphology, exclusive shared innovations and successful held-out texts.
+
+## 7. Revised assessment of the Kartvelian proposal
+
+| Component | Current evidence | Assessment |
+|---|---|---|
+| CK `*ḳar-/*ḳr-` “bind/gather” root | Cross-dialect comparative evidence in Georgian, Svan, Megrelian, Laz; established in Fähnrich and Gamkrelidze–Machavariani | Strongly supported as a Kartvelian root family |
+| CK `*ḳel-/*ḳal-/*ḳil-/*ḳl-` “lack/defect/lessen” | Cross-dialect comparative evidence in all major branches | Strongly supported as a Kartvelian root family |
+| Syllabic / nonsyllabic sonants | Standard Proto-Kartvelian reconstruction; independent phonological studies | Strongly supported as a language-system feature |
+| Monovocalism / nominal ablaut | Conditioned by full vs. zero-grade suffixes and nominal case paradigms | Real and constrained; applicability to each proposed LA word remains to be demonstrated |
+| `*w-ej/*w-aj > *-oj` | Root/suffix morphophonology and CK vowel development cited to GM 1965 | Plausible; exact suffix segmentation in LA words needs independent support |
+| Zan `*l > *r / C_C` | Explicitly conditioned and supported by Zan examples | Regular historical development; not an unrestricted option |
+| LA `RO/LO` sign value | Linear B comparison suggests RO; Cypriot comparison suggests LO | Unresolved; must not be selected word-by-word to fit the etymology |
+| Ejective velar `*ḳ` written with LA `K` series | No direct sign-level proof in this analysis | Possible orthographic neutralization, but presently an assumption |
+| Whole-language affiliation | Selected lexical matches; no independent held-out end-to-end decoding | Not demonstrated |
+
+The revised position is more favourable to the internal Kartvelian linguistic derivation than the preliminary audit: **the underlying Kartvelian roots and much of the morphophonology are real, independently attested and more constrained than a casual sound-alike comparison.** The main weaknesses now lie in applying those real CK forms to Linear A: sign values, syllabic allophone spelling, the exact root/suffix segmentation, semantic specificity, and the lack of blind held-out texts. This is a serious hypothesis that deserves testing; it is not yet an independently validated decipherment.
+
+## 8. Pre-registered next tests
+
+1. **Sign-value test:** create a sign-by-sign value sheet and freeze `KU`, `KI`, and the `RO/LO` sign before scoring any Kartvelian etymology.
+2. **Allophone test:** list all corpus forms where a proposed CK syllabic `r̥/l̥` sequence would be expected. Check whether the same Linear A CV sign is used consistently, including held-out forms.
+3. **Morphology test:** restrict monovocalism to the CK nominal states actually reconstructed by GM 1965. Specify the expected full-grade and zero-grade allomorphs and the case suffix that triggers each one.
+4. **Suffix test:** test `*-w-ej/*-w-aj > *-oj` only where the relevant morpheme and phonological environment are independently justified. Distinguish a historical sequence `*-w-ej` from a synchronic abstract suffix `*-oj`.
+5. **Zan liquid test:** apply `*l > *r` only to C–C environments; preserve `l` before vowels or elsewhere unless an independent rule predicts a change.
+6. **Specificity test:** compare Kartvelian roots against the Indo-European, Semitic/Afroasiatic and Pre-Greek alternatives already cited in Kvashilava's papers, using the same fixed sign inventory and scoring rules.
+7. **Held-out corpus test:** derive the system from KU-RO/KI-RO, then translate a pre-specified unseen set of non-accounting texts without changing sign values or phonological rules. Publish every failed or undeciphered item.
+
+## Sources
+
+- Gia Kvashilava, “Interpretation of the Common Kartvelian Linear A Script Sequences ku-ro and ki-ro,” *Issues of Linguistics* (Tbilisi State University, 2015), pp.140–152, especially pp.141–145 and 150–152. [University-hosted PDF](https://press.tsu.edu.ge/data/file_db/elzhurnalebi/Enatmecniereba-2015.pdf).
+- Gia Kvashilava, “On Reading the Vessel Name – KA-TI of Linear A Inscription on Tablet HT 63,” *Issues of Linguistics* (Tbilisi State University, 2016), pp.108–113. [University-hosted PDF](https://press.tsu.edu.ge/data/image_db_innova/Enatmecniereba%202016.pdf).
+- Thomas V. Gamkrelidze, “Kartvelian and Indo-European: A Typological Comparison of Reconstructed Linguistic Systems,” *Bulletin of the Georgian National Academy of Sciences* 2.2 (2008), pp.155–160. [Full text](https://www.science.org.ge/old/2-2/Gamkrelidze.pdf).
+- Thomas V. Gamkrelidze and G. I. Machavariani, *The System of Sonants and Ablaut in Kartvelian Languages: A Typology of Common Kartvelian Structure* (Tbilisi, 1965).
+- Marika Butskhrikidze, *The Consonant Phonotactics of Georgian* (LOT 63, Utrecht, 2002), pp.89–91. [Full text](https://pure.mpg.de/rest/items/item_375564/component/file_375563/content).
+- Heinz Fähnrich, *Kartwelisches Etymologisches Wörterbuch* (Brill, 2007), especially pp.222 and 227–228.
