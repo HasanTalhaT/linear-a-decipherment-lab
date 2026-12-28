@@ -73,7 +73,7 @@ def cash_cash_ht123_model() -> dict[str, Any]:
         "baseline_olives_by_rows": ["30", "30", "15", "15"],
         "baseline_other_by_rows": ["7", "7", "7/2", "7/2"],
         "rows": checked,
-        "row_sum": sum(row["calculated_kiro"] for row in rows),
+        "row_sum": sum(row["calculated_kiro"] for row in checked),
         "olive_total": olive_total,
         "other_total": other_total,
         "calculated_total": calculated_total,
