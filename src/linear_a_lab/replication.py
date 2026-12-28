@@ -263,6 +263,46 @@ def build_scopes(unflagged: dict[str, list[dict]]) -> dict[str, list[str]]:
     }
 
 
+
+def candidate_suffix_pairs(unflagged: dict[str, list[dict]]) -> dict[str, Any]:
+    """List attested base/extended type pairs; this is a candidate queue, not morphology."""
+    forms = set(unflagged)
+    pairs = []
+    for longer in sorted(forms):
+        parts = longer.split("-")
+        for width in (1, 2):
+            if len(parts) < width + 2:
+                continue
+            base = "-".join(parts[:-width])
+            edge = "-".join(parts[-width:])
+            if base not in forms:
+                continue
+            left, right = unflagged[base], unflagged[longer]
+            left_objects = {row["object"] for row in left}
+            right_objects = {row["object"] for row in right}
+            left_scribes = {row["scribe"] for row in left if row.get("scribe")}
+            right_scribes = {row["scribe"] for row in right if row.get("scribe")}
+            pairs.append({
+                "edge": edge,
+                "base": base,
+                "extended": longer,
+                "base_documents": sorted({row["document"] for row in left}),
+                "extended_documents": sorted({row["document"] for row in right}),
+                "same_objects": sorted(left_objects & right_objects),
+                "same_scribes": sorted(left_scribes & right_scribes),
+            })
+    counts = Counter(row["edge"] for row in pairs)
+    return {
+        "candidate_pair_count": len(pairs),
+        "counts_by_edge": dict(sorted(counts.items())),
+        "pairs": pairs,
+        "interpretive_caution": (
+            "These are exact string-containment pairs only. They do not prove "
+            "a morpheme, derivation, grammatical function or semantic relation."
+        ),
+    }
+
+
 def audit_a301(docs: dict[str, dict]) -> dict[str, Any]:
     occurrences = []
     nodule_single_signs: Counter[str] = Counter()
@@ -372,6 +412,7 @@ def run_replication(source_data: bytes, editorial_reviews: Path, phase5_reviews:
                 for scope, result in m2.items()},
         },
         "a301": audit_a301(docs),
+        "candidate_suffix_pairs": candidate_suffix_pairs(unflagged),
         "method_limits": [
             "Linear B-derived vowel groups are an assumption, not a deciphered Linear A phonology.",
             "The test uses unique transliteration types; lexical, genre, site and scribal dependence are not fully controlled.",
