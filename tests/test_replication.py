@@ -116,6 +116,24 @@ def test_candidate_token_audit_normalizes_subscripts_and_joins_faces():
             "support": "Tablet",
             "transliteratedWords": ["KI-RI-SI", "OLE+MI", "6", "\\n"],
         },
+        "HT97a": {
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "scribe": "HT Scribe 7",
+            "transliteratedWords": ["PA-I-TO", "6", "\\n"],
+        },
+        "HT117a": {
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "scribe": "HT Scribe 9",
+            "transliteratedWords": ["KU-KU-DA-RA", "1", "\\n", "MA-KA-RI-TE", "\\n"],
+        },
+        "ZA15b": {
+            "site": "Zakros",
+            "support": "Tablet",
+            "scribe": "ZA Scribe 5",
+            "transliteratedWords": ["KA-DI", "𐄁", "VIN", "3", "\\n"],
+        },
     }
     result = audit_candidate_tokens(docs)
     assert result["forms"]["SA-RA2"]["token_occurrences"] == 1
@@ -123,3 +141,9 @@ def test_candidate_token_audit_normalizes_subscripts_and_joins_faces():
     assert result["forms"]["KU-RO"]["physical_objects_after_face_join"] == 1
     assert result["forms"]["KI-RI-SI"]["sites"] == {"Tylissos": 1}
     assert result["forms"]["KI-RI-TA2"]["token_occurrences"] == 0
+    assert result["forms"]["PA-I-TO"]["token_occurrences"] == 1
+    assert result["forms"]["KU-KU-DA-RA"]["token_occurrences"] == 1
+    assert result["forms"]["MA-KA-RI-TE"]["token_occurrences"] == 1
+    assert result["forms"]["KA-DI"]["sites"] == {"Zakros": 1}
+    assert result["forms"]["QA-PA3"]["token_occurrences"] == 0
+    assert "Kvashilava_2021_extended_claims" in result["form_groups"]
