@@ -24,12 +24,23 @@
   "counts": {
     "document_records": 716,
     "token_records": 2208,
-    "unique_normalized_forms": 1052,
+    "unique_normalized_forms": 1054,
     "records_with_restoration_brackets": 229,
     "records_with_question_mark": 68,
     "records_without_proposed_reading": 474,
     "strict_alphabetic_multisign_tokens_in_earlier_exploratory_filter": 848,
-    "strict_alphabetic_multisign_unique_forms_in_earlier_exploratory_filter": 584
+    "strict_alphabetic_multisign_unique_forms_in_earlier_exploratory_filter": 584,
+    "normalization_discrepancy": {
+      "previous_notebook_value": 1052,
+      "current_exact_source_reread": 1054,
+      "status": "unresolved; do not merge until the previous normalization script is identified"
+    },
+    "strict_syllabic_candidates": 732,
+    "strict_syllabic_unique_forms": 508,
+    "token_occurrences_with_restoration_brackets": 229,
+    "document_records_with_restoration_brackets": 115,
+    "token_occurrences_with_question_mark": 68,
+    "document_records_with_question_mark": 56
   },
   "a301_in_this_subset": {
     "tokens_containing_star301": 271,
