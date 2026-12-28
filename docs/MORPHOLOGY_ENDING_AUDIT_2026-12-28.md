@@ -9,7 +9,7 @@
 
 Using the repository's current comparison normalization (NFKC, dash normalization, uppercasing, square-bracket removal and whitespace removal), the snapshot yields 1,054 comparison forms. A prior baseline notebook reported 1,052. The two-form discrepancy is unresolved and is retained in the research log rather than concealed.
 
-The strict syllabic sample contains 732 tokens and 508 distinct comparison forms. It excludes editorially restored or uncertain tokens, underdots, ellipses, special signs, logogram separators and single-sign entries.
+The strict alphabetic multi-sign sample contains 732 tokens and 508 distinct comparison forms. It is only a transliteration-shape filter, not proof of syllabogram/CV status, and can retain logograms. It excludes editorially restored or uncertain tokens, underdots, ellipses, special signs, logogram separators and single-sign entries.
 
 ## 2. Most frequent strict word-final syllables
 
@@ -39,7 +39,7 @@ This uneven geography and the administrative/ritual support mix create a confoun
 
 ## 4. The only exact -TE/-TI shared base
 
-Within the strict sample, the only exact preceding string attested with both final TE and TI is TA-NA:
+Within the strict alphabetic multi-sign sample, the only exact preceding string attested with both final TE and TI is TA-NA:
 
 - TA-NA-TE: once, ZA 10a, Zakros, tablet.
 - TA-NA-TI: four times, HT 7a, HT 10b, HT 49a and HT 98a, all Haghia Triada tablets.
