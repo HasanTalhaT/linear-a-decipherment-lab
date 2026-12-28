@@ -63,9 +63,24 @@ Four `KI-RO` numeric positions occurred in the eligible blocks:
 | HT 34 | 37 | `KI-RO / 37` |
 | HT 123+124a | ¾ | `KI-RO / ¾` |
 
-None is the exact sum of the preceding eligible 2–12 rows under the same closure rule. This does not prove that `KI-RO` means “deficit”, “remaining balance” or “outstanding amount”. Those are interpretations to test, not translations established by the arithmetic. It does, however, indicate that these four contexts do not behave like the eight `KU-RO` total closures.
+None is the exact sum of the preceding eligible 2–12 rows under the same closure rule. This does not prove that `KI-RO` means “deficit”, “remaining balance” or “outstanding amount”. Those are interpretations to test, not translations established by the arithmetic.
 
-HT 123+124a is especially interesting because the tablet repeatedly lists commodity entries and fractional quantities, alternating labels such as `KI-RO` and `KU-RO`. Its complete structure should be studied as one accounting sequence, not treated as isolated word tokens.
+### 4.1. Two terminal KI-RO entries excluded by the strict filter
+
+The source also contains two visible closing amounts whose raw quantity tokens are followed by a terminal break marker:
+
+- **HT 118:** `KU-RO 30`, followed by `KI-RO 15`. Palmer describes a pig tablet with four numbered entries and a smaller `KI-RO` amount; the record ends `KU-RO 30 KI-RO 15`. The visible 15 is followed by the terminal mark in the raw source.
+- **HT 123+124b:** `KU-RO 20`, followed by `KI-RO 5` at the broken end of the tablet. The epigraphic note says the final KI-RO is 5 followed by a break, not 5+A701.
+
+The strict sample conservatively excludes both rows because the raw quantity token ends in the break marker. This does not mean the visible numerals 15 and 5 are necessarily unreadable. They are separately reported in the machine-readable audit; they are not silently counted as secure rows in the automated test.
+
+This context matters. Palmer (1995, p. 137 n.16) says that in some contexts `KI-RO` seems to function like Mycenaean Linear B `o-pe-ro` (“owing”), and that KI-RO amounts can be added up on HT 123; she also warns that the interpretation does not fit all contexts and says the exact meaning remains unknown elsewhere. On HT 118, she explicitly says no one knows what KI-RO means in that or other contexts. Thus “owed/outstanding” is a longstanding, plausible functional hypothesis, not a universally established translation.
+
+HT 123+124a is especially interesting: it lists four recipients, each with commodity entries and a KI-RO amount, followed by `KU-RO` totals and a closing `KI-RO 6`. Palmer notes that the KI-RO amounts appear addable. However, the first entries include the Linear A sign A711 X (U+1074E), whose mathematical value is not established in the Unicode sign chart. Our lab therefore cannot independently verify the proposed sum without assuming an unknown value. Cash and Cash (2012) propose a fiscal-term reconstruction of HT 123a, but their proportional model depends on disputed readings and fraction assignments.
+
+Corazza et al. (2021) explicitly excluded HT 123b from their fraction-sign sample because the readings and arithmetic were doubtful. The Plasma/Ya Diktu lexicon interprets HT 123+124b as “total 20; owed 5”, but this remains that project's proposed translation, not independent confirmation.
+
+The HT 123+124a and HT 123+124b faces must be analysed as one joined tablet pair while preserving the distinct faces, scribal hand, damaged areas and uncertainty marks. They should not be flattened into isolated word tokens.
 
 ## 5. What this result establishes
 
@@ -93,5 +108,9 @@ The source checksum is verified before processing. A changed source fails closed
 
 ## Sources
 
+- Ruth Palmer, “Linear A Commodities: A Comparison of Resources,” *Politeia: Society and State in the Aegean Bronze Age*, Aegaeum 12 (1995), pp. 134–144; especially p. 137 n.16 (KI-RO contexts) and p. 141 (HT 118): [PDF](https://electronicsandbooks.com/edt/manual/Magazine/A/Aegaeum%20US/Aegaeum%2012%20%281995%29.%20Politeia.%20Society%20and%20State%20in%20the%20Aegean%20Bronze%20Age/Palmer.pdf).
+- Roland Cash and Evelyne Cash, “La tablette HT 123: une comptabilité en linéaire A,” *Kadmos* 50 (2012), 33–62, DOI: https://doi.org/10.1515/KADMOS.2011.000.
+- Michele Corazza, Silvia Ferrara, Barbara Montecchi, Fabio Tamburini and Miguel Valério, “The mathematical values of fraction signs in the Linear A script,” *Journal of Archaeological Science* 125 (2021), article 105214; explains why HT 123b was excluded from their fraction sample: https://doi.org/10.1016/j.jas.2020.105214.
+- Plasma/Ya Diktu's HT 123+124a and HT 123+124b pages, which propose an “owed” reading but also record disputed readings and terminal breaks: https://linear-a.ai/inscriptions/tpl-ht-123/ and https://linear-a.ai/texts/HT123~2B124b/.
 - Mollick, `emollick/linear-A`, [fraction-accounting implementation](https://github.com/emollick/linear-A/blob/main/scripts/fraction_accounting.py), [methods](https://github.com/emollick/linear-A/blob/main/docs/methods.md), [reviewed highlights](https://github.com/emollick/linear-A/blob/main/results/review_highlights.json).
 - Pinned corpus: [mwenge/lineara.xyz, commit 43fe7cf](https://github.com/mwenge/lineara.xyz/tree/43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a).
