@@ -293,3 +293,16 @@ Compared Montecchi's transaction-sign discussion with object-level transcription
 The selected AB56 contexts are heterogeneous: HT8a.1 after OLE+KI 10; HT9b.1 isolated at the opening of side b; HT34.6 between SA+MU+KU 100 and 70; HT93a.1 both within PA₃-NI-NA and separately after GRA; HT132.2 between a livestock quantity and *305 1. The uses are compatible with a transaction/category marker, but no common incoming/outgoing direction is established. AB03 controls in HT8a.2 and HT10a.3 are excluded from the PA₃ sample.
 
 The next reproducible test is an exhaustive AB56-only corpus scan with positional classes, retaining compound-internal occurrences separately from standalone tokens, then comparing the distribution with AB03 and TE. See docs/PA3_AB56_CONTEXT_AUDIT_2026-12-28.md and results/pa3-ab56-context-audit-2026-12-28.json.
+
+
+## 2026-12-28 — Full-corpus PA₃ scan: standalone versus composite token strings
+
+Parsed the pinned lineara.xyz source (1,721 records; commit 43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a; SHA-256 4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c). A source-field scan of `transliteratedWords`, normalizing subscript ₃ to 3 and not using glosses, found 46 tokens containing PA₃: five exact PA₃ tokens in five records, and 41 composite strings across 34 records. Exact PA₃ records: HT9b, HT34, HT103, HT132 and ARKH1b (four Haghia Triada, one Arkhanes). Exact PA (AB03) control: 16 tokens in 16 records. This is a word-layer string count, not a count of physical AB56 graphs or an epigraphic re-segmentation.
+
+This scan materially qualifies the earlier PA₃ transaction-sign discussion:
+- HT8a is segmented as PA₃-KA-RA-TI in the pinned word layer and the newer 3D view treats it as a recipient entry, not a standalone transaction marker.
+- HT93a is segmented as PA₃-NI-NA and GRA-PA₃; the latter is presented as GRA followed by PA₃ in other sign-level views, but remains a composite/adjacent-sign sequence with unread function, not a secure directional transaction token.
+- HT103 has an exact PA₃ token in the word layer, but GORILA permits an interpunct after PA₃ while SigLA groups it with DA-KU-SE-NE. If separate, a relational/assignment marker is possible; the Semitic b- and Linear B pa-ro proposals remain speculative.
+- HT9b, HT34 and HT132 preserve exact PA₃ tokens in the source layer; ARKH1b is too fragmentary for semantic assignment.
+
+Added `src/linear_a_lab/pa3_audit.py`, unit tests, a `linear-a-pa3-audit` command and a CI full-corpus count assertion. Updated the PA₃ context audit and its machine-readable JSON to distinguish exact token strings from compound labels. See docs/PA3_AB56_FULL_CORPUS_SCAN_2026-12-28.md and results/pa3-ab56-full-corpus-scan-2026-12-28.json.
