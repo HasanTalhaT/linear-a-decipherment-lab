@@ -95,3 +95,38 @@ def audit_source(source_data: bytes) -> dict[str, Any]:
     result["duplicate_record_keys"] = duplicates
     result["document_records"] = len(docs)
     return result
+
+
+def main(argv: list[str] | None = None) -> int:
+    import argparse
+    import json
+    import sys
+    from pathlib import Path
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--source", type=Path, required=True)
+    parser.add_argument("--output", type=Path, default=Path("results/comparative-anchor-frequencies.json"))
+    args = parser.parse_args(argv)
+    try:
+        result = audit_source(args.source.read_bytes())
+        args.output.parent.mkdir(parents=True, exist_ok=True)
+        args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    except (OSError, ValueError, KeyError) as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        return 1
+    print(json.dumps({
+        "documents": result["document_records"],
+        "forms": {
+            form: {
+                "tokens": result["forms"][form]["token_occurrences"],
+                "records": result["forms"][form]["document_records"],
+            }
+            for form in CANDIDATE_FORMS
+        },
+        "output": str(args.output),
+    }, ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
