@@ -205,3 +205,27 @@ def test_kiro_unit_rosters_close_against_kuro_headcount():
     assert row["entry_count"] == 6
     assert row["KU_RO_total"] == 6
     assert row["count_equals_total"] is True
+
+
+def test_ht123_cash_cash_differential_model_reproduces_table_8_exactly():
+    from fractions import Fraction
+    from linear_a_lab.ht123 import cash_cash_ht123_model
+
+    result = cash_cash_ht123_model()
+    assert [row["calculated_kiro"] for row in result["rows"]] == [
+        Fraction(29, 20), Fraction(41, 20), Fraction(3, 4), Fraction(3, 4)
+    ]
+    assert result["all_rows_match"] is True
+    assert result["calculated_total"] == Fraction(5)
+    assert result["total_matches"] is True
+    assert all(row["positive_difference"] for row in result["rows"])
+
+
+def test_ht123_literal_kiro_sum_exposes_reading_sensitivity():
+    from fractions import Fraction
+    from linear_a_lab.ht123 import literal_kiro_column_sensitivity
+
+    result = literal_kiro_column_sensitivity()
+    assert result["solved_X_if_total_is_6"] == Fraction(7, 4)
+    assert result["solved_X_if_total_is_5"] == Fraction(5, 4)
+    assert result["solved_X_if_second_entry_is_2_plus_X_and_total_6"] == Fraction(3, 4)
