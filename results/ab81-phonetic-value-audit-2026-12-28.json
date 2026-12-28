@@ -1,0 +1,152 @@
+{
+  "audit_id": "LA-LAB-AB81-PHONETIC-VALUE-AUDIT-2026-12-28-001",
+  "date": "2026-12-28",
+  "source": {
+    "repository": "mwenge/lineara.xyz",
+    "file": "LinearAInscriptions.js",
+    "commit": "43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a",
+    "sha256": "4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c",
+    "git_blob_sha": "ef41c58802a3135f295072ba60fc0df39450a10c",
+    "document_records": 1721,
+    "verified_in_ci": true
+  },
+  "glyph": {
+    "sign_number": "AB81",
+    "unicode": "U+10642",
+    "glyph": "𐙂",
+    "conventional_transliteration": "KU",
+    "phonetic_value_status": "disputed / not securely established in the cited sign-value literature",
+    "shape_comparison": "Shares its graphic form with Linear B KU; graphic identity does not prove phonetic identity."
+  },
+  "corpus_counts": {
+    "total_AB81_sign_occurrences": 308,
+    "document_record_entries_with_AB81": 265,
+    "joined_physical_objects": 248,
+    "positions_after_ignoring_loss_mark": {
+      "whole_token": 171,
+      "initial": 91,
+      "medial": 33,
+      "final": 13
+    },
+    "source_support_counts": {
+      "Tablet": 137,
+      "Nodule": 153,
+      "Roundel": 5,
+      "Inked inscription": 3,
+      "Metal object": 3,
+      "Clay vessel": 2,
+      "Stone vessel": 2,
+      "3-sided bar": 1,
+      "4-sided bar": 1,
+      "ivory object": 1
+    },
+    "site_occurrence_counts": {
+      "Haghia Triada": 262,
+      "Zakros": 15,
+      "Khania": 8,
+      "Knossos": 6,
+      "Tylissos": 3,
+      "Arkhalkhori": 3,
+      "Phaistos": 2,
+      "Kophinas": 1,
+      "Larani": 1,
+      "Malia": 1,
+      "Papourou": 1,
+      "Petras": 1,
+      "Palaikastro": 1,
+      "Selakanos": 1,
+      "Syme": 1,
+      "Apodoulou": 1
+    },
+    "conventional_KU_label": {
+      "token_occurrences": 170,
+      "document_records": 168,
+      "joined_objects": 168,
+      "support_counts": {
+        "Nodule": 152,
+        "Tablet": 16,
+        "4-sided bar": 1,
+        "Roundel": 1
+      },
+      "raw_exact_single_glyph_tokens": 158,
+      "single_glyph_after_ignoring_loss_mark": 171,
+      "note": "One raw one-glyph AB81 token has no transliteration label; the count of raw single glyphs is 158, rising to 171 when attached loss/erasure marks are ignored."
+    },
+    "recurring_labels": {
+      "KU-RO": {
+        "sign_occurrences": 37,
+        "token_occurrences": 37,
+        "document_records": 34,
+        "joined_objects": 29,
+        "sites": {
+          "Haghia Triada": 35,
+          "Phaistos": 1,
+          "Zakros": 1
+        },
+        "supports": {
+          "Tablet": 37
+        }
+      },
+      "PO-TO-KU-RO": {
+        "sign_occurrences": 2,
+        "token_occurrences": 2,
+        "document_records": 2,
+        "joined_objects": 2
+      },
+      "KU-KU-DA-RA": {
+        "sign_occurrences": 2,
+        "token_occurrences": 1,
+        "document_records": 1,
+        "joined_objects": 1,
+        "document": "HT117a",
+        "scribe": "HT Scribe 9"
+      }
+    },
+    "source_layer_comparison": {
+      "lineara_eu_sign_by_sign": {
+        "occurrences": 307,
+        "documents": 265
+      },
+      "lineara_eu_word_list": {
+        "occurrences": 153,
+        "documents": 113
+      },
+      "sigla_tracings": {
+        "occurrences": 177,
+        "documents": 134
+      },
+      "pinned_raw_word_array": {
+        "occurrences": 308,
+        "documents": 265
+      },
+      "note": "These are different data layers with different source coverage. The one-occurrence difference between this pinned raw-word array and the lineara.eu sign-by-sign layer is retained for reconciliation."
+    }
+  },
+  "scholarly_assessment": {
+    "Palmer_1995": {
+      "source": "Ruth Palmer, 'Linear A Commodities: A Comparison of Resources', Aegaeum 12 (1995), pp.134-144, n.15 on pp.136-137.",
+      "statement": "Palmer reports that Duhoux and Godart accept RO for AB02 but do not acknowledge a valid KU value for AB81; KU-RO is retained provisionally with the warning that these may not be the signs' actual phonetic values.",
+      "sign_correspondences_reported": {
+        "Duhoux_1989": 30,
+        "Godart_1985": 15
+      }
+    },
+    "Del_Freo_Nosch_Rougemont_2010": {
+      "source": "'The Terminology of the Linear B Tablets, including Some Considerations on Linear A Logograms and Abbreviations', chapter 17, p.353.",
+      "statement": "AB81's phonetic value cannot be ascertained with confidence; the transcription KU is a hypothesis."
+    },
+    "lineara_eu_current_catalogue": {
+      "status": "Uses conventional AB81 KU label and notes the same graphic form as Linear B KU; explicitly says proposed values are source proposals and are not verified against objects by the project."
+    }
+  },
+  "conclusion": {
+    "secure": "AB81 is a recurrent written sign shape; KU-RO is a recurrent written sequence with a strong arithmetic total function.",
+    "not_secure": "The sound value /ku/ for Linear A AB81 is not securely established by the cited scholarship.",
+    "consequence": "The Kartvelian *ḳr-oj comparison cannot count KU-RO as an established phonetic match unless AB81=KU (or another explicit value) is independently supported.",
+    "status": "A sign-value bottleneck, not a refutation of the Kartvelian hypothesis or of KU-RO's accounting function."
+  },
+  "reproducibility": {
+    "command": "linear-a-sign-audit --source data/raw/LinearAInscriptions.js --output results/ab81-phonetic-value-audit.json",
+    "ci": "CI fetches the pinned upstream file, verifies SHA-256, runs full-corpus AB81 regression and executes the sign-audit CLI."
+  }
+}
