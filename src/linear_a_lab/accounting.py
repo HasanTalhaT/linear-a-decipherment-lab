@@ -253,6 +253,12 @@ def audit_kiro_document_contexts(docs: dict[str, dict]) -> dict[str, Any]:
             "SA_RA2_documents": matching("contains_SA_RA2"),
             "KU_RO_documents": matching("contains_KU_RO"),
         },
+        "claim_scope_note": (
+            "The no-TE result concerns a standalone token exactly equal to TE. "
+            "It does not mean KI-RO tablets lack words ending in -TE; those occur "
+            "in HT34, HT94b and HT117a. Do not conflate a logogram token with a "
+            "word-final transliteration syllable."
+        ),
         "records": rows,
         "interpretive_caution": (
             "Exact standalone TE (possibly a logogram) is counted separately from "
