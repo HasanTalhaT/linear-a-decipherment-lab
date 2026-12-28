@@ -74,3 +74,7 @@ Third-party transcriptions, photographs, drawings and databases retain their own
 - Michele Corazza, Silvia Ferrara, Barbara Montecchi, Fabio Tamburini and Miguel Valério, “The mathematical values of fraction signs in the Linear A script,” *Journal of Archaeological Science* 125 (2021), 105214. Explicitly excludes HT 123b from its fraction sample because of doubtful readings and scribal errors: https://doi.org/10.1016/j.jas.2020.105214
 - Unicode Consortium, Linear A block, fraction/compound fraction chart: U+1074E A711 X is named but no mathematical value is assigned: https://unicode.org/Public/18.0.0/charts/nameslist/10600/
 - Plasma/Ya Diktu's [HT 123+124a page](https://linear-a.ai/inscriptions/tpl-ht-123/) and [HT 123+124b page](https://linear-a.ai/texts/HT123~2B124b/) carry a project-specific “owed” gloss; treat as proposed interpretation, not an independent decipherment.
+
+- lineara.eu, [HT 118 object-level transcription](https://lineara.eu/documents/HT-118/) and [walkthrough](https://lineara.eu/walkthrough/HT-118/): last sign is KI before 15, with a damage marker; not a full written KI-RO.
+- Ariana Linear A Project, [HT 118 transcription](https://www.andrewklong.com/ArianaLinearAProject/texts/ht-118/): same final sequence KU-RO 30, KI 15. Contrasts with Palmer's 1995 interpretation and with the current Plasma lexicon's proposed abbreviation.
+- Plasma/Ya Diktu, [HT 118 page](https://linear-a.ai/texts/HT118/): labels written token KI; gloss “owed(?)” and “abbreviation of KI-RO” are Candidate, not a confirmed word reading.
