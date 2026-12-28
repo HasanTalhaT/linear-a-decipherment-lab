@@ -1,0 +1,50 @@
+{
+  "baseline_id": "LA-LAB-2026-12-28-001",
+  "access_date": "2026-12-28",
+  "source": {
+    "name": "Kaphtor Linear A translations object",
+    "url": "https://github.com/plasma-ai/kaphtor/blob/main/data/linear-a/translations.json",
+    "blob_sha": "9d4d94181d9bbc94215bc0c278cd289d100e08bd",
+    "subset_definition": "translations object, not complete corpus"
+  },
+  "input_fields_used": [
+    "record_id",
+    "site",
+    "support",
+    "words[].linear_a"
+  ],
+  "input_fields_not_used_for_counts": [
+    "reading",
+    "gloss",
+    "translation",
+    "root",
+    "etymology",
+    "language_family"
+  ],
+  "counts": {
+    "document_records": 716,
+    "token_records": 2208,
+    "unique_normalized_forms": 1052,
+    "records_with_restoration_brackets": 229,
+    "records_with_question_mark": 68,
+    "records_without_proposed_reading": 474,
+    "strict_alphabetic_multisign_tokens_in_earlier_exploratory_filter": 848,
+    "strict_alphabetic_multisign_unique_forms_in_earlier_exploratory_filter": 584
+  },
+  "a301_in_this_subset": {
+    "tokens_containing_star301": 271,
+    "standalone_star301_tokens": 239,
+    "standalone_star301_document_records": 237,
+    "embedded_star301_tokens": 32,
+    "embedded_star301_document_records": 32,
+    "standalone_star301_on_nodule_tokens": 234
+  },
+  "interpretive_limits": [
+    "716 annotated records are not the full corpus",
+    "Records are not necessarily independent physical objects",
+    "Standalone A301 uses may include non-phonetic roles",
+    "Formula repetition is not independent evidence for productive morphology",
+    "Counts depend on source snapshot and segmentation policy",
+    "Earlier ending counts used a broader filter and must be recomputed before publication"
+  ]
+}
