@@ -306,3 +306,16 @@ This scan materially qualifies the earlier PA₃ transaction-sign discussion:
 - HT9b, HT34 and HT132 preserve exact PA₃ tokens in the source layer; ARKH1b is too fragmentary for semantic assignment.
 
 Added `src/linear_a_lab/pa3_audit.py`, unit tests, a `linear-a-pa3-audit` command and a CI full-corpus count assertion. Updated the PA₃ context audit and its machine-readable JSON to distinguish exact token strings from compound labels. See docs/PA3_AB56_FULL_CORPUS_SCAN_2026-12-28.md and results/pa3-ab56-full-corpus-scan-2026-12-28.json.
+
+
+## 2026-12-28 — AB81 phonetic-value audit: KU is a conventional label, not a secure value
+
+Palmer (1995, n.15, pp.136–137) reports that Duhoux and Godart accept RO for AB02 but do not acknowledge a valid KU value for AB81. Palmer retains the familiar KU-RO transcription with the proviso that the phonetic values may not be actual. Del Freo, Nosch and Rougemont (2010, p.353) independently say AB81's phonetic value cannot be ascertained with confidence and that KU is simply a hypothesis. The lineara.eu sign dossier notes that AB81 shares the graphic form of Linear B KU, but says the listed values are proposals not verified against objects by that project.
+
+A raw-glyph scan of the pinned 1,721-record source, counting U+10642 without relying on its transliteration, returns 308 occurrences in 265 record entries and 248 joined objects. Positions after ignoring loss marks: 171 whole-token, 91 initial, 33 medial, 13 final. Of 170 entries labelled exactly KU, 152 are nodules, 16 tablets, one roundel and one four-sided bar. This is 89.4% nodules. The 37 KU-RO tokens are all tablets, distributed as 35 Haghia Triada, one Phaistos and one Zakros. Thus its written accounting sequence and its phonetic value are separate evidential questions.
+
+The current lineara.eu sign-by-sign layer reports 307 occurrences in the same 265 documents; its word-list and SigLA layers report 153/113 and 177/134. The project itself warns that the layers have different sources. The one-token difference between the pinned raw-word array and sign-by-sign layer is preserved for reconciliation.
+
+Added `src/linear_a_lab/sign_values.py`, a sign-value-neutral scanner, `linear-a-sign-audit` command and full-corpus regression tests. CI now runs this alongside the lexical scanner, checking AB81 count, contexts, support distribution and the 37 KU-RO records. The new machine output is results/ab81-phonetic-value-audit-2026-12-28.json.
+
+The consequence for H-012 is substantial but narrow: the CK roots and morphophonology remain real, and KU-RO's total function remains strong. However, the Kartvelian phonetic match requires AB81=KU, which is not independently secure. The etymology is now explicitly conditional on that sign-value gate.
