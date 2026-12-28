@@ -62,3 +62,4 @@ Current lab position: serious testable hypothesis; Semitic identification provis
 
 - [Strict -TE/-TI distribution audit](docs/MORPHOLOGY_ENDING_AUDIT_2026-12-28.md)
 - [Machine-readable ending audit](results/morphology-ending-audit-2026-12-28.json)
+- [TA-NA onomastic case study](docs/ONOMASTIC_CASE_TA-NA.md)
