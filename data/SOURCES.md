@@ -108,3 +108,9 @@ Third-party transcriptions, photographs, drawings and databases retain their own
 - Robert Bender, “Chance CVC Correspondences in Unrelated Languages,” *Language* 45 (1969), 519–531. Cited by Duhoux for chance-match baselines.
 
 - Gia Kvashilava, “On Decipherment of the Inscriptions of Linear A in the Common Kartvelian Language,” 6th International Conference of Modern Approach in Humanities, Paris, 2–4 November 2018. The abstract lists `ku-ta` as Cyt[a]ea: https://www.dpublication.com/wp-content/uploads/2018/12/MAH-6-186.pdf
+
+## Independent Kartvelian phonology controls
+
+- Thomas V. Gamkrelidze, “Kartvelian and Indo-European: A Typological Comparison of Reconstructed Linguistic Systems,” *Bulletin of the Georgian National Academy of Sciences* 2.2 (2008), pp.155–160. Establishes the Proto-Kartvelian sonant class and syllabic/nonsyllabic allophones: https://www.science.org.ge/old/2-2/Gamkrelidze.pdf
+- Marika Butskhrikidze, *The Consonant Phonotactics of Georgian* (LOT 63, Utrecht, 2002), pp.89–91. Reviews the historical/comparative evidence for syllabic Georgian sonants and Proto-Kartvelian correspondences: https://pure.mpg.de/rest/items/item_375564/component/file_375563/content
+- Gia Kvashilava, “On Reading the Vessel Name – KA-TI of Linear A Inscription on Tablet HT 63,” *Issues of Linguistics* (2016), pp.108–113. Summarizes the two CK nominal ablaut states, monovocalism, and the origin of many Later CK *o vowels from *we/*wa: https://press.tsu.edu.ge/data/image_db_innova/Enatmecniereba%202016.pdf
