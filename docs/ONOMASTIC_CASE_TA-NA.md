@@ -79,3 +79,24 @@ A productive -TE/-TI suffix is not demonstrated. The current evidence is more ec
 - Jo Ann Hackett, “The Carthaginian Deity Tinit,” in *Biblical and Ancient Near Eastern Studies in Honor of P. Kyle McCarter Jr.* (SBL Press, 2022), pp. 347–355: https://repositorio.uca.edu.ar/bitstream/123456789/14120/1/biblical-ancient-near-eastern.pdf
 - Stevens Bernardin and François Bron, “Les destinataires: la déesse Tanit et le dieu Baʿal Ḥammon,” Louvre, *Les stèles puniques de Carthage*: https://livres.louvre.fr/steles-puniques-carthage/essai/4/index.html
 - “The name of the Isle of Thanet,” in *Germania Semitica* (De Gruyter, 2013), discussion of Tnt vocalization and etymologies: https://doi.org/10.1515/9783110301090.391
+
+
+## 8. A-TA-NA-TE and the Linear B phrase A-TA-NA-PO-TI-NI-JA
+
+ZA 10a contains a second form, A-TA-NA-TE, beside TA-NA-TE. The Semitic proposal reads A-TA-NA-TE as a theonym or divine epithet and connects it with a root √y-t-n. This is a candidate reading, not a secure gloss.
+
+A relevant Aegean comparison exists in Linear B: `a-ta-na-po-ti-ni-ja`, attested at Knossos. Gulizio, Pluta and Palaima (2001, pp. 453–461) discuss the phrase in a cult/administrative context. They accept `po-ti-ni-ja` as "mistress/queen", but argue that `a-ta-na` is most likely a genitive place name referring to Athens. Their preferred interpretation is therefore "Mistress of Athens", not necessarily "the goddess Athena". They discuss a dative reading connected directly to Athena as an alternative, but prefer the toponymic explanation because the other modifiers before `potnia` in the tablet are place names or cult aspects.
+
+This does not establish that Linear A `A-TA-NA-TE` is related to `a-ta-na-po-ti-ni-ja`. It does establish that the Aegean sequence `a-ta-na` has an independent toponymic/cult-title comparator. It therefore weakens any argument that the Linear A form must be explained through the Semitic root √y-t-n. The two scripts are not interchangeable, and a shared sequence is not a sound correspondence until the sign values and historical relationship are independently demonstrated.
+
+The next test is contextual rather than lexical: compare the ZA 10a pair `TA-NA-TE` / `A-TA-NA-TE` as separate roster entries with the structure of Linear B titles and place-name modifiers. Do not assume that the initial A- is a productive Semitic prefix or a detachable Aegean preposition without further evidence.
+
+## 9. What the onomastic dossier can and cannot establish
+
+- `TA-NA-TE` has a published Linear B personal-name parallel `TA-NA-TO` (Davis 2010). This supports investigating an Aegean name-family, not a translation.
+- `A-TA-NA-TE` has a possible Aegean comparison with Linear B `a-ta-na-po-ti-ni-ja`, where `a-ta-na` is argued to be a toponym meaning Athens. This is a structural/contextual parallel, not a proven cognate.
+- `TA-NA-TI` appears in the HT records as an allocation/list entry; the HT 49a first sign is underdotted in the GORILA note. These contexts may fit personal names or recipients; they do not automatically imply a goddess.
+- The identification with later Punic TNT/Tanit/Tinnit is possible but unverified. The chronology, sound correspondences and etymology must be independently demonstrated.
+- None of these names establishes that the entire Linear A language is Semitic. A proper name can be borrowed or shared across a multilingual contact area.
+
+The conservative baseline is therefore: **Aegean onomastic relationship worth testing; individual meanings and language affiliation unresolved.**
