@@ -29,3 +29,35 @@ Both `JA-SA-SA-RA-ME` and `A-SA-SA-RA-ME` occur in the formula tradition. Compar
 ## H-005 — Finkelberg's KI- and IJA proposals remain unverified
 
 The current subset does not establish a productive KI- pronoun paradigm or I-JA dative/locative paradigm. Keep Lycian/Anatolian comparisons external until internal distribution and regular correspondences support them.
+
+
+## H-006 — Linear A may encode a Semitic language ("Tinitic" proposal)
+
+**Status:** serious, high-priority external hypothesis; not established decipherment.
+
+Tom di Mino's December 2026 preprint proposes that Linear A records an archaic Central Semitic language, named Tinitic. It offers a complete reading of the Iouktas libation formula and a large proposed lexicon. The claim deserves systematic testing because it now includes a public corpus, code and a 13-test language-identification suite.
+
+**Positive evidence reported by the author:** semantic anchors and dictionary-based audits rank Semitic highly; the strongest reported anchors include KU-RO and KI-RO, which have administrative/arithmetic context. Some tests use agreed Linear B sign values rather than the project's proposed Linear A values. A test suite with explicit null models and a Linear B-to-Greek calibration is a meaningful methodological improvement over unconstrained word resemblance.
+
+**Limitations visible in the current reports:** several core morphology/formula tests (C, E, I) are explicitly exploratory or inconclusive; basic word-shape and Kober-trio tests (A, B) do not pass their permutation tests; the onomastic result (H) weakens under a frequency-safe null; formula-variant test G has no rival-language scoring; test M is described by its author as conditional and overlapping earlier evidence. The D/J/K signals reuse overlapping semantic anchors and must not be counted as independent replications. The strongest dictionary evidence appears Akkadian-weighted; it does not by itself locate the language specifically in Central Semitic.
+
+**Specific reading under review:** A-TA-I-*301-WA-JA is parsed as a Semitic first-person verbal form and *301 is assigned /na/ from root √n-w-y. The current preprint explains that /na/ was selected after querying Semitic roots with W and Y as second and third radicals. That makes this reading a hypothesis generated within the proposed Semitic analysis, not an independent validation of it.
+
+**Earlier external audit:** Kris Bennett's reproducible September 2026 audit tested the August 2026 preprint, not the December 2026 revision. It reported high flexibility in the earlier spelling rules, weak discrimination of /na/ against alternative values, and some readings dependent on rules introduced only in the passage where those readings were proposed. Crucially, the audit tested spelling/root matching, not contextual semantics, and explicitly says it cannot decide whether Linear A is Semitic. Treat it as a methodological challenge to the earlier version, not as a refutation of the current revision.
+
+**Alternative explanations:** (1) genuine Semitic language; (2) contact/loan vocabulary in a non-Semitic language; (3) chance resemblance amplified by flexible syllabic-to-consonantal mapping and post-hoc root selection; (4) a mixed-language or onomastic substrate; (5) insufficiently understood segmentation or sign values.
+
+**Tests required before elevating confidence:**
+1. Freeze a complete, versioned transcription corpus and reconcile word divisions, restorations and object joins.
+2. Publish every phonological and morphological rule before testing new words; distinguish inherited correspondences from word-specific exceptions.
+3. Use blind, independently selected semantic anchors and dictionaries, with explicit concept definitions and controlled polysemy.
+4. Hold out entire documents, sites and genres. Predict unseen forms before revealing their proposed meanings.
+5. Compare real words with matched null strings preserving sign frequency, bigrams/trigrams, word length, site, genre and scribal effects.
+6. Test productive paradigms, agreement, argument structure, syntax and function words, not merely lexical root matches.
+7. Separate Akkadian, Ugaritic, Amorite, Hebrew, Aramaic and other Semitic branches. Do not infer Central Semitic from an Akkadian-heavy lexicon.
+8. Independently reproduce the December 2026 A-M test suite, including its null models, ablations, multiple-testing correction and calibration gates.
+9. For *301, analyse every sign position and physical support independently of any proposed meaning; inspect facsimiles and paleographic certainty.
+
+**Falsification conditions:** the Semitic hypothesis weakens substantially if fixed, independently established sound rules fail on held-out texts; if matched synthetic controls achieve comparable root-match rates; if proposed morphology does not recur productively in independent contexts; or if a rival language/loan model explains the same data with fewer exceptions.
+
+**Confidence:** the existence of a serious testable hypothesis is high; the Semitic family identification remains provisional; the specific Central Semitic/Tinitic classification and full decipherment claim remain unverified.
