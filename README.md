@@ -69,3 +69,6 @@ Current lab position: serious testable hypothesis; Semitic identification provis
 - [KU-RO/KI-RO accounting control](docs/ACCOUNTING_CONTROL_KU-RO_KI-RO_2026-12-28.md)
 - [Accounting control data](results/accounting-control-2026-12-28.json)
 - [Full-corpus replication data](results/full-corpus-replication-2026-12-28.json)
+
+- [Single-sign KI context audit](docs/SINGLE_KI_CONTEXT_AUDIT_2026-12-28.md)
+- [Machine-readable KI audit](results/single-KI-context-audit-2026-12-28.json)
