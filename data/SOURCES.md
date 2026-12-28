@@ -41,3 +41,13 @@ Third-party transcriptions, photographs, drawings and databases retain their own
 - Kris Bennett, *A fair test of "Ya Diktu": what we checked, and what we found*, 16 September 2026: https://github.com/kbennett2000/linear-a-check/blob/main/reports/SUMMARY.md . Scope caveat: tests the August 2026 preprint, not the December 2026 revision; tests spelling/root matching, not contextual meaning.
 - The Conversation, “Cracking the code: can AI help us decipher ancient languages?”, 27 July 2026, updated 24 August 2026: https://theconversation.com/cracking-the-code-can-ai-help-us-decipher-ancient-languages-288238
 - Salgarella, *Writing in Bronze Age Crete*, Cambridge University Press, online 21 August 2025: https://www.cambridge.org/core/books/writing-in-bronze-age-crete/
+
+
+## TA-NA onomastic case sources
+
+- Brent Davis, “Introduction to the Aegean Pre-Alphabetic Scripts,” *KUBABA* 1 (2010), pp. 53–54. Compares Linear A ZA 10a ta-na-te with Linear B personal name ta-na-to, while warning that Linear A values may differ: https://projectos.fcsh.unl.pt/kubaba/Davis_2010__Introduction_to_Aegean_pre-Alphabetic_Scripts.pdf
+- Andrew K. Long, Ariana Linear A Project, ZA 10a transcription; records the spellings without assigning a translation: https://www.andrewklong.com/ArianaLinearAProject/texts/za-10a/
+- Plasma-associated Linear A Lexicon records HT 7a, HT 10b, HT 49a and HT 98a; candidate glosses are not independent confirmations. The HT 49a epigraphic note cites GORILA I 93 and underdots the first TA.
+- Jo Ann Hackett, “The Carthaginian Deity Tinit,” in *Biblical and Ancient Near Eastern Studies in Honor of P. Kyle McCarter Jr.* (SBL Press, 2022), pp. 347–355: https://repositorio.uca.edu.ar/bitstream/123456789/14120/1/biblical-ancient-near-eastern.pdf
+- Stevens Bernardin and François Bron, “Les destinataires: la déesse Tanit et le dieu Baʿal Ḥammon,” Louvre, *Les stèles puniques de Carthage*: https://livres.louvre.fr/steles-puniques-carthage/essai/4/index.html
+- “The name of the Isle of Thanet,” in *Germania Semitica* (De Gruyter, 2013), discussion of the disputed vocalization and etymology of Phoenician-Punic TNT: https://doi.org/10.1515/9783110301090.391
