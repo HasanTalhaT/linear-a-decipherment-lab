@@ -272,7 +272,7 @@
       "Cash_and_Cash_2012": "Propose a fiscal term for KI-RO in a proportional-accounting reconstruction of HT123a; depends on disputed readings and fraction assignments.",
       "Corazza_et_al_2021": "Exclude HT123b from their fraction-sign sample because of doubtful readings and scribal errors.",
       "current_Ya_Diktu_lexicon": "The Plasma/Ya Diktu project labels KI-RO 'owed / outstanding balance' in its own lexicon; this is an author-proposed interpretation, not independent confirmation.",
-      "Uchitel_2002_2003": "Interprets KI-RO as deficit opposite KU-RO in HT94b/HT88 missing-personnel lists, HT117 phrase and HT30 commodity-heading contrast; treats HT1 as likely misspelling of KI-DA-RO."
+      "Uchitel_2002_2003": "Interprets KI-RO as deficit opposite KU-RO; HT94b/HT88 missing-personnel lists, HT117 explanatory phrase and HT30 commodity-heading contrast. Treats HT1 as probable misspelling of KI-DA-RO."
     },
     "HT118_reading_discrepancy": {
       "Palmer_1995": "Palmer p.141 describes the closing sequence as KU-RO 30 KI-RO 15.",
@@ -281,7 +281,72 @@
       "Ariana_Project": "The object transcription shows KU-RO 30, then KI 15 followed by damage.",
       "interpretation": "Do not count HT118 as a full written KI-RO attestation. It may be an abbreviated KI-RO (a proposed function), or Palmer's earlier word division may differ. Inspect GORILA I p.200 and the facsimile before choosing."
     },
-    "HT1_caution": "The raw Explorer string HT1 contains KI-RO197, but Uchitel (2002–2003, p.84 n.9) argues this is probably a misspelling of the personal name KI-DA-RO. Retain in raw transcription statistics, exclude from secure lexical argument pending plate review."
+    "HT1_caution": "The raw Explorer string HT1 contains KI-RO197, but Uchitel (2002–2003, p.84 n.9) argues this is probably a misspelling of the personal name KI-DA-RO. Retain in raw transcription statistics, exclude from secure lexical argument pending plate review.",
+    "document_context_audit": {
+      "raw_full_KI_RO_tokens": 16,
+      "raw_record_ids": [
+        "HT1",
+        "HT15",
+        "HT30",
+        "HT34",
+        "HT37",
+        "HT55a",
+        "HT88",
+        "HT93b",
+        "HT94b",
+        "HT117a",
+        "HT123+124a",
+        "HT123+124b"
+      ],
+      "raw_record_count": 12,
+      "object_count_before_HT1_review": 11,
+      "exclusion_note": "Uchitel 2002-2003 p.84 n.9 argues HT1 KI-RO 197 is probably a misspelling of personal name KI-DA-RO.",
+      "after_excluding_HT1": {
+        "full_KI_RO_tokens": 15,
+        "record_ids": [
+          "HT15",
+          "HT30",
+          "HT34",
+          "HT37",
+          "HT55a",
+          "HT88",
+          "HT93b",
+          "HT94b",
+          "HT117a",
+          "HT123+124a",
+          "HT123+124b"
+        ],
+        "record_count": 11,
+        "physical_objects_after_joining_HT123_faces": 10
+      },
+      "exact_token_cooccurrence": {
+        "with_TE": [],
+        "with_SA_RA2": [
+          "HT30",
+          "HT34"
+        ],
+        "with_KU_RO": [
+          "HT88",
+          "HT94b",
+          "HT117a",
+          "HT123+124a",
+          "HT123+124b"
+        ]
+      },
+      "words_ending_TE_on_same_record": {
+        "HT34": [
+          "DA-JU-TE"
+        ],
+        "HT94b": [
+          "DE-ME-TE"
+        ],
+        "HT117a": [
+          "MA-KA-RI-TE",
+          "TE-JA-RE"
+        ]
+      },
+      "interpretation": "The absence of exact TE tokens is reproduced, but does not mean TE never occurs as part of a word on those tablets. KI-RO co-occurs with SA-RA2 on HT30 and HT34, and with KU-RO on HT88/94b/117a/123a/123b. This is compatible with an administrative opposition/shortfall function but does not establish the meanings of all headings."
+    }
   },
   "conclusion": {
     "KU_RO_function": "summation/total marker strongly supported by 8 exact accounting closures",
