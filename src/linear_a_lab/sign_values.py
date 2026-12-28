@@ -39,6 +39,11 @@ def audit_ab81(docs: dict[str, dict]) -> dict[str, Any]:
     ku_label_support: Counter[str] = Counter()
     ku_ro_sites: Counter[str] = Counter()
     ku_ro_scribes: Counter[str] = Counter()
+    source_status_counts: Counter[str] = Counter()
+    ku_source_status_counts: Counter[str] = Counter()
+    ku_support_source_status_counts: Counter[str] = Counter()
+    ku_ro_source_status_counts: Counter[str] = Counter()
+    support_source_status_counts: Counter[str] = Counter()
     docs_with_glyph: set[str] = set()
     objects_with_glyph: set[str] = set()
     docs_by_support: dict[str, set[str]] = {}
@@ -50,6 +55,13 @@ def audit_ab81(docs: dict[str, dict]) -> dict[str, Any]:
     for doc_id, doc in docs.items():
         raw_words = doc["words"]
         labels = [normalize_label(token) for token in doc["transliteratedWords"]]
+        source_transcription = str(doc.get("transcription") or "")
+        if not source_transcription.strip():
+            source_transcription_status = "empty"
+        elif any(char in source_transcription for char in "⁰¹²³⁴⁵⁶⁷⁸⁹"):
+            source_transcription_status = "nonempty_with_superscript_markers"
+        else:
+            source_transcription_status = "nonempty_without_superscript_markers"
         if len(raw_words) != len(labels):
             alignment_warnings.append({
                 "document": doc_id,
@@ -107,13 +119,18 @@ def audit_ab81(docs: dict[str, dict]) -> dict[str, Any]:
             label_counts[label] += count
             site_counts[site] += count
             support_counts[support] += count
+            source_status_counts[source_transcription_status] += count
+            support_source_status_counts[f"{support}|{source_transcription_status}"] += count
             if label == "KU":
                 ku_label_support[support] += 1
+                ku_source_status_counts[source_transcription_status] += 1
+                ku_support_source_status_counts[f"{support}|{source_transcription_status}"] += 1
             elif label == "":
                 empty_transliteration_labels += count
             if label == "KU-RO":
                 ku_ro_sites[site] += 1
                 ku_ro_scribes[scribe] += 1
+                ku_ro_source_status_counts[source_transcription_status] += 1
 
             occurrences.append({
                 "document": doc_id,
@@ -121,6 +138,7 @@ def audit_ab81(docs: dict[str, dict]) -> dict[str, Any]:
                 "site": site,
                 "support": support,
                 "scribe": scribe,
+                "source_transcription_status": source_transcription_status,
                 "token_index": index,
                 "transliteration_label": label,
                 "raw_codepoints": [
@@ -157,6 +175,8 @@ def audit_ab81(docs: dict[str, dict]) -> dict[str, Any]:
         "transliteration_label_counts": dict(label_counts),
         "site_occurrence_counts": dict(site_counts),
         "support_occurrence_counts": dict(support_counts),
+        "source_transcription_status_counts_by_AB81_sign": dict(source_status_counts),
+        "support_by_source_transcription_status": dict(support_source_status_counts),
         "support_document_counts": {
             support: len(ids) for support, ids in docs_by_support.items()
         },
@@ -165,11 +185,17 @@ def audit_ab81(docs: dict[str, dict]) -> dict[str, Any]:
             "raw_exact_single_glyph_token_count": raw_exact_single_glyph,
             "single_glyph_after_ignoring_loss_mark": visible_single_glyph,
             "support_counts": dict(ku_label_support),
+            "source_transcription_status_counts": dict(ku_source_status_counts),
+            "support_by_source_transcription_status": dict(ku_support_source_status_counts),
         },
         "KU_RO_control": {
             "token_occurrences": label_counts.get("KU-RO", 0),
             "site_counts": dict(ku_ro_sites),
             "scribe_counts": dict(ku_ro_scribes),
+            "source_transcription_status_counts": dict(ku_ro_source_status_counts),
+            "all_have_nonempty_source_transcription": (
+                ku_ro_source_status_counts.get("empty", 0) == 0
+            ),
             "all_occurrences_use_AB81_plus_AB02_after_ignoring_loss_marks": all(
                 [
                     code for code in item["raw_codepoints"]
