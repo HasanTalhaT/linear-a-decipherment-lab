@@ -10,13 +10,20 @@ from typing import Any
 
 from .replication import normalize_label, object_id, parse_inscriptions_map, verify_source
 
-CANDIDATE_FORMS = (
-    "KU-RO",
-    "PO-TO-KU-RO",
-    "KI-RO",
-    "KI-RI-SI",
-    "KI-RI-TA2",
-    "SA-RA2",
+FORM_GROUPS = {
+    "core_accounting_pair_and_compound": (
+        "KU-RO", "KI-RO", "PO-TO-KU-RO",
+    ),
+    "Kvashilava_2021_extended_claims": (
+        "PA-I-TO", "KU-KU-DA-RA", "MA-KA-RI-TE",
+        "KA-TI", "KA-DI", "QA-PA3", "A-JA", "KU-TA",
+    ),
+    "additional_unassigned_comparanda": (
+        "KI-RI-SI", "KI-RI-TA2", "SA-RA2",
+    ),
+}
+CANDIDATE_FORMS = tuple(
+    form for group in FORM_GROUPS.values() for form in group
 )
 
 
@@ -75,6 +82,7 @@ def audit_candidate_tokens(docs: dict[str, dict]) -> dict[str, Any]:
 
     return {
         "fixed_candidate_forms": list(CANDIDATE_FORMS),
+        "form_groups": {name: list(forms) for name, forms in FORM_GROUPS.items()},
         "forms": result,
         "limits": [
             "Counts are exact normalized transliteration strings, not secure phonetic readings.",
@@ -124,6 +132,7 @@ def main(argv: list[str] | None = None) -> int:
             for form in CANDIDATE_FORMS
         },
         "output": str(args.output),
+        "form_groups": result["form_groups"],
     }, ensure_ascii=False))
     return 0
 
