@@ -106,3 +106,5 @@ Third-party transcriptions, photographs, drawings and databases retain their own
 - Gia Kvashilava, “On The Decipherment of Linear A Words Ku-Ro and Ki-Ro in the Common Kartvelian Language,” GLOCAL COMELA 2021 conference-session abstract: https://glocal.soas.ac.uk/comela2021-55/
 - Gia Kvashilava, “On the Decipherment of the Linear A Words Ku-Ro and Ki-Ro in the Common Kartvelian Language,” *Proceedings of the 2nd International Conference on Social Sciences in the 21st Century* (2020): https://www.ics21.org/abstract-of-2nd-round/12-611/
 - Robert Bender, “Chance CVC Correspondences in Unrelated Languages,” *Language* 45 (1969), 519–531. Cited by Duhoux for chance-match baselines.
+
+- Gia Kvashilava, “On Decipherment of the Inscriptions of Linear A in the Common Kartvelian Language,” 6th International Conference of Modern Approach in Humanities, Paris, 2–4 November 2018. The abstract lists `ku-ta` as Cyt[a]ea: https://www.dpublication.com/wp-content/uploads/2018/12/MAH-6-186.pdf
