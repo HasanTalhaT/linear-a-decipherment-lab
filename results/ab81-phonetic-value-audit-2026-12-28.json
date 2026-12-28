@@ -24,9 +24,9 @@
     "joined_physical_objects": 248,
     "positions_after_ignoring_loss_mark": {
       "whole_token": 171,
-      "initial": 91,
-      "medial": 33,
-      "final": 13
+      "initial": 89,
+      "medial": 34,
+      "final": 14
     },
     "source_support_counts": {
       "Tablet": 137,
@@ -70,7 +70,7 @@
       },
       "raw_exact_single_glyph_tokens": 158,
       "single_glyph_after_ignoring_loss_mark": 171,
-      "note": "One raw one-glyph AB81 token has no transliteration label; the count of raw single glyphs is 158, rising to 171 when attached loss/erasure marks are ignored."
+      "note": "One raw single-glyph AB81 token in KNZg57b (an ivory-object record) has no transliteration label; it is counted as a raw sign but not as a KU token."
     },
     "recurring_labels": {
       "KU-RO": {
@@ -117,7 +117,8 @@
       },
       "pinned_raw_word_array": {
         "occurrences": 308,
-        "documents": 265
+        "documents": 265,
+        "note": "The 308th raw sign is in KNZg57b, which has an empty transliteratedWords array. The sign-by-sign layer's 307 count remains a separate source-layer total; no forced reconciliation is applied."
       },
       "note": "These are different data layers with different source coverage. The one-occurrence difference between this pinned raw-word array and the lineara.eu sign-by-sign layer is retained for reconciliation."
     }
@@ -146,7 +147,18 @@
     "status": "A sign-value bottleneck, not a refutation of the Kartvelian hypothesis or of KU-RO's accounting function."
   },
   "reproducibility": {
-    "command": "linear-a-sign-audit --source data/raw/LinearAInscriptions.js --output results/ab81-phonetic-value-audit.json",
-    "ci": "CI fetches the pinned upstream file, verifies SHA-256, runs full-corpus AB81 regression and executes the sign-audit CLI."
+    "command": "linear-a-sign-audit --source data/raw/LinearAInscriptions.js --output results/ab81-phonetic-value-audit-2026-12-28.json",
+    "ci": "CI fetches the pinned upstream file, verifies SHA-256, runs full-corpus AB81 regression and executes the sign-audit CLI.",
+    "note": "The audit iterates all raw words independently of transliteration-array length; unlabelled glyphs are counted and marked as empty-label alignment warnings."
+  },
+  "untransliterated_AB81_record": {
+    "document": "KNZg57b",
+    "site": "Knossos",
+    "support": "ivory object",
+    "raw_word_items": 10,
+    "transliterated_word_items": 0,
+    "AB81_raw_word_index": 1,
+    "raw_codepoint": "U+10642",
+    "interpretation": "include in glyph count; leave phonetic/transliteration label empty"
   }
 }
