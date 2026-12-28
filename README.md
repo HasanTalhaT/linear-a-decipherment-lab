@@ -63,3 +63,9 @@ Current lab position: serious testable hypothesis; Semitic identification provis
 - [Strict -TE/-TI distribution audit](docs/MORPHOLOGY_ENDING_AUDIT_2026-12-28.md)
 - [Machine-readable ending audit](results/morphology-ending-audit-2026-12-28.json)
 - [TA-NA onomastic case study](docs/ONOMASTIC_CASE_TA-NA.md)
+
+- [Full-corpus M2/A301 replication](docs/FULL_CORPUS_REPLICATION_2026-12-28.md)
+- [A301 epigraphic role audit](docs/A301_FULL_CORPUS_AUDIT_2026-12-28.md)
+- [KU-RO/KI-RO accounting control](docs/ACCOUNTING_CONTROL_KU-RO_KI-RO_2026-12-28.md)
+- [Accounting control data](results/accounting-control-2026-12-28.json)
+- [Full-corpus replication data](results/full-corpus-replication-2026-12-28.json)
