@@ -5,7 +5,7 @@
     "corpus": "mwenge/lineara.xyz",
     "file": "LinearAInscriptions.js",
     "commit": "43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a",
-    "sha256": "4da8e8f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c",
+    "sha256": "4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c",
     "limitation": "The current export preserves lossy fraction transcriptions and damage marks; it is not a substitute for the GORILA facsimile."
   },
   "independent_reading": {
@@ -104,7 +104,8 @@
     "required_epigraphic_assumptions": [
       "The second KI-RO entry is read as 2+A (A=1/20), rather than the simpler X-only reading in the current raw export.",
       "The visible HT123a closing 6[ is treated as a mis-totalled 5; Cash & Cash explicitly posit an omitted/extra unit stroke.",
-      "Expected baselines and 1/5 weighting are inferred; they are not independently inscribed as a formula."
+      "Expected baselines and 1/5 weighting are inferred; they are not independently inscribed as a formula.",
+      "Cash & Cash describe the second KI-RO amount as a reading variable Y; their selected solution takes Y=2+A (2.05), which is not the simple X-only form in the pinned digital export."
     ],
     "interpretation": "A fully reproducible alternative accounting model. It gives positive residuals (surpluses under the model's sign convention), not deficits. Exact arithmetic fit does not prove the fiscal model or the meaning of KI-RO."
   },
@@ -119,5 +120,10 @@
     "preferred_working_gloss": "administrative variance / balance / differential (provisional functional label, not a lexical translation)",
     "rejected_overclaim": "KI-RO universally means deficit, owed, or surplus.",
     "decipherment_status": "No full Linear A decipherment established."
+  },
+  "montecchi_autopsy": {
+    "bibliographic_source": "Montecchi 2019, Contare a Haghia Triada, pp.147-149; the full volume needs direct facsimile-level reinspection.",
+    "independent_audit_summary": "The 2026 deemkeen/linear-a-arithmetic literature review reports Montecchi's autoptic reading of the SA-RU *308 fraction as X rather than the current lineara export's A701 coding, and a revised KI-RO row reading around lines .3-.4 (reported as '2̣ X̣'). The same audit cautions that the closing KI-RO figure is damaged.",
+    "status": "Secondary report of Montecchi's autopsy, not independently verified from the book/facsimile in this pass."
   }
 }
