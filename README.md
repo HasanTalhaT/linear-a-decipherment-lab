@@ -92,3 +92,4 @@ linear-a-lexical-audit --source data/raw/LinearAInscriptions.js --output results
 Expected SHA-256: `4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c`. The scanner separately counts exact tokens and components embedded in compound labels (for example, QA-PA3 within `*815-QA-PA3` on HT31). CI downloads the pinned input, verifies its checksum and runs this full-corpus scan on Python 3.10, 3.11 and 3.12. The upstream corpus file is not redistributed here; the command downloads the pinned input for reproducibility.
 - [Kartvelian correspondence ledger and falsifiable sound-change tests](docs/KARTVELIAN_CORRESPONDENCE_LEDGER_2026-12-28.md)
 - [Machine-readable Kartvelian correspondence ledger](results/kartvelian-correspondence-ledger-2026-12-28.json)
+- [Independent Kartvelian phonology audit: sonants, ablaut and Zan l/r](docs/KARTVELIAN_PHONOLOGICAL_EVIDENCE_AUDIT_2026-12-28.md)
