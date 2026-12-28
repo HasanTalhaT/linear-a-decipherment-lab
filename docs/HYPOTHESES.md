@@ -112,3 +112,18 @@ Tom di Mino's December 2026 preprint proposes that Linear A records an archaic C
 **Falsification conditions:** the specific Tanit/Tinnit identification weakens if the Aegean contexts consistently behave as ordinary personal names and the Linear B TA-NA-TO parallel explains the forms without a deity hypothesis; it also weakens if no regular phonological/chronological bridge to Punic TNT can be demonstrated. The Aegean name-family hypothesis weakens if the Linear B occurrence is not a genuine comparable personal name or the contexts/phonological correspondences fail.
 
 **Confidence:** form attestations are high except the underdotted HT 49a first sign; personal-name interpretation is plausible but unproven; direct identity with the later Punic deity is a candidate hypothesis only.
+
+
+## H-008 — KU-RO is a summation/total marker in administrative accounts
+
+**Status:** strong contextual-function hypothesis; phonetic reading and etymology unresolved.
+
+The pinned 1,721-record Explorer corpus contains 758 eligible tablet-accounting rows, forming 97 continuous blocks. Under a fraction-aware exact-arithmetic closure test, eight distinct objects show a `KU-RO` quantity equal to the sum of the preceding 2–12 eligible row quantities. HT104 is especially clear: 45½ + 20½ + 29 = 95. The external 4,999-permutation reference analysis reports p = 0.0002 and maximum-statistic adjusted p = 0.0002 for this eight-object set.
+
+This supports a summation/total function for `KU-RO` in these administrative contexts. It does not establish its spoken pronunciation, etymology or language-family affiliation.
+
+Four eligible `KI-RO` positions occur in the same arithmetic sample, but none closes as a preceding-sum total. This suggests the two labels may have different accounting functions; it does not prove that `KI-RO` means deficit, remaining balance or outstanding amount.
+
+**Falsification/refinement:** a systematic re-edition showing that the eight matches rely on misread quantities, invalid row groupings or non-commensurate units would weaken the sum-marker analysis. A larger independently curated sample should test whether the same rule predicts newly found `KU-RO` accounts.
+
+See [accounting control](ACCOUNTING_CONTROL_KU-RO_KI-RO_2026-12-28.md) and [machine-readable results](../results/accounting-control-2026-12-28.json).
