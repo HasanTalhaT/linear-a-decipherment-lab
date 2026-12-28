@@ -55,4 +55,4 @@ Third-party transcriptions, photographs, drawings and databases retain their own
 
 ## Linear B cult-title / A-TA-NA comparison
 
-- Joann Gulizio, Kevin Pluta and Thomas G. Palaima, “Religion in the Room of the Chariot Tablets,” in *Potnia: Deities and Religion in the Aegean Bronze Age* (Aegaeum 22, 2001), pp. 453–461. Discusses Linear B `a-ta-na-po-ti-ni-ja`; argues `a-ta-na` is probably a genitive toponym "of Athens", not necessarily the goddess Athena: https://www.academia.edu/ (see published Aegaeum 22 chapter; available PDF previously inspected).
+- Joann Gulizio, Kevin Pluta and Thomas G. Palaima, “Religion in the Room of the Chariot Tablets,” in *Potnia: Deities and Religion in the Aegean Bronze Age* (Aegaeum 22, 2001), pp. 453–461. Discusses Linear B `a-ta-na-po-ti-ni-ja`; argues `a-ta-na` is probably a genitive toponym "of Athens", not necessarily the goddess Athena: https://sites.utexas.edu/scripts/files/2020/06/2001-TGP-ReligionInTheRoomOfTheChariotTablets.pdf
