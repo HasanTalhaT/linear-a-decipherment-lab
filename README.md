@@ -83,10 +83,10 @@ Current lab position: serious testable hypothesis; Semitic identification provis
 
 - [KU-RO Semitic and Common Kartvelian comparison audit](docs/KU-RO_SEMITIC_AND_KARTVELIAN_AUDIT_2026-12-28.md)
 - [Comparative anchor frequencies, full Kartvelian claim set](results/comparative-anchor-frequencies-2026-12-28.json)
-- Reproduce the exact-string scan from the pinned upstream snapshot:
+- Reproduce the exact-string and embedded-component scan from the pinned upstream snapshot:
 ```bash
 curl -L --fail https://raw.githubusercontent.com/mwenge/lineara.xyz/43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a/LinearAInscriptions.js -o data/raw/LinearAInscriptions.js
 sha256sum data/raw/LinearAInscriptions.js
 linear-a-lexical-audit --source data/raw/LinearAInscriptions.js --output results/comparative-anchor-frequencies.json
 ```
-Expected SHA-256: `4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c`. The upstream corpus file is not redistributed here; this command downloads the pinned input for reproducibility.
+Expected SHA-256: `4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c`. The scanner separately counts exact tokens and components embedded in compound labels (for example, QA-PA3 within `*815-QA-PA3` on HT31). CI downloads the pinned input, verifies its checksum and runs this full-corpus scan on Python 3.10, 3.11 and 3.12. The upstream corpus file is not redistributed here; the command downloads the pinned input for reproducibility.
