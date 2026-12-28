@@ -110,3 +110,6 @@ Expected SHA-256: `4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a577
 - [AB81 corpus sign-shape data](results/ab81-phonetic-value-audit-2026-12-28.json)
 
 - AB81 source-layer audit: of 152 single-sign KU-labelled nodules, 150 have blank source transcription, one is a group listing and one is directly transcribed.
+
+- [HT103 DA-KU-SE-NE repetition and PA₃ boundary test](docs/HT103_DA-KU-SE-NE_REPETITION_AUDIT_2026-12-28.md)
+- [HT103 DA-KU-SE-NE corpus scan](results/ht103-da-ku-se-ne-corpus-scan-2026-12-28.json)
