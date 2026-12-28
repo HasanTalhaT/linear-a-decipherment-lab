@@ -10,7 +10,7 @@ from typing import Any
 
 DASHES = str.maketrans({"–":"-","—":"-","−":"-","‐":"-","‑":"-"})
 BRACKET_RE = re.compile(r"[\[\]]")
-CV_SYLLABLE_RE = re.compile(r"^[A-Z]+[₀₁₂₃₄₅₆₇₈₉]?$")
+ALPHABETIC_GROUP_RE = re.compile(r"^[A-Z]+[₀₁₂₃₄₅₆₇₈₉]?$")
 
 @dataclass(frozen=True)
 class WordToken:
@@ -29,7 +29,7 @@ class WordToken:
     has_special_sign: bool
     has_logogram_separator: bool
     is_single_sign: bool
-    is_strict_syllabic_candidate: bool
+    is_strict_alphabetic_multisign_string: bool
 
 @dataclass(frozen=True)
 class Document:
@@ -43,11 +43,14 @@ def comparison_form(raw: str) -> str:
     text=unicodedata.normalize("NFKC",raw).translate(DASHES).strip().upper()
     return re.sub(r"\s+","",BRACKET_RE.sub("",text))
 
-def _strict(form: str, raw: str) -> bool:
+def _strict_alphabetic_multisign_string(form: str, raw: str) -> bool:
+    """String-shape filter only; does not identify syllabograms or CV syllables."""
     if any(x in raw for x in ("[","]","?","…","...","̣","◌̣")) or any(x in form for x in ("*","+","/")):
         return False
     parts=form.split("-")
-    return len(parts)>=2 and all(CV_SYLLABLE_RE.fullmatch(p) for p in parts)
+    # The transcription groups are not proved to be phonetic syllables.
+    # Some alphabetic labels may be logograms or other non-phonetic notation.
+    return len(parts)>=2 and all(ALPHABETIC_GROUP_RE.fullmatch(p) for p in parts)
 
 def _token(doc_id,site,support,pos,word):
     raw=str(word.get("linear_a") or word.get("form") or "")
@@ -55,7 +58,7 @@ def _token(doc_id,site,support,pos,word):
     parts=[p for p in form.split("-") if p]
     return WordToken(doc_id,site,support,pos,raw,form,word.get("reading"),word.get("confidence"),
       "[" in raw or "]" in raw,"?" in raw,"̣" in raw or "◌̣" in raw,
-      "…" in raw or "..." in raw,"*" in form,"+" in form,len(parts)==1,_strict(form,raw))
+      "…" in raw or "..." in raw,"*" in form,"+" in form,len(parts)==1,_strict_alphabetic_multisign_string(form,raw))
 
 def load_documents(path: str | Path) -> list[Document]:
     payload=json.loads(Path(path).read_text(encoding="utf-8"))
@@ -85,7 +88,7 @@ def analyze_documents(documents: list[Document], target_patterns: list[str] | No
     form_rows.sort(key=lambda x:(-x["token_count"],x["form"]))
     endings=defaultdict(list); stems=defaultdict(set)
     for t in tokens:
-        if t.is_strict_syllabic_candidate:
+        if t.is_strict_alphabetic_multisign_string:
             p=t.comparison_form.split("-"); endings[p[-1]].append(t); stems[p[-1]].add("-".join(p[:-1]))
     ending_rows=[{"ending":e,"token_count":len(v),"document_count":len({x.document_id for x in v}),
       "site_count":len({x.site for x in v if x.site}),"distinct_stems":len(stems[e]),
@@ -113,7 +116,7 @@ def analyze_documents(documents: list[Document], target_patterns: list[str] | No
       "tokens_with_special_sign":sum(x.has_special_sign for x in tokens),
       "tokens_with_logogram_separator":sum(x.has_logogram_separator for x in tokens),
       "single_sign_tokens":sum(x.is_single_sign for x in tokens),
-      "strict_syllabic_candidates":sum(x.is_strict_syllabic_candidate for x in tokens),
+      "strict_alphabetic_multisign_strings":sum(x.is_strict_alphabetic_multisign_string for x in tokens),
       "tokens_without_reading":sum(x.reading is None for x in tokens)}
     return {"schema_version":1,"analysis_policy":{"primary_field":"linear_a","glosses_and_translations_used":False,
       "raw_transcriptions_preserved":True,"square_brackets_removed_only_in_comparison_key":True,
@@ -135,7 +138,7 @@ def write_report(result: dict[str,Any], output_dir: str | Path) -> None:
     lines=["# Linear A exploratory analysis","",f"- Document records: **{result['counts']['document_records']}**",
       f"- Token records: **{result['counts']['token_records']}**",
       f"- Unique comparison forms: **{result['counts']['unique_comparison_forms']}**",
-      f"- Strict syllabic candidates: **{result['quality']['strict_syllabic_candidates']}**","",
+      f"- Strict alphabetic multi-sign strings: **{result['quality']['strict_alphabetic_multisign_strings']}**","",
       "> Descriptive statistics only; no translation or language-family claim.","",
       "## Most frequent forms","","| Form | Tokens | Documents |","|---|---:|---:|"]
     for x in result["top_forms"][:25]: lines.append(f"| `{x['form']}` | {x['token_count']} | {x['document_count']} |")
