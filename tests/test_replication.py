@@ -147,3 +147,27 @@ def test_candidate_token_audit_normalizes_subscripts_and_joins_faces():
     assert result["forms"]["KA-DI"]["sites"] == {"Zakros": 1}
     assert result["forms"]["QA-PA3"]["token_occurrences"] == 0
     assert "Kvashilava_2021_extended_claims" in result["form_groups"]
+
+
+def test_candidate_audit_separates_exact_tokens_from_embedded_components():
+    from linear_a_lab.lexical_candidates import audit_candidate_tokens
+
+    docs = {
+        "HT122b": {
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "transliteratedWords": ["PO-TO-KU-RO", "97", "\\n"],
+        },
+        "HT31": {
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "transliteratedWords": ["*815-QA-PA₃", "10", "\\n"],
+        },
+    }
+    result = audit_candidate_tokens(docs)
+    assert result["forms"]["KU-RO"]["token_occurrences"] == 0
+    assert result["forms"]["KU-RO"]["embedded_component_occurrences"] == 1
+    assert result["forms"]["KU-RO"]["embedded_in_composite_tokens"][0]["composite_token"] == "PO-TO-KU-RO"
+    assert result["forms"]["QA-PA3"]["token_occurrences"] == 0
+    assert result["forms"]["QA-PA3"]["embedded_component_occurrences"] == 1
+    assert result["forms"]["QA-PA3"]["embedded_in_composite_tokens"][0]["composite_token"] == "*815-QA-PA3"
