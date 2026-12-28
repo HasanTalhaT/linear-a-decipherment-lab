@@ -66,22 +66,31 @@ def test_visible_number_followed_by_terminal_break_is_reported_separately():
     loss = chr(0x1076B)
     kuro = chr(0x10642) + chr(0x10601)
     kiro = chr(0x10638) + chr(0x10601)
+    ki = chr(0x10638)
     docs = {
+        "HT123+124a": {
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "scribe": "HT Scribe 6",
+            "transliteratedWords": ["KI-RO", "6", "\n"],
+            "words": [kiro, _aegean_integer(6) + loss, "\n"],
+        },
         "HT123+124b": {
             "site": "Haghia Triada",
             "support": "Tablet",
             "scribe": "HT Scribe 6",
-            "transliteratedWords": ["KU-RO", "20", "\\n", "KI-RO", "5", "\\n"],
-            "words": [kuro, _aegean_integer(20), "\\n", kiro, _aegean_integer(5) + loss, "\\n"],
+            "transliteratedWords": ["KU-RO", "20", "\n", "KI-RO", "5", "\n"],
+            "words": [kuro, _aegean_integer(20), "\n", kiro, _aegean_integer(5) + loss, "\n"],
         },
         "HT118": {
             "site": "Haghia Triada",
             "support": "Tablet",
             "scribe": "HT Scribe 3",
-            "transliteratedWords": ["KU-RO", "30", "\\n", "KI-RO", "15", "\\n"],
-            "words": [kuro, _aegean_integer(30), "\\n", kiro, _aegean_integer(15) + loss, "\\n"],
+            "transliteratedWords": ["KU-RO", "30", "\n", "KI", "15", "\n"],
+            "words": [kuro, _aegean_integer(30), "\n", ki, _aegean_integer(15) + loss, "\n"],
         },
     }
     positions = terminal_break_quantity_positions(docs, "KI-RO")
-    assert {row["document"] for row in positions} == {"HT123+124b", "HT118"}
-    assert {row["visible_quantity"] for row in positions} == {5, 15}
+    assert {row["document"] for row in positions} == {"HT123+124a", "HT123+124b"}
+    assert {row["visible_quantity"] for row in positions} == {5, 6}
+    assert "HT118" not in {row["document"] for row in positions}
