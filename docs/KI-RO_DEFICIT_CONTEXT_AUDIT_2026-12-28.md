@@ -116,3 +116,18 @@ There is an important distinction: several KI-RO records contain words that end 
 ### Interpretation
 
 The pattern is compatible with an administrative contrast among a paid-in/received category, a due/shortfall category and a total marker. It supports Uchitel's contextual deficit analysis and parts of Di Mino's accounting interpretation. But it does not prove a unique lexical translation for any of these labels. Same-tablet co-occurrence is not itself a semantic opposition; row layout, accounting columns, commodities and sign positions still have to be inspected.
+## 8. New test: KI-RO personnel lists close against KU-RO headcounts
+
+To test Uchitel's missing-personnel interpretation more directly, we counted simple entries between a KI-RO heading and the next KU-RO row. A qualifying entry is an alphabetic multi-sign label followed by the quantity 1. We then compared the number of qualifying entries with the final KU-RO number.
+
+| Tablet | KI-RO heading | One-unit entries | KU-RO | Exact count match |
+|---|---|---:|---:|---|
+| HT 88 | KI-RO | 6 | 6 | yes |
+| HT 94b | KI-RO | 5 | 5 | yes |
+| HT 117a | MA-KA-RI-TE KI-RO U-MI-NA-SI | 10 | 10 | yes |
+
+HT88's six entries are KU-PA₃-PA₃, KA-JU, KU-PA₃-NU, PA-JA-RE, SA-MA-RO and DA-TA-RE. HT94b's five are TU-MA, PA-TA-NE, DE-DI, KE-KI-RU and SA-RU. HT117a's ten are U-SU, MI-TU, KU-RA-MU, MA-RU, KU-PA₃-NU, TU-JU-MA, U-DI-MI, MI-RU-TA-RA-RE, TE-JA-RE and NA-DA-RE.
+
+This reproduces the three examples in Uchitel's discussion (2002–2003, pp.84–85): each KI-RO section is followed by a list with one unit per entry and a KU-RO count equal to the number of listed entries. The count equality is independent of a translation. The interpretation that these are absent/missing personnel comes from the wider tablet layout and the comparison with the KA-PA personnel list on HT94a.
+
+**Result:** this is stronger evidence for a personnel-list/deficit function of KI-RO than simple co-occurrence. It does not prove that every KI-RO occurrence means 'missing person'; HT123 commodity accounts still need their own fiscal analysis.
