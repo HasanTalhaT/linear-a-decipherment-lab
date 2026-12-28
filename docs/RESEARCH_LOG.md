@@ -128,3 +128,16 @@ HT 104 is the fraction-aware check: 45½ + 20½ + 29 exactly equals the displaye
 KI-RO occurs in four eligible numeric contexts (HT 15, HT 30, HT 34 and HT 123+124a), but none is an exact preceding-sum closure under this rule. This suggests a different accounting role from KU-RO in the sampled records, but does not establish "deficit", "remaining balance" or any other gloss. In HT 123+124a, KI-RO and KU-RO alternate among commodity rows and fractional values; this full object needs a separate discourse/accounting analysis.
 
 The code and regression tests are in src/linear_a_lab/accounting.py and tests/test_accounting.py. The machine-readable outputs and interpretive limits are in results/accounting-control-2026-12-28.json and docs/ACCOUNTING_CONTROL_KU-RO_KI-RO_2026-12-28.md.
+
+
+## 2026-12-28 — KI-RO contextual literature and terminal-break sensitivity
+
+A follow-up epigraphic check found two visible terminal KI-RO quantities conservatively excluded by the strict machine filter because their raw number tokens carry a trailing break marker:
+- HT 118: `KU-RO 30 KI-RO 15`; Palmer (1995, p. 141) describes an animal/pig tablet with four preceding entries, then a smaller KI-RO amount, and states that its meaning is unknown.
+- HT 123+124b: `KU-RO 20 KI-RO 5`; the current epigraphic note says the 5 is followed by a break, not 5+A701. Corazza et al. (2021) exclude HT123b from their fraction sample because of doubtful readings and scribal errors.
+
+Palmer (1995, p. 137 n.16) says KI-RO resembles Linear B o-pe-ro ("owing") in some contexts and that KI-RO amounts can be added up as on HT123, but she cautions that this does not explain all contexts and the exact meaning remains unknown. Cash & Cash (2012) propose a fiscal term in a proportional-accounting reconstruction of HT123a; that model depends on disputed signs and fractional values. The current Plasma/Ya Diktu lexicon's "owed/outstanding balance" gloss is compatible with Palmer's suggestion but is not independent confirmation.
+
+HT123+124a's KI-RO entries include Linear A A711 X (U+1074E), which the Unicode chart names X without assigning a mathematical value. Therefore the proposed KI-RO 6 total cannot be independently recalculated from all subentries without assuming an unknown value. The strict audit records four clean KI-RO numeric positions and no preceding-sum closure, plus the two terminal-break cases separately. This does not disprove an outstanding/owed function; it demonstrates that the available arithmetic and damaged data do not yet yield a complete, reproducible paradigm.
+
+Sources: Palmer 1995, pp. 137 n.16 and 141; Cash & Cash 2012, DOI 10.1515/KADMOS.2011.000; Corazza et al. 2021, DOI 10.1016/j.jas.2020.105214; Unicode Linear A block chart for A711 X.
