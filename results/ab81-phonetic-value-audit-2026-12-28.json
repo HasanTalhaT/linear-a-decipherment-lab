@@ -70,7 +70,20 @@
       },
       "raw_exact_single_glyph_tokens": 158,
       "single_glyph_after_ignoring_loss_mark": 171,
-      "note": "One raw single-glyph AB81 token in KNZg57b (an ivory-object record) has no transliteration label; it is counted as a raw sign but not as a KU token."
+      "note": "One raw single-glyph AB81 token in KNZg57b (an ivory-object record) has no transliteration label; it is counted as a raw sign but not as a KU token.",
+      "source_transcription_status_counts": {
+        "empty": 150,
+        "nonempty_with_superscript_markers": 1,
+        "nonempty_without_superscript_markers": 19
+      },
+      "support_by_source_transcription_status": {
+        "Tablet|nonempty_without_superscript_markers": 16,
+        "Nodule|empty": 150,
+        "Nodule|nonempty_with_superscript_markers": 1,
+        "Nodule|nonempty_without_superscript_markers": 1,
+        "4-sided bar|nonempty_without_superscript_markers": 1,
+        "Roundel|nonempty_without_superscript_markers": 1
+      }
     },
     "recurring_labels": {
       "KU-RO": {
@@ -121,6 +134,39 @@
         "note": "The 308th raw sign is in KNZg57b, which has an empty transliteratedWords array. The sign-by-sign layer's 307 count remains a separate source-layer total; no forced reconciliation is applied."
       },
       "note": "These are different data layers with different source coverage. The one-occurrence difference between this pinned raw-word array and the lineara.eu sign-by-sign layer is retained for reconciliation."
+    },
+    "source_transcription_status_by_AB81_sign": {
+      "empty": 150,
+      "nonempty_with_superscript_markers": 1,
+      "nonempty_without_superscript_markers": 157
+    },
+    "support_by_source_transcription_status": {
+      "Tablet|nonempty_without_superscript_markers": 137,
+      "Nodule|empty": 150,
+      "Nodule|nonempty_with_superscript_markers": 1,
+      "Nodule|nonempty_without_superscript_markers": 2,
+      "Roundel|nonempty_without_superscript_markers": 5,
+      "Inked inscription|nonempty_without_superscript_markers": 3,
+      "Metal object|nonempty_without_superscript_markers": 3,
+      "Clay vessel|nonempty_without_superscript_markers": 2,
+      "3-sided bar|nonempty_without_superscript_markers": 1,
+      "4-sided bar|nonempty_without_superscript_markers": 1,
+      "Stone vessel|nonempty_without_superscript_markers": 2,
+      "ivory object|nonempty_without_superscript_markers": 1
+    },
+    "KU_RO_source_transcription_status_counts": {
+      "nonempty_without_superscript_markers": 37
+    },
+    "KU_RO_all_have_nonempty_source_transcription": true,
+    "raw_layer_note": "Of 152 one-sign KU-labeled nodule records, 150 have an empty source transcription field; HTWa1471 has a superscript group listing naming other nodule records; only HTWd1617 has a nonempty source transcription consisting of the AB81 glyph alone. The 150 empty records have a derived sign layer, not an independently supplied raw transcription in this snapshot. This must not be read as evidence that the physical objects bear no sign; it means the dataset's raw text field is absent.",
+    "HTWa1471_group_listing": {
+      "transcription": "AB81 followed by superscript record references 1490, 1518, 1547 and 1582",
+      "status": "group listing, not an independent transcription of five separate one-sign objects"
+    },
+    "HTWd1617_direct_nodule_transcription": {
+      "transcription": "AB81",
+      "support": "Nodule",
+      "status": "the only one of the 152 KU-labeled nodule entries with a nonempty source transcription that consists of the AB81 glyph itself"
     }
   },
   "scholarly_assessment": {
