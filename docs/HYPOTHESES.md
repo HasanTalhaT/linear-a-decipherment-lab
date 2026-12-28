@@ -63,3 +63,35 @@ Tom di Mino's December 2026 preprint proposes that Linear A records an archaic C
 **Falsification conditions:** the Semitic hypothesis weakens substantially if fixed, independently established sound rules fail on held-out texts; if matched synthetic controls achieve comparable root-match rates; if proposed morphology does not recur productively in independent contexts; or if a rival language/loan model explains the same data with fewer exceptions.
 
 **Confidence:** the existence of a serious testable hypothesis is high; the Semitic family identification remains provisional; the specific Central Semitic/Tinitic classification and full decipherment claim remain unverified.
+
+
+## H-007 — TA-NA-TE / TA-NA-TI may be an Aegean personal-name family
+
+**Status:** descriptive onomastic candidate; semantics and etymology unresolved.
+
+**Attestations in the working subset:** ZA 10a has TA-NA-TE and A-TA-NA-TE in the same LM IB roster. TA-NA-TI is recorded on HT 7a, HT 10b, HT 49a and HT 98a, all from Haghia Triada. The HT records place the forms in lists or allocation contexts with quantities. These contexts are compatible with names/recipients, but do not prove the referent is a goddess.
+
+**Independent Aegean comparison:** Brent Davis (2010, pp. 53–54) lists Linear A ZA 10a TA-NA-TE beside a Linear B personal name TA-NA-TO, along with other Linear A/Linear B personal-name correspondences. Davis explicitly warns that Linear A sign values need not be identical to Linear B values and that these parallels provide readings, not translations. The Ariana Linear A Project's transcription of ZA 10a records TA-NA-TE and A-TA-NA-TE but supplies no reading. This is the neutral baseline to explain.
+
+**Semitic/Tinitic proposal:** the December 2026 Ya Diktu preprint reads TA-NA-TE as Tanāt and TA-NA-TI as Tanāti, a form of the deity TNT (often called Tanit/Tinnit), from proposed Semitic √t-n-n. The Plasma/Kaphtor entries classify these readings as Candidate, not Confirmed. The current epigraphic discussion of Punic TNT shows that its vocalization and etymology are debated. A seventh–sixth-century BCE Sarepta inscription attests TNT ʿAshtart; Punic and Greek spellings support late forms such as Tinit/Tinnit, but do not by themselves establish the same theonym in the much earlier LM IB Aegean context.
+
+**Paleographic correction:** the Kaphtor transliteration field lists HT 49a as TA-NA-TI without an underdot. Its own epigraphic note citing GORILA I 93 gives the form as ]TẠ-NA-TI, with the first sign underdotted. Therefore HT 49a must not be counted as a fully secure instance in a strict reading sample. This demonstrates that the machine-readable `linear_a` field is not always a fully diplomatic transcription.
+
+**Competing explanations:**
+1. an Aegean/Pre-Greek personal name continued or adapted into Linear B as TA-NA-TO;
+2. a Semitic or contact-derived theonym/person-name related to later TNT;
+3. an unrelated Minoan name that only resembles the later Punic form;
+4. a name with orthographic, dialectal or morphological variation between -TE and -TI;
+5. an incorrect or incomplete segmentation of one or more records.
+
+**Tests:**
+- inspect SigLA facsimiles and GORILA readings for all five documents;
+- compare ZA Scribe 4 (ZA 10a) with the HT scribal evidence; HT 7a is listed as HT Scribe 11, while HT 10b, HT 49a and HT 98a have no scribe assigned in the current pages;
+- check whether TA-NA-TE and TA-NA-TI occupy equivalent syntactic/administrative slots;
+- evaluate the separate co-occurrence A-TA-NA-TE on ZA 10a;
+- compare the Linear B TA-NA-TO dossier and its scribal/contextual use, without presuming identical Linear A/Linear B phonology;
+- test the Semitic theonym interpretation against the later and disputed history of Punic TNT, not only against consonantal resemblance.
+
+**Falsification conditions:** the specific Tanit/Tinnit identification weakens if the Aegean contexts consistently behave as ordinary personal names and the Linear B TA-NA-TO parallel explains the forms without a deity hypothesis; it also weakens if no regular phonological/chronological bridge to Punic TNT can be demonstrated. The Aegean name-family hypothesis weakens if the Linear B occurrence is not a genuine comparable personal name or the contexts/phonological correspondences fail.
+
+**Confidence:** form attestations are high except the underdotted HT 49a first sign; personal-name interpretation is plausible but unproven; direct identity with the later Punic deity is a candidate hypothesis only.
