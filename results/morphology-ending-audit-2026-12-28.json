@@ -19,7 +19,10 @@
     "previous_baseline_reported_forms": 1052,
     "normalization_discrepancy": "unresolved; same source snapshot and documented comparison normalization must be traced before final publication",
     "strict_alphabetic_multisign_strings": 732,
-    "strict_alphabetic_multisign_unique_forms": 508
+    "strict_alphabetic_multisign_unique_forms": 508,
+    "strict_alphabetic_multisign_strings_in_export": 732,
+    "strict_alphabetic_multisign_strings_after_known_epigraphic_exclusion": 731,
+    "note": "731 removes the HT49a TA-NA-TI token because the GORILA I 93 epigraphic note underdots the initial TA. This is a known manual adjustment, not a complete paleographic re-audit of all 716 records."
   },
   "endings": [
     {
@@ -69,13 +72,20 @@
     },
     {
       "ending": "TI",
-      "tokens": 33,
-      "documents": 26,
+      "tokens": 32,
+      "documents": 25,
       "distinct_preceding_strings": 28,
       "site_counts": {
         "Haghia Triada": 19,
         "Knossos": 5,
         "Palaikastro": 2
+      },
+      "raw_export_tokens": 33,
+      "raw_export_documents": 26,
+      "uncertain_export_exclusion": {
+        "tokens": 1,
+        "document": "HT49a",
+        "reason": "GORILA I 93 epigraphic note writes underdotted TẠ-NA-TI"
       }
     },
     {
@@ -103,15 +113,21 @@
         "support": "Tablet"
       },
       "TI": {
-        "tokens": 4,
+        "tokens": 3,
         "documents": [
+          "HT7a",
+          "HT10b",
+          "HT98a"
+        ],
+        "site": "Haghia Triada",
+        "support": "Tablet",
+        "raw_export_documents": [
           "HT7a",
           "HT10b",
           "HT49a",
           "HT98a"
         ],
-        "site": "Haghia Triada",
-        "support": "Tablet"
+        "raw_export_tokens": 4
       }
     }
   ],
@@ -133,7 +149,8 @@
       "*312-TA",
       "KA-SA-RU",
       "TA-NA-TI"
-    ]
+    ],
+    "HT49a_epigraphic_note": "GORILA I 93: ]TẠ-NA-TI 1[, first TA underdotted; this was not retained in the Kaphtor linear_a string field."
   },
   "interpretation": {
     "status": "candidate ending distribution only; no suffix function assigned",
@@ -143,7 +160,8 @@
       "TI is geographically concentrated at Haghia Triada",
       "counts do not control scribal hand or genre",
       "the preceding string is not proven to be a morpheme segmentation",
-      "the name interpretation is a hypothesis, not an independently confirmed gloss"
+      "the name interpretation is a hypothesis, not an independently confirmed gloss",
+      "Kaphtor's transliteration field omits the underdot on the first TA of HT49a TA-NA-TI; the raw field therefore overstates secure attestations."
     ]
   },
   "next_steps": [
