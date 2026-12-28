@@ -1,0 +1,77 @@
+{
+  "audit_id": "LA-LAB-DIMINO-2026-12-28-001",
+  "date": "2026-12-28",
+  "subject": "Tom di Mino, Ya Diktu / Tinitic hypothesis",
+  "versions_reviewed": [
+    {
+      "version": "August 2026 preprint",
+      "audit": "Kris Bennett September 2026 external reproducibility audit",
+      "scope": "spelling/root matching only; not semantic contextual validity"
+    },
+    {
+      "version": "December 2026 preprint",
+      "doi": "10.5281/zenodo.24841119",
+      "scope": "documentary review of the author's A-M test suite; independent code reproduction not yet performed"
+    }
+  ],
+  "current_suite": {
+    "test_count": 13,
+    "positive_language_signal_tests": [
+      "D",
+      "J",
+      "K"
+    ],
+    "explicitly_inconclusive_tests": [
+      "C",
+      "E",
+      "I"
+    ],
+    "permutation_tests_not_passed": [
+      "A",
+      "B"
+    ],
+    "caveats": [
+      "D/J/K use overlapping semantic anchor observations and are not three independent replications",
+      "G has no rival-language scoring and therefore cannot identify language family",
+      "H weakens under a frequency-safe null",
+      "M is conditional/overlapping and its QAP analysis is exploratory",
+      "positive suite does not yet establish productive grammar or Central Semitic subgroup"
+    ]
+  },
+  "earlier_audit": {
+    "corpus_count_reproduced": 1721,
+    "distinct_words": 995,
+    "spelling_rules_reconstructed": 66,
+    "implicit_rules_in_august_paper": 19,
+    "matcher_reproduced_original_readings": "86/89",
+    "earlier_star301_na_rank": "5th of 27 candidate values by audit metric",
+    "word_matching_control": "real, shuffled and synthetic words matched Hebrew roots at similar rates",
+    "same_passage_rule_circularity": "11 of 31 stated-rule readings depended on rules introduced only in their own interpretation passage; none survived when those rules were disabled",
+    "limitation": "does not test contextual meaning; does not decide whether Linear A is Semitic"
+  },
+  "our_subset_a301": {
+    "records": 716,
+    "token_records": 2208,
+    "star301_tokens": 271,
+    "standalone_tokens": 239,
+    "embedded_tokens": 32,
+    "standalone_on_nodules": 234,
+    "embedded_on_nodules": 0,
+    "interpretation": "support-conditioned/possible polyvalence; not proof of /na/ or logographic value"
+  },
+  "conclusion": {
+    "status": "serious testable hypothesis, not established decipherment",
+    "family_assignment": "Semitic remains provisional; Central Semitic/Tinitic not independently demonstrated",
+    "confidence": "documentary existence of proposal high; language identification unverified"
+  },
+  "next_steps": [
+    "independently reproduce A-M suite from source code",
+    "freeze December corpus and all reading rules",
+    "hold out entire inscriptions and sites for blind prediction",
+    "test nulls preserving sign bigrams/trigrams, length, genre, support and site",
+    "blindly select semantic anchors",
+    "test productive morphology and syntax on administrative material",
+    "separate Semitic branches; control Akkadian lexical imbalance",
+    "audit A301 by sign position against SigLA and primary facsimiles"
+  ]
+}
