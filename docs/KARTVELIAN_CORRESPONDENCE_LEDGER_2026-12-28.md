@@ -121,3 +121,14 @@ The two Kvashilava notations may therefore be compatible representations: K15 ex
 The outstanding issue is now more precisely located: **script application**, not the existence of the Kartvelian phonology. The syllabary's Linear B-based K readings do not independently distinguish the CK glottalized/ejective velar *ḳ; the second LA sign has a RO/LO uncertainty because Mycenaean is compared as RO and Cypriot as LO; and no independent sign-level control yet proves that LA KU/KI spell syllabic *r̥/*l̥. The exact C_C environment for each *l > *r application must also be demonstrated.
 
 See [the independent phonological evidence audit](KARTVELIAN_PHONOLOGICAL_EVIDENCE_AUDIT_2026-12-28.md) and [its machine-readable evidence ledger](../results/kartvelian-correspondence-ledger-2026-12-28.json).
+
+
+## 10. Reassessment of the KU/KI grapheme bridge
+
+The 2015 paper makes an explicit argument that the first CV sign is not a syllabogram standing in for a bare syllabic liquid. The syllabic quality of *r in *ḳr-oj is realized “at the expense of” a reduced, originally non-phonemic vowel between *ḳ and *r; this reduced element may later appear in western Kartvelian varieties as ə/u/i. The paper gives Laz and Megrelian kor- > kur- > kir- reflexes for the bind/gather family. The proposed Linear A sequence is thus analyzed as K + vocalized reduced element, followed by liquid + suffixal vowel.
+
+For KI-RO/LO, the comparable reconstruction is *ḳil-w-ej/*ḳil-w-aj. The lateral can remain L or become R in Zan if it is in the stated C_C environment before suffixal *w. This is a historically constrained route, not an unrestricted R/L substitution.
+
+The 2021 notation (*kur-oj, *kir-oj/*kil-oj) can plausibly be understood as a canonical vocalized surface form of the 2015 syllabic-sonant derivation. The bridge is not simply a word resemblance: it has a proposed phonetic realization for the first CV syllable. What remains open is the distribution of u/i, the orthographic status of final j, and independent controls beyond the selected forms.
+
+See the detailed phonological audit linked from README.
