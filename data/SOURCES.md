@@ -89,3 +89,11 @@ Third-party transcriptions, photographs, drawings and databases retain their own
 - Schürr, “Linear A KI.KI.RA.JA,” *Kadmos* 15 (1976), 31–39; alternative analysis is cited in the HT 94 accounting study.
 
 - Alexander Uchitel, “HT 94,” *Minos* 37–38 (2002–2003), 81–88. Proposes KI-RO as deficit opposite KU-RO; analyses missing-personnel lists in HT88/HT94b, HT117 wording, HT30 commodity contrast and HT100 personnel list: https://gredos.usal.es/bitstream/handle/10366/133929/HT_94.pdf?isAllowed=y&sequence=1
+
+## HT123 and competing KI-RO interpretations
+
+- Roland Cash and Evelyne Cash, “La tablette HT 123: une comptabilité en linéaire A. Objet de la tablette, conséquences sur les valeurs des fractions et la signification du terme 67-02,” *Kadmos* 50 (2012), 33–62, DOI: https://doi.org/10.1515/KADMOS.2011.000. The article tests fiscal, settlement, production and exchange models; Table 8 proposes a differential model.
+- Orazio Monti, “Ku-ro, ki-ro et l’administration de Haghia Triada,” *Kadmos* 50 (2012), 15–31. Bibliographic record: https://www.degruyterbrill.com/journal/key/kadm/50/1/html
+- Orazio Monti, “Observations sur Quelques Tablettes en Linéaire A,” *Kadmos* 51 (2012), 33–49, DOI: https://doi.org/10.1515/kadmos-2012-0003. Challenges a universal deficit reading of KI-RO on the basis of the positive residuals in Cash & Cash's HT123a model.
+- Barbara Montecchi, *Contare a Haghia Triada. Le tavolette in lineare A, i documenti sigillati e il sistema economico-amministrativo nel TM IB* (2019), pp.147–149 on HT123/fractions; institutional record: https://iris.cnr.it/handle/20.500.14243/362416
+- Independent 2026 computational audit and its explicit prior-art review: https://github.com/deemkeen/linear-a-arithmetic/blob/main/LITERATUR.md and https://github.com/deemkeen/linear-a-arithmetic/blob/main/test_kiro_columns.py
