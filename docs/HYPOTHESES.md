@@ -127,3 +127,22 @@ Four eligible `KI-RO` positions occur in the same arithmetic sample, but none cl
 **Falsification/refinement:** a systematic re-edition showing that the eight matches rely on misread quantities, invalid row groupings or non-commensurate units would weaken the sum-marker analysis. A larger independently curated sample should test whether the same rule predicts newly found `KU-RO` accounts.
 
 See [accounting control](ACCOUNTING_CONTROL_KU-RO_KI-RO_2026-12-28.md) and [machine-readable results](../results/accounting-control-2026-12-28.json).
+
+
+## H-009 — KI-RO may denote an amount owed or a fiscal obligation
+
+**Status:** plausible contextual-function hypothesis; meaning not established.
+
+Ruth Palmer (1995, p. 137 n.16) notes that in some contexts `KI-RO` resembles Mycenaean Linear B `o-pe-ro` (“owing”), and that KI-RO amounts can be added up on HT 123. She explicitly cautions that this interpretation does not fit all contexts and that the exact meaning is unknown elsewhere. On HT 118, she describes four pig-related entries followed by a smaller KI-RO amount and the closing sequence `KU-RO 30 KI-RO 15`, while stating that the meaning is unknown.
+
+HT 123+124a has four recipients and repeated KI-RO amounts followed by closing `KU-RO` and `KI-RO 6`. However, some KI-RO quantities include A711 X (U+1074E), whose numerical value is not established; an exact sum cannot be independently reconstructed without an additional assumption. Cash & Cash (2012) propose a fiscal interpretation based on proportional accounting, but depend on disputed sign readings and fractions. HT 123+124b closes `KU-RO 20 KI-RO 5`; the current epigraphic note says the visible 5 is followed by a break, while Corazza et al. (2021) exclude HT 123b from their fraction sample because of doubtful readings and scribal errors.
+
+Our strict arithmetic audit found four fully eligible KI-RO numeric positions with no preceding-sum closure. It separately records the terminal forms HT 118 `KI-RO 15` and HT 123+124b `KI-RO 5`, which are visible before break markers but excluded by the automated strict filter. The current Ya Diktu project glosses KI-RO as “owed/outstanding balance”; this is compatible with Palmer's older suggestion but is not independent confirmation.
+
+**Competing hypotheses:** (1) amount owed/outstanding; (2) fiscal assessment or levy; (3) a transaction/recipient category; (4) a different context-sensitive administrative marker; (5) multiple functions across tablet types.
+
+**Tests:** join and examine HT 123+124a/b as a single physical object with face-specific lineation; reconstruct the KI-RO subtotals only where all fraction values are independently established; compare HT 118's animal entries with its final KU-RO/KI-RO pair; test whether KI-RO values are systematically smaller than totals; compare other contexts where Palmer says “owing” does not fit; do not use the same HT 123 readings both to invent the fiscal gloss and to validate it.
+
+**Falsification:** the “owed” model weakens if complete, securely read contexts show KI-RO quantities functioning independently of debts, deficits or fiscal obligations, or if the HT 123/118 relations disappear after reliable re-edition. It would strengthen if independent tablets repeatedly show KI-RO amounts as calculated residuals/obligations under a consistent, pre-registered accounting rule.
+
+See [KU-RO/KI-RO accounting control](ACCOUNTING_CONTROL_KU-RO_KI-RO_2026-12-28.md) and the machine-readable output in `results/accounting-control-2026-12-28.json`.
