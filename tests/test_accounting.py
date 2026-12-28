@@ -64,17 +64,24 @@ def test_visible_number_followed_by_terminal_break_is_reported_separately():
     from linear_a_lab.accounting import terminal_break_quantity_positions
 
     loss = chr(0x1076B)
+    kuro = chr(0x10642) + chr(0x10601)
+    kiro = chr(0x10638) + chr(0x10601)
     docs = {
         "HT123+124b": {
             "site": "Haghia Triada",
             "support": "Tablet",
             "scribe": "HT Scribe 6",
-            "transliteratedWords": ["KU-RO", "20", "\n", "KI-RO", "5", "\n"],
-            "words": [chr(0x10600), _aegean_integer(20), "\n",
-                      chr(0x10601), _aegean_integer(5) + loss, "\n"],
-        }
+            "transliteratedWords": ["KU-RO", "20", "\\n", "KI-RO", "5", "\\n"],
+            "words": [kuro, _aegean_integer(20), "\\n", kiro, _aegean_integer(5) + loss, "\\n"],
+        },
+        "HT118": {
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "scribe": "HT Scribe 3",
+            "transliteratedWords": ["KU-RO", "30", "\\n", "KI-RO", "15", "\\n"],
+            "words": [kuro, _aegean_integer(30), "\\n", kiro, _aegean_integer(15) + loss, "\\n"],
+        },
     }
     positions = terminal_break_quantity_positions(docs, "KI-RO")
-    assert len(positions) == 1
-    assert positions[0]["visible_quantity"] == 5
-    assert positions[0]["document"] == "HT123+124b"
+    assert {row["document"] for row in positions} == {"HT123+124b", "HT118"}
+    assert {row["visible_quantity"] for row in positions} == {5, 15}
