@@ -132,3 +132,12 @@ For KI-RO/LO, the comparable reconstruction is *ḳil-w-ej/*ḳil-w-aj. The late
 The 2021 notation (*kur-oj, *kir-oj/*kil-oj) can plausibly be understood as a canonical vocalized surface form of the 2015 syllabic-sonant derivation. The bridge is not simply a word resemblance: it has a proposed phonetic realization for the first CV syllable. What remains open is the distribution of u/i, the orthographic status of final j, and independent controls beyond the selected forms.
 
 See the detailed phonological audit linked from README.
+
+
+## 11. AB81 is a phonetic-value gate for the Kartvelian comparison
+
+The conventional spelling `KU-RO` is not a secure phonetic sequence unless AB81's Linear A value is established. Palmer (1995, n.15) reports that Duhoux and Godart accept `RO` for AB02 but do not acknowledge a valid `KU` value for AB81; Del Freo, Nosch and Rougemont (2010, p.353) call `KU` a hypothesis. The 2015 Kartvelian model's first CV sign is explicitly K plus a reduced-vowel element associated with syllabic *r, so the AB81 value is essential to the mapping.
+
+The 1,721-record raw-glyph scan counts AB81 as a shape, not a sound: 308 occurrences, 265 record entries, 248 joined objects. Of 170 items labelled exactly `KU`, 152 are nodules. The 37 `KU-RO` examples are all tablets and form a robust written sequence with a total-marker function. Those two facts must not be conflated.
+
+Until AB81's value is established independently, the Kartvelian *ḳr-oj comparison is conditional, even though the CK root and its historical phonology are well supported. See [AB81 audit](AB81_PHONETIC_VALUE_AUDIT_2026-12-28.md).
