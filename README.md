@@ -106,3 +106,5 @@ Expected SHA-256: `4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a577
 - [Full-corpus PA₃/AB56 standalone-versus-composite scan](docs/PA3_AB56_FULL_CORPUS_SCAN_2026-12-28.md)
 - [PA₃ full-corpus scan results](results/pa3-ab56-full-corpus-scan-2026-12-28.json)
 - [Reproducible PA₃ scan module](src/linear_a_lab/pa3_audit.py)
+- [AB81 / conventional KU phonetic-value audit](docs/AB81_PHONETIC_VALUE_AUDIT_2026-12-28.md)
+- [AB81 corpus sign-shape data](results/ab81-phonetic-value-audit-2026-12-28.json)
