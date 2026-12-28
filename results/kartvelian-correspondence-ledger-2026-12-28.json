@@ -368,9 +368,10 @@
       "The *l > *r development is conditioned to C_C contexts; each claimed application must satisfy that environment.",
       "The root semantics are not unique to Kartvelian: Kvashilava's own article cites Indo-European comparisons for KU-RO and Afroasiatic/Semitic/Nostratic comparisons for KI-RO.",
       "Many extended names and vessel words remain rare; no blind, held-out, end-to-end decoding has been independently replicated.",
-      "Although the 2015 paper supplies a CV-spelling mechanism for the reduced root, the exact u/i/ə conditioning, the final *j omission, the K-series treatment of CK ejective *ḳ and the RO/LO sign-value decision remain under-tested in the Linear A corpus."
+      "Although the 2015 paper supplies a CV-spelling mechanism for the reduced root, the exact u/i/ə conditioning, the final *j omission, the K-series treatment of CK ejective *ḳ and the RO/LO sign-value decision remain under-tested in the Linear A corpus.",
+      "AB81 (the first sign of conventional KU-RO) has a disputed Linear A phonetic value. Palmer 1995 and Del Freo, Nosch & Rougemont 2010 explicitly call KU provisional/hypothetical; this makes the Kartvelian initial K+reduced-vowel match conditional."
     ],
-    "conclusion": "The Kartvelian derivation has a substantially more explicit graphemic bridge than an earlier shorthand summary suggested: the 2015 paper links the reduced root and syllabic sonant to a non-phonemic vowel that later surfaces as ə/u/i, and the 2021 *kur-oj/*kir-oj notation may be its canonical vocalized form. The major unresolved issues are now the conditioning and distribution of the vowel reflexes, final *j orthography, Linear A sign-value/phonetic neutralization, RO/LO, and blind held-out corpus coverage. This remains a serious comparative hypothesis, not an independently validated decipherment."
+    "conclusion": "The Kartvelian derivation has a substantially more explicit graphemic bridge than an earlier shorthand summary suggested: the 2015 paper links the reduced root and syllabic sonant to a non-phonemic vowel that later surfaces as ə/u/i, and the 2021 *kur-oj/*kir-oj notation may be its canonical vocalized form. The major unresolved issues are now the conditioning and distribution of the vowel reflexes, final *j orthography, Linear A sign-value/phonetic neutralization, RO/LO, and blind held-out corpus coverage. This remains a serious comparative hypothesis, not an independently validated decipherment. The sign-value status of AB81 is now the first critical gate: KU-RO's accounting function is robust, but the phonetic reading KU is not independently secure."
   },
   "independent_phonological_evidence": {
     "proto_kartvelian_sonants": {
@@ -427,12 +428,64 @@
         "unresolved": "The choice of R versus L must be fixed by sign evidence or a predictable dialectal rule; it must not be selected independently for each inscription."
       },
       "ejective_velar": "The CK roots use glottalized/ejective *ḳ; the LA K-series value is inferred from LB/Cypriot comparisons. A neutralization *ḳ > k in LA spelling is possible but not independently proven.",
-      "status": "The author supplies a plausible explicit CV-spelling mechanism. This reduces the unexplained-grapheme criticism; it does not independently validate the script values or the proposed language affiliation."
+      "status": "The author supplies a plausible explicit CV-spelling mechanism. This reduces the unexplained-grapheme criticism; it does not independently validate the script values or the proposed language affiliation.",
+      "AB81_KU_status": {
+        "status": "conventional transliteration, phonetic value disputed",
+        "unicode": "U+10642",
+        "Palmer_1995": "Palmer n.15 pp.136-137 reports Duhoux and Godart accept RO for AB02 but do not acknowledge a valid KU value for AB81; KU-RO is retained provisionally with a warning that actual phonetic values may differ.",
+        "Del_Freo_Nosch_Rougemont_2010": "p.353 says AB81 phonetic value cannot be ascertained with confidence and KU is a hypothesis.",
+        "consequence": "The K + reduced-vowel component of the Kartvelian *ḳr-oj derivation depends on AB81=KU and is conditional until independently verified."
+      }
     }
   },
   "model_representation_correction": {
     "K15": "The 2015 article gives explicit derivations with zero-grade roots and *-w-ej/*-w-aj suffix sequences. KU-RO is derived from *ḳer/*ḳar to *ḳr-w-ej/*ḳr-w-aj; KI-RO/LO from *ḳel/*ḳal to *ḳl/ḳil-w-ej/*-w-aj.",
     "K21": "The 2021 article gives canonical root-plus-suffix notations *kur-oj and *kir-oj/*kil-oj, with roots of CVS form and a suffix of VS form.",
     "relation": "The 2015 intermediate forms *ḳr-w-ej/*ḳr-w-aj and *ḳil-w-ej/*ḳil-w-aj propose a reduced root and syllabic sonant whose reduced vowel can vocalize to ə/u/i in Western Kartvelian. The 2021 canonical *kur-oj and *kir-oj/*kil-oj notation can be a surface/canonical representation of that process. This bridge is plausible and stated more explicitly in the 2015 paper than our earlier shorthand suggested; the distribution of vowel reflexes and final *j orthography still need tests."
+  },
+  "corpus_ab81_audit": {
+    "source_commit": "43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a",
+    "source_sha256": "4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c",
+    "records": 1721,
+    "sign_occurrences": 308,
+    "document_records": 265,
+    "objects_after_face_join": 248,
+    "position_after_ignoring_loss_mark": {
+      "whole_token": 171,
+      "initial": 91,
+      "medial": 33,
+      "final": 13
+    },
+    "label_KU_tokens": 170,
+    "label_KU_documents": 168,
+    "label_KU_support": {
+      "Nodule": 152,
+      "Tablet": 16,
+      "4-sided bar": 1,
+      "Roundel": 1
+    },
+    "exact_raw_single_glyph_tokens": 158,
+    "single_glyph_after_ignoring_loss_mark": 171,
+    "KU_RO": {
+      "tokens": 37,
+      "documents": 34,
+      "objects": 29,
+      "all_support_tablet": true,
+      "sites": {
+        "Haghia Triada": 35,
+        "Phaistos": 1,
+        "Zakros": 1
+      }
+    },
+    "KU_KU_DA_RA": {
+      "tokens": 1,
+      "AB81_signs_inside_token": 2,
+      "document": "HT117a"
+    },
+    "lineara_eu_sign_by_sign": {
+      "tokens": 307,
+      "documents": 265
+    },
+    "caution": "Raw sign-shape count is not a phonetic value count. The 308 versus lineara.eu 307 layer count is retained for reconciliation."
   }
 }
