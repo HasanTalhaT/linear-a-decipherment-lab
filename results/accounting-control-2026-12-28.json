@@ -243,7 +243,37 @@
       }
     ],
     "exact_sum_closure_matches": 0,
-    "interpretation": "The tested contexts do not behave like KU-RO in this backward-sum closure test. KI-RO remains semantically unresolved; deficit, balance, outstanding amount or another administrative function remain hypotheses only."
+    "interpretation": "The strict arithmetic test has four unmarked eligible KI-RO numeric positions and no preceding-sum closure. Two additional visible terminal entries (HT118: KI-RO 15 after KU-RO 30; HT123+124b: KI-RO 5 after KU-RO 20) are separately recorded because their raw tokens end in a terminal break marker. Historical literature supports an 'owing' analogy in some contexts but not a universal gloss. The precise account function remains provisional.",
+    "terminal_break_positions_excluded_from_strict_sample": [
+      {
+        "document": "HT118",
+        "object": "HT118",
+        "scribe": "HT Scribe 3",
+        "preceding_label": "KU-RO",
+        "preceding_quantity": 30,
+        "visible_quantity": 15,
+        "raw_quantity_suffix": "terminal break marker",
+        "context": "four entries; KU-RO 30; KI-RO 15",
+        "epigraphic_context": "Palmer 1995, p.141: a pig tablet with four entries, followed by KI-RO and a smaller amount; the record ends KU-RO 30 KI-RO 15. Palmer says the meaning of KI-RO is unknown in that and other contexts."
+      },
+      {
+        "document": "HT123+124b",
+        "object": "HT123+124",
+        "scribe": "HT Scribe 6",
+        "preceding_label": "KU-RO",
+        "preceding_quantity": 20,
+        "visible_quantity": 5,
+        "raw_quantity_suffix": "terminal break marker",
+        "context": "KU-RO 20; KI-RO 5; tablet break",
+        "epigraphic_context": "The current HT123+124b page states that the final KI-RO is 5 followed by a break, not 5+A701; the intermediate readings and arithmetic are doubtful."
+      }
+    ],
+    "interpretive_literature": {
+      "Palmer_1995": "In some contexts KI-RO seems to function like Linear B o-pe-ro 'owing'; amounts labelled KI-RO can be added up on HT123. Palmer explicitly warns that this interpretation does not fit all contexts and says the exact meaning is unknown elsewhere.",
+      "Cash_and_Cash_2012": "Propose a fiscal term for KI-RO in a proportional-accounting reconstruction of HT123a; depends on disputed readings and fraction assignments.",
+      "Corazza_et_al_2021": "Exclude HT123b from their fraction-sign sample because of doubtful readings and scribal errors.",
+      "current_Ya_Diktu_lexicon": "The Plasma/Ya Diktu project labels KI-RO 'owed / outstanding balance' in its own lexicon; this is an author-proposed interpretation, not independent confirmation."
+    }
   },
   "conclusion": {
     "KU_RO_function": "summation/total marker strongly supported by 8 exact accounting closures",
