@@ -1,0 +1,49 @@
+# Linear A Decipherment Lab
+
+A reproducible, hypothesis-neutral research workspace for exploratory analysis of Linear A inscriptions.
+
+**This project does not claim to have deciphered Linear A.** It separates epigraphic observations from linguistic interpretation, preserves damaged readings, and records explicit tests that could disconfirm each proposal.
+
+## Research principles
+
+1. Preserve source transcriptions verbatim.
+2. Keep physical inscription records, object faces and catalogue records distinct.
+3. Distinguish syllabograms, logograms, numerals, fractions and unknown signs.
+4. Count independent documents, objects, sites and scribes separately. Formula copies are not independent grammatical observations.
+5. Do not use published glosses or preferred decipherments to compute raw form frequencies.
+6. A repeated ending is an ending candidate, not proof of a suffix.
+7. Compare Anatolian, Semitic, Hurrian, Egyptian, contact and unknown-language hypotheses only after internal distribution has been tested.
+8. Give every hypothesis alternatives, predictions and a falsification condition.
+
+See `docs/METHOD.md`, `docs/HYPOTHESES.md`, and `docs/RESEARCH_LOG.md` for the protocol and current tests.
+
+## Data boundary
+
+The initial exploratory audit used 716 annotated document records and 2,208 token records from the Kaphtor `translations` object fetched on 2026-12-28. This is a subset, not the complete Linear A corpus. Third-party source data is not redistributed here; the analysis code accepts a local JSON export.
+
+## Install and test
+
+Python 3.10 or later. The analysis core has no runtime dependencies.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -e ".[test]"
+pytest
+```
+
+## Analyze
+
+```bash
+linear-a-lab analyze data/raw/translations.json --out results/latest
+```
+
+The tool reports descriptive distributions and does not infer meanings. It never uses gloss, translation, root or language-family fields in frequency computations.
+
+## Sources
+
+See `data/SOURCES.md`. Important references include GORILA, RILA-S1, SigLA, Finkelberg (1990), Kloekhorst (2022), and Davis (2026). Kaphtor is used as a machine-readable comparison source only; its Semitic proposals are not adopted as established facts.
+
+## License
+
+MIT applies to original code and notes in this repository only. Third-party transcriptions, photographs, drawings and databases retain their own terms.
