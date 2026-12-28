@@ -72,3 +72,24 @@ def test_flags_do_not_assign_a_phonetic_value():
     flags = word_flags("*301", "𐙕")
     assert flags == []
     assert "raw_not_only_linear_a_signs" in word_flags("*301", "𐝫𐙕")
+
+
+def test_candidate_suffix_pairs_are_reported_without_claiming_morphology():
+    from linear_a_lab.replication import candidate_suffix_pairs
+
+    unflagged = {
+        "DA-KU-SE-NE": [
+            {"document": "HT103", "object": "HT103", "scribe": "Scribe 5"}
+        ],
+        "DA-KU-SE-NE-TI": [
+            {"document": "HT104", "object": "HT104", "scribe": "Scribe 5"}
+        ],
+    }
+    result = candidate_suffix_pairs(unflagged)
+    assert result["candidate_pair_count"] == 1
+    pair = result["pairs"][0]
+    assert pair["base"] == "DA-KU-SE-NE"
+    assert pair["extended"] == "DA-KU-SE-NE-TI"
+    assert pair["same_objects"] == []
+    assert pair["same_scribes"] == ["Scribe 5"]
+    assert "do not prove" in result["interpretive_caution"]
