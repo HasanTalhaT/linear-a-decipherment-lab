@@ -28,3 +28,8 @@ jobs:
           linear-a-lexical-audit \
             --source "$LINEAR_A_SOURCE_PATH" \
             --output "$RUNNER_TEMP/comparative-anchor-frequencies.json"
+      - name: Run sign-value audit CLI on the pinned corpus
+        run: |
+          linear-a-sign-audit \
+            --source "$LINEAR_A_SOURCE_PATH" \
+            --output "$RUNNER_TEMP/ab81-sign-value-audit.json"
