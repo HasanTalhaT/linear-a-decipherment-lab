@@ -56,27 +56,30 @@ def audit_ab81(docs: dict[str, dict]) -> dict[str, Any]:
                 "raw_word_items": len(raw_words),
                 "transliteration_items": len(labels),
             })
-        limit = min(len(raw_words), len(labels))
+        # Count every raw sign token, even when the source has no matching
+        # transliteratedWords entry. Padding keeps positional context aligned.
+        aligned_labels = labels + [""] * max(0, len(raw_words) - len(labels))
+        limit = len(raw_words)
         for index in range(limit):
             raw = raw_words[index] or ""
             count = raw.count(AB81_GLYPH)
             if not count:
                 continue
 
-            label = labels[index]
+            label = aligned_labels[index]
             site = doc.get("site") or "(unknown)"
             support = doc.get("support") or "(unknown)"
             scribe = doc.get("scribe") or "(unspecified)"
-            row_start, row_end = _row_bounds(labels, index)
+            row_start, row_end = _row_bounds(aligned_labels, index)
             previous = [
-                labels[pos] for pos in range(max(0, index - 12), index)
-                if labels[pos] != "\n"
+                aligned_labels[pos] for pos in range(max(0, index - 12), index)
+                if aligned_labels[pos] not in {"\n", ""}
             ][-3:]
             following = []
-            for pos in range(index + 1, min(len(labels), index + 13)):
-                if labels[pos] == "\n":
+            for pos in range(index + 1, min(len(aligned_labels), index + 13)):
+                if aligned_labels[pos] in {"\n", ""}:
                     continue
-                following.append(labels[pos])
+                following.append(aligned_labels[pos])
                 if len(following) == 3:
                     break
 
@@ -130,7 +133,15 @@ def audit_ab81(docs: dict[str, dict]) -> dict[str, Any]:
                     else "final" if glyph_positions and glyph_positions[-1] == len(visible) - 1
                     else "medial"
                 ),
-                "row": labels[row_start:row_end],
+                "row": (
+                    aligned_labels[row_start:row_end]
+                    if any(aligned_labels[row_start:row_end])
+                    else ["[untransliterated record]"]
+                ),
+                "raw_row_codepoints": [
+                    [f"U+{ord(char):04X}" for char in str(token or "")]
+                    for token in raw_words[row_start:row_end]
+                ],
                 "previous_tokens": previous,
                 "following_tokens": following,
             })
