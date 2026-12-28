@@ -99,3 +99,6 @@ Expected SHA-256: `4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a577
 
 - [HT34 PA₃/KI-RO epigraphic and 30/37 audit](docs/HT34_PA3_KI-RO_EPIGRAPHIC_AUDIT_2026-12-28.md)
 - [HT34 machine-readable scenario results](results/ht34-pa3-ki-ro-audit-2026-12-28.json)
+
+- [PA₃/AB56 transaction-sign context audit](docs/PA3_AB56_CONTEXT_AUDIT_2026-12-28.md)
+- [PA₃/AB56 structured occurrence matrix](results/pa3-ab56-context-audit-2026-12-28.json)
