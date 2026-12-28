@@ -243,3 +243,6 @@ See [AB81 phonetic-value audit](AB81_PHONETIC_VALUE_AUDIT_2026-12-28.md) and [fu
 **Falsifiable tests:** (1) resolve punctuation and word boundaries on HT 103 from high-resolution images; (2) classify the five exact PA₃ token records from the pinned corpus without using a proposed gloss; (3) test whether PA₃ is consistently adjacent to candidate names, commodity quantities, or recipient/category logograms; (4) compare PA₃ and TE contexts without assigning direction in advance. A single HT 103 resemblance to Linear B `pa-ro` is not enough.
 
 **Status:** viable alternative worth testing; low confidence; no decipherment claimed. See `docs/PA3_AB56_FULL_CORPUS_SCAN_2026-12-28.md`.
+
+
+HT103 internal repetition and corpus-wide check: see [DA-KU-SE-NE repetition audit](HT103_DA-KU-SE-NE_REPETITION_AUDIT_2026-12-28.md) and [machine-readable corpus scan](../results/ht103-da-ku-se-ne-corpus-scan-2026-12-28.json).
