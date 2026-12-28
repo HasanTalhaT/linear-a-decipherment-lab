@@ -43,21 +43,21 @@ def audit_candidate_tokens(docs: dict[str, dict]) -> dict[str, Any]:
                 # Preserve the transcription row and adjacent tokens; do not
                 # perform lexical segmentation or translate any neighbouring item.
                 row_start = index
-                while row_start > 0 and labels[row_start - 1] != "\\n":
+                while row_start > 0 and labels[row_start - 1] != "\n":
                     row_start -= 1
                 row_end = index + 1
-                while row_end < len(labels) and labels[row_end] != "\\n":
+                while row_end < len(labels) and labels[row_end] != "\n":
                     row_end += 1
 
                 previous = []
                 for pos in range(index - 1, -1, -1):
-                    if labels[pos] != "\\n":
+                    if labels[pos] != "\n":
                         previous.append(labels[pos])
                         if len(previous) == 3:
                             break
                 following = []
                 for pos in range(index + 1, len(labels)):
-                    if labels[pos] != "\\n":
+                    if labels[pos] != "\n":
                         following.append(labels[pos])
                         if len(following) == 3:
                             break
@@ -86,20 +86,20 @@ def audit_candidate_tokens(docs: dict[str, dict]) -> dict[str, Any]:
                 ):
                     continue
                 row_start = index
-                while row_start > 0 and labels[row_start - 1] != "\\n":
+                while row_start > 0 and labels[row_start - 1] != "\n":
                     row_start -= 1
                 row_end = index + 1
-                while row_end < len(labels) and labels[row_end] != "\\n":
+                while row_end < len(labels) and labels[row_end] != "\n":
                     row_end += 1
                 previous = []
                 for pos in range(index - 1, -1, -1):
-                    if labels[pos] != "\\n":
+                    if labels[pos] != "\n":
                         previous.append(labels[pos])
                         if len(previous) == 3:
                             break
                 following = []
                 for pos in range(index + 1, len(labels)):
-                    if labels[pos] != "\\n":
+                    if labels[pos] != "\n":
                         following.append(labels[pos])
                         if len(following) == 3:
                             break
@@ -165,7 +165,7 @@ def main(argv: list[str] | None = None) -> int:
     try:
         result = audit_source(args.source.read_bytes())
         args.output.parent.mkdir(parents=True, exist_ok=True)
-        args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+        args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     except (OSError, ValueError, KeyError) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 1
