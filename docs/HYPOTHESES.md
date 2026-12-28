@@ -208,3 +208,20 @@ See [Semitic and Kartvelian comparison audit](KU-RO_SEMITIC_AND_KARTVELIAN_AUDIT
 
 
 **HT34.6 semantic-anchor qualification (2026-12-28):** the common equation `SA+MU+KU 100 — PA₃ 70 — KI-RO 30` is conditional. GORILA I p.65 reads 30 with an erased/cancelled 7, whereas lineara.xyz and the Ariana Project preserve 37; SigLA's terminal quantity is uncertain. Peruzzi's interpretation requires PA₃ to denote incoming delivery, but Montecchi (2010, pp.316–317) documents mixed uses and a disputed function, and Schoep (2002, pp.138–139) rejects a direct equivalence with Mycenaean `a-pu-do-si` on HT9b grounds. Schrijver (2014, §2.2.2, n.7) records both the 30/37 ambiguity and possible scribal corrections. Thus 100 - 70 = 30 is an exact arithmetic fit only under two disputed premises; HT34 is suggestive for a transaction balance/shortfall, not an independent proof of the lexical meaning "owed". See [HT34 PA₃/KI-RO audit](HT34_PA3_KI-RO_EPIGRAPHIC_AUDIT_2026-12-28.md).
+
+
+## H-013 — Linear A AB81 may not have the phonetic value KU used in the Kartvelian comparison
+
+**Status:** high-priority sign-value uncertainty; conventional transcription is widely used, phonetic value not securely established in the cited literature.
+
+The written sign AB81 (Unicode U+10642) is conventionally transliterated `KU` because it shares its graphic shape with Linear B KU. This is not equivalent to an established Linear A sound value. Palmer (1995, n.15, pp.136–137) reports that Duhoux and Godart accept `RO` for AB02 but do not acknowledge a valid `KU` value for AB81; she retains `KU-RO` provisionally with the warning that the actual values may differ. Del Freo, Nosch and Rougemont (2010, p.353) independently state that AB81's phonetic value cannot be ascertained with confidence and that the transcription `KU` is a hypothesis.
+
+A raw sign-shape audit over the pinned 1,721-record source finds 308 AB81 signs in 265 record entries and 248 joined objects. The 170 entries transliterated exactly as `KU` are overwhelmingly from nodules: 152/170, or 89.4%. By contrast, the 37 `KU-RO` occurrences are all on tablets (35 Haghia Triada, one Phaistos, one Zakros) and retain the raw two-sign sequence AB81+AB02. This separates the robust accounting distribution of the written sequence from the uncertain phonetic value of its first sign.
+
+**Impact on H-012:** the Kartvelian roots `*ḳar-/*ḳr-` and `*ḳel-/*ḳil-`, syllabic-sonant system, monovocalism and Zan `*l > *r / C_C` are real comparative Kartvelian material. But the Linear A match `KU-RO ~ *ḳr-oj` depends on reading AB81 as K plus a reduced/vocalized vowel. Until AB81's value is independently supported, the phonetic match must be marked conditional, not counted as an established cognate. This does not undo the accounting evidence that `KU-RO` functions as a total marker.
+
+**Tests:** (1) compare all 308 AB81 object tracings, not only KU-RO; (2) test the 170 one-sign `KU` items by support, site, hand and administrative context; (3) search for Linear A internal minimal contrasts that can establish AB81 independently of Linear B; (4) freeze competing values (KU, alternative value, unknown) and compare on held-out inscriptions; (5) only then retest the Kartvelian K15/K21 derivation.
+
+**Falsification/refinement:** H-012's phonetic anchor weakens substantially if AB81 cannot be shown to represent a K/u-like sound independently. It strengthens if object-level and internal-distribution tests establish a regular phonetic value compatible with the Kartvelian reconstruction across independent contexts.
+
+See [AB81 phonetic-value audit](AB81_PHONETIC_VALUE_AUDIT_2026-12-28.md) and [full-corpus AB81 data](../results/ab81-phonetic-value-audit-2026-12-28.json).
