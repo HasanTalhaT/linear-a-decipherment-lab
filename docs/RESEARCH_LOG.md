@@ -224,3 +224,28 @@ Second, the scanner's row-boundary handling was corrected. The exact token count
 The GitHub Actions workflow now downloads the pinned upstream file at commit `43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a`, verifies SHA-256 `4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c`, runs the full 1,721-record regression test, and executes the `linear-a-lexical-audit` CLI. The first end-to-end run passed on Python 3.10, 3.11 and 3.12. This validates the real pinned input rather than synthetic fixtures alone.
 
 Source data remain external and are fetched ephemerally in CI; the repository does not redistribute the full GORILA-derived transcription.
+
+
+## 2026-12-28 — Publication-specific Kartvelian correspondence models frozen
+
+A close read of the 2015 and 2021 primary publications shows that the central root notations are not identical:
+- 2015 KU-RO: `*ḳr-oj / *kṛ-oj`, derived from a full-grade `*ḳer-/*ḳar-` root by monovocalism/zero grade, with syllabic `*r̥`; suffixal `*-w-ej/*-w-aj` > `*-oj`.
+- 2015 KI-RO/KI-LO: `*ḱil-oj`, from a `*ḱel-/*ḱal-` family via zero/reduced grade; the Linear A sign is allowed as RO/LO.
+- 2021 KU-RO: `*kur-oj`; KI-RO: `*kir-oj/*kil-oj`, both described as CVS roots plus `*-oj`.
+
+This notation shift may be a normalization or a revised reconstruction, but the papers need an explicit bridge before the two models can be pooled. We have therefore frozen two distinct model versions, K15 and K21, in the correspondence ledger.
+
+The 2021 extension is also made explicit word by word:
+- PO-TO-KU-RO = *pot-oj + *kur-oj, with compound segmentation needing explanation;
+- PA-I-TO = *pa-j-toj from *pas1t-oj, with *s1>j, j>Ø and *a>o; the result is associated with Phasis/Poti, competing with the existing Phaistos reading;
+- KU-KU-DA-RA = *kulkhud-ar-aj / *kolkhod-ar-aj / *kolkhid-ar-aj; /l/ may be omitted or become /r/, *o can become /u/ or /i/, and -ar/-aj are suffixes;
+- MA-KA-RI-TE = *ma-ka-ri-tej, with m- prefix, -akr-/-agr- root, -it/-et toponym suffix and -ej nominative;
+- KA-TI / KA-DI = *kat-/*kwat-i and *kad-/*kwad-i, while Pre-Greek/Greek comparisons already exist;
+- QA-PA3 = *kwap-aj; the author himself notes qap- “vessel” is reconstructed across different families and the sequence is embedded above a vessel ideogram on HT31;
+- A-JA = Aea.
+
+A source-date correction: KU-TA = Cyt[a]ea is in Kvashilava's 2018 conference abstract, not in the examined 2021 article's extended list. The scanner grouping now separates `Kvashilava_2018_extended_claims` from `Kvashilava_2021_extended_claims`.
+
+The correspondence ledger is not a conclusion that the proposal is wrong. It is a constraint set. A fair next test is a blind held-out evaluation under fixed rules; if the model needs new optional changes for each unseen word, it fails its own predictive standard.
+
+See docs/KARTVELIAN_CORRESPONDENCE_LEDGER_2026-12-28.md and results/kartvelian-correspondence-ledger-2026-12-28.json.
