@@ -17,13 +17,13 @@ def test_load_and_analyze_does_not_depend_on_glosses(tmp_path):
     assert result["a301"]["compound_token_count"]==2
     assert result["target_patterns"][0]["exact_document_count"]==2
     assert result["quality"]["editorial_bracket_occurrences"]==1
-    assert result["quality"]["strict_syllabic_candidates"]==1
+    assert result["quality"]["strict_alphabetic_multisign_strings"]==1
 
 def test_uncertain_form_not_in_strict_suffix_sample(tmp_path):
     payload={"translations":{"D":{"site":"X","support":"Tablet","words":[{"linear_a":"KU-PA-NA"},{"linear_a":"KU-PA-[NA]"},{"linear_a":"KU-PA-NA?"},{"linear_a":"A-TA-I-*301-WA-JA"}]}}}
     path=tmp_path/"uncertain.json"; path.write_text(json.dumps(payload),encoding="utf-8")
     result=analyze_documents(load_documents(path))
-    assert result["quality"]["strict_syllabic_candidates"]==1
+    assert result["quality"]["strict_alphabetic_multisign_strings"]==1
     row=next(x for x in result["ending_candidates"] if x["ending"]=="NA")
     assert row["token_count"]==1
 
