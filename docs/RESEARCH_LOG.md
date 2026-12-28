@@ -143,3 +143,12 @@ Palmer (1995, p. 137 n.16) says KI-RO resembles Linear B o-pe-ro ("owing") in so
 HT123+124a's KI-RO entries include Linear A A711 X (U+1074E), which the Unicode chart names X without assigning a mathematical value. Therefore the proposed KI-RO 6 total cannot be independently recalculated from all subentries without assuming an unknown value. The strict audit records four clean KI-RO numeric positions and no preceding-sum closure, plus two full written terminal-break amounts (6 on HT123+124a; 5 on HT123+124b) separately. This does not disprove an outstanding/owed function; it demonstrates that the available arithmetic and damaged data do not yet yield a complete, reproducible paradigm.
 
 Sources: Palmer 1995, pp. 137 n.16 and 141; Cash & Cash 2012, DOI 10.1515/KADMOS.2011.000; Corazza et al. 2021, DOI 10.1016/j.jas.2020.105214; Unicode Linear A block chart for A711 X; SigLA-derived lineara.eu and Ariana Project HT118 object-level transcriptions.
+
+
+## 2026-12-28 — Full-corpus single-sign KI context audit
+
+The pinned 1,721-record Explorer source contains 19 one-sign KI entries in 15 documents. Of these, 9 are immediately followed by a number; one more has an intervening sign before the number (KH7a: KI *334 4); nine have no same-row quantity. The ten numeric contexts are all tablets: HT49a (two KI 1), HT97a (KI 3), HT100 (KI 2), HT118 (KI 10, KI 4, KI 1, final KI 15), TY3a (KI 5), and KH7a (KI *334 4). Eight of the numeric rows are at Haghia Triada, one at Tylissos and one at Khania. The nine non-numeric instances include HT54b, HT81, HT154, KEZb3, THEfr.1, ZA21b, ZA26a, ARKH1a and KKHZb1.
+
+The important HT118 pattern is exact: 10+4+1=15. The pig account's recipient quantities total 35 while KU-RO gives 30; the three KI amounts and final KI 15 form a separately balanced column. Montecchi (2008; printed 2010, pp.313–326), as summarized by the PAITO Project, argues that KI is an abbreviation of KI-RO in HT118. Ariana records the same proposal (citing Raison & Pope 1978, pp.147–148). However, Montecchi is also summarized as treating KI in HT49a/HT97a/HT100 differently, plausibly as a roster/person-category sign. TY3a is an oil/commodity context; KH7a has an intervening *334 sign. The same written KI should therefore not be universally expanded to KI-RO.
+
+This audit provides evidence for a context-specific abbreviated deficit marker in HT118; it does not establish a universal KI-RO equivalence. See docs/SINGLE_KI_CONTEXT_AUDIT_2026-12-28.md.
