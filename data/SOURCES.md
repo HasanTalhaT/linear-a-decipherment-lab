@@ -87,3 +87,5 @@ Third-party transcriptions, photographs, drawings and databases retain their own
 - Linear A Lexicon, KI entry: written sign KI, proposed owed/abbreviation function is Candidate: https://linear-a.ai/lexicon/KI/
 - Linear A Lexicon, KI sign page (conventional AB67 sign identification): https://linear-a.ai/signs/KI/
 - Schürr, “Linear A KI.KI.RA.JA,” *Kadmos* 15 (1976), 31–39; alternative analysis is cited in the HT 94 accounting study.
+
+- Alexander Uchitel, “HT 94,” *Minos* 37–38 (2002–2003), 81–88. Proposes KI-RO as deficit opposite KU-RO; analyses missing-personnel lists in HT88/HT94b, HT117 wording, HT30 commodity contrast and HT100 personnel list: https://gredos.usal.es/bitstream/handle/10366/133929/HT_94.pdf?isAllowed=y&sequence=1
