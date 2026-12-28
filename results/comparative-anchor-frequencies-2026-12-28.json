@@ -1,19 +1,41 @@
 {
-  "audit_id": "LA-LAB-COMPARATIVE-ANCHOR-FREQUENCIES-2026-12-28-001",
+  "audit_id": "LA-LAB-COMPARATIVE-ANCHOR-FREQUENCIES-2026-12-28-002",
   "date": "2026-12-28",
   "source": {
     "repository": "mwenge/lineara.xyz",
     "file": "LinearAInscriptions.js",
     "commit": "43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a",
-    "source_sha256": "4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c"
+    "sha256": "4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c"
   },
   "document_records": 1721,
+  "form_groups": {
+    "core_accounting_pair_and_compound": [
+      "KU-RO",
+      "KI-RO",
+      "PO-TO-KU-RO"
+    ],
+    "Kvashilava_2021_extended_claims": [
+      "PA-I-TO",
+      "KU-KU-DA-RA",
+      "MA-KA-RI-TE",
+      "KA-TI",
+      "KA-DI",
+      "QA-PA3",
+      "A-JA",
+      "KU-TA"
+    ],
+    "additional_unassigned_comparanda": [
+      "KI-RI-SI",
+      "KI-RI-TA2",
+      "SA-RA2"
+    ]
+  },
   "forms": {
     "KU-RO": {
-      "tokens": 37,
+      "token_occurrences": 37,
       "document_records": 34,
       "physical_objects_after_face_join": 29,
-      "site_counts": {
+      "sites": {
         "Haghia Triada": 35,
         "Phaistos": 1,
         "Zakros": 1
@@ -778,61 +800,11 @@
         }
       ]
     },
-    "PO-TO-KU-RO": {
-      "tokens": 2,
-      "document_records": 2,
-      "physical_objects_after_face_join": 2,
-      "site_counts": {
-        "Haghia Triada": 2
-      },
-      "occurrences": [
-        {
-          "document": "HT122b",
-          "object": "HT122",
-          "site": "Haghia Triada",
-          "support": "Tablet",
-          "scribe": "HT Scribe 9",
-          "row": [
-            "PO-TO-KU-RO",
-            "97"
-          ],
-          "previous_tokens": [
-            "2",
-            "KU-RO",
-            "65"
-          ],
-          "following_tokens": [
-            "97"
-          ]
-        },
-        {
-          "document": "HT131b",
-          "object": "HT131",
-          "site": "Haghia Triada",
-          "support": "Tablet",
-          "scribe": "",
-          "row": [
-            "PO-TO-KU-RO",
-            "452",
-            "¹⁄2"
-          ],
-          "previous_tokens": [
-            "2",
-            "VIN+SA",
-            "—"
-          ],
-          "following_tokens": [
-            "452",
-            "¹⁄2"
-          ]
-        }
-      ]
-    },
     "KI-RO": {
-      "tokens": 16,
+      "token_occurrences": 16,
       "document_records": 12,
       "physical_objects_after_face_join": 11,
-      "site_counts": {
+      "sites": {
         "Haghia Triada": 16
       },
       "occurrences": [
@@ -1162,11 +1134,372 @@
         }
       ]
     },
-    "KI-RI-SI": {
-      "tokens": 1,
+    "PO-TO-KU-RO": {
+      "token_occurrences": 2,
+      "document_records": 2,
+      "physical_objects_after_face_join": 2,
+      "sites": {
+        "Haghia Triada": 2
+      },
+      "occurrences": [
+        {
+          "document": "HT122b",
+          "object": "HT122",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 9",
+          "row": [
+            "PO-TO-KU-RO",
+            "97"
+          ],
+          "previous_tokens": [
+            "2",
+            "KU-RO",
+            "65"
+          ],
+          "following_tokens": [
+            "97"
+          ]
+        },
+        {
+          "document": "HT131b",
+          "object": "HT131",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "PO-TO-KU-RO",
+            "452",
+            "¹⁄2"
+          ],
+          "previous_tokens": [
+            "2",
+            "VIN+SA",
+            "—"
+          ],
+          "following_tokens": [
+            "452",
+            "¹⁄2"
+          ]
+        }
+      ]
+    },
+    "PA-I-TO": {
+      "token_occurrences": 2,
+      "document_records": 2,
+      "physical_objects_after_face_join": 2,
+      "sites": {
+        "Haghia Triada": 2
+      },
+      "occurrences": [
+        {
+          "document": "HT97a",
+          "object": "HT97",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 7",
+          "row": [
+            "PA-I-TO",
+            "6"
+          ],
+          "previous_tokens": [
+            "33",
+            "KA-NU-TI",
+            "25"
+          ],
+          "following_tokens": [
+            "6",
+            "DI",
+            "4"
+          ]
+        },
+        {
+          "document": "HT120",
+          "object": "HT120",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 6",
+          "row": [
+            "PA-I-TO",
+            "3",
+            "¹⁄₅"
+          ],
+          "previous_tokens": [
+            "60",
+            "GRA+PA",
+            "48"
+          ],
+          "following_tokens": [
+            "3",
+            "¹⁄₅"
+          ]
+        }
+      ]
+    },
+    "KU-KU-DA-RA": {
+      "token_occurrences": 1,
       "document_records": 1,
       "physical_objects_after_face_join": 1,
-      "site_counts": {
+      "sites": {
+        "Haghia Triada": 1
+      },
+      "occurrences": [
+        {
+          "document": "HT117a",
+          "object": "HT117",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 9",
+          "row": [
+            "KU-KU-DA-RA",
+            "1"
+          ],
+          "previous_tokens": [
+            "—",
+            "SA-TA",
+            "𐄁"
+          ],
+          "following_tokens": [
+            "1",
+            "KO-SA-I-TI",
+            "1"
+          ]
+        }
+      ]
+    },
+    "MA-KA-RI-TE": {
+      "token_occurrences": 2,
+      "document_records": 2,
+      "physical_objects_after_face_join": 2,
+      "sites": {
+        "Haghia Triada": 2
+      },
+      "occurrences": [
+        {
+          "document": "HT87",
+          "object": "HT87",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 9",
+          "row": [
+            "*21F-TU-NE",
+            "𐄁",
+            "MA-KA-RI-TE",
+            "𐄁"
+          ],
+          "previous_tokens": [
+            "*21F-TU-NE",
+            "𐄁"
+          ],
+          "following_tokens": [
+            "𐄁",
+            "PI-TA-KE-SI",
+            "1"
+          ]
+        },
+        {
+          "document": "HT117a",
+          "object": "HT117",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 9",
+          "row": [
+            "MA-KA-RI-TE",
+            "𐄁",
+            "KI-RO",
+            "𐄁",
+            "U-MI-NA-SI",
+            "𐄁"
+          ],
+          "previous_tokens": [],
+          "following_tokens": [
+            "𐄁",
+            "KI-RO",
+            "𐄁"
+          ]
+        }
+      ]
+    },
+    "KA-TI": {
+      "token_occurrences": 1,
+      "document_records": 1,
+      "physical_objects_after_face_join": 1,
+      "sites": {
+        "Haghia Triada": 1
+      },
+      "occurrences": [
+        {
+          "document": "HT63",
+          "object": "HT63",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 23",
+          "row": [
+            "KA-TI",
+            "1"
+          ],
+          "previous_tokens": [
+            "𐄁",
+            "TE",
+            "1"
+          ],
+          "following_tokens": [
+            "1",
+            "SU-PU2",
+            "ZU"
+          ]
+        }
+      ]
+    },
+    "KA-DI": {
+      "token_occurrences": 2,
+      "document_records": 2,
+      "physical_objects_after_face_join": 2,
+      "sites": {
+        "Zakros": 2
+      },
+      "occurrences": [
+        {
+          "document": "ZA4a",
+          "object": "ZA4",
+          "site": "Zakros",
+          "support": "Tablet",
+          "scribe": "ZA Scribe 1",
+          "row": [
+            "KA-DI",
+            "3"
+          ],
+          "previous_tokens": [
+            "5",
+            "E-*82",
+            "50"
+          ],
+          "following_tokens": [
+            "3"
+          ]
+        },
+        {
+          "document": "ZA15b",
+          "object": "ZA15",
+          "site": "Zakros",
+          "support": "Tablet",
+          "scribe": "ZA Scribe 5",
+          "row": [
+            "KA-DI",
+            "𐄁",
+            "VIN",
+            "3"
+          ],
+          "previous_tokens": [],
+          "following_tokens": [
+            "𐄁",
+            "VIN",
+            "3"
+          ]
+        }
+      ]
+    },
+    "QA-PA3": {
+      "token_occurrences": 0,
+      "document_records": 0,
+      "physical_objects_after_face_join": 0,
+      "sites": {},
+      "occurrences": []
+    },
+    "A-JA": {
+      "token_occurrences": 3,
+      "document_records": 3,
+      "physical_objects_after_face_join": 3,
+      "sites": {
+        "Malia": 1,
+        "Petras": 1,
+        "Syme": 1
+      },
+      "occurrences": [
+        {
+          "document": "MA4b",
+          "object": "MA4",
+          "site": "Malia",
+          "support": "Tablet",
+          "scribe": "",
+          "row": [
+            "A-JA",
+            "HIDE+[?]",
+            "123"
+          ],
+          "previous_tokens": [],
+          "following_tokens": [
+            "HIDE+[?]",
+            "123",
+            "160"
+          ]
+        },
+        {
+          "document": "PEZc4",
+          "object": "PEZc4",
+          "site": "Petras",
+          "support": "Inked inscription",
+          "scribe": "",
+          "row": [
+            "A-JA",
+            "≈",
+            "JA-SI"
+          ],
+          "previous_tokens": [],
+          "following_tokens": [
+            "≈",
+            "JA-SI"
+          ]
+        },
+        {
+          "document": "SYZa2",
+          "object": "SYZa2",
+          "site": "Syme",
+          "support": "Stone vessel",
+          "scribe": "",
+          "row": [
+            "A-JA"
+          ],
+          "previous_tokens": [
+            "JA-SU-MA-TU-OLIV",
+            "1",
+            "U-NA-KA-NA-SI-OLE"
+          ],
+          "following_tokens": []
+        }
+      ]
+    },
+    "KU-TA": {
+      "token_occurrences": 1,
+      "document_records": 1,
+      "physical_objects_after_face_join": 1,
+      "sites": {
+        "Haghia Triada": 1
+      },
+      "occurrences": [
+        {
+          "document": "HT115b",
+          "object": "HT115",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 8",
+          "row": [
+            "KU-TA"
+          ],
+          "previous_tokens": [
+            "1",
+            "*306+MI",
+            "1"
+          ],
+          "following_tokens": []
+        }
+      ]
+    },
+    "KI-RI-SI": {
+      "token_occurrences": 1,
+      "document_records": 1,
+      "physical_objects_after_face_join": 1,
+      "sites": {
         "Tylissos": 1
       },
       "occurrences": [
@@ -1191,10 +1524,10 @@
       ]
     },
     "KI-RI-TA2": {
-      "tokens": 2,
+      "token_occurrences": 2,
       "document_records": 2,
       "physical_objects_after_face_join": 2,
-      "site_counts": {
+      "sites": {
         "Haghia Triada": 2
       },
       "occurrences": [
@@ -1235,10 +1568,10 @@
       ]
     },
     "SA-RA2": {
-      "tokens": 20,
+      "token_occurrences": 20,
       "document_records": 20,
       "physical_objects_after_face_join": 19,
-      "site_counts": {
+      "sites": {
         "Haghia Triada": 20
       },
       "occurrences": [
@@ -1661,11 +1994,25 @@
       ]
     }
   },
+  "KI_RO_HT1_sensitivity": {
+    "raw": {
+      "tokens": 16,
+      "documents": 12,
+      "objects": 11
+    },
+    "excluding_HT1": {
+      "tokens": 15,
+      "documents": 11,
+      "objects": 10
+    },
+    "caution": "Uchitel 2002–2003 p.84 n.9 argues HT1's KI-RO 197 is probably a misspelling of the personal name KI-DA-RO. Exclusion is a sensitivity analysis, not a silently altered transcription."
+  },
   "limits": [
-    "Exact normalized transcription-string counts, not secure independent phonetic readings.",
-    "Subscript numerals are normalized for matching only.",
-    "No phonological reconstruction, morpheme segmentation or semantic translation is inferred by this frequency scan.",
-    "The candidate list is selected from published Kartvelian and Semitic proposals, not a blind or exhaustive lexicon.",
-    "The digital corpus is not a fresh facsimile re-edition; damaged, uncertain and restored readings remain as supplied."
+    "Exact normalized transliteration-string counts, not secure independent phonetic readings.",
+    "Subscript numerals are normalized to ASCII digits for matching only.",
+    "The 2021 extended-claim list follows the forms discussed by Kvashilava; zero counts are retained rather than substituted with guessed variants.",
+    "KI-RI-SI, KI-RI-TA2 and SA-RA2 are included as separate comparison/control forms, not attributed to Kvashilava's 2015 or 2021 ku-ro/ki-ro derivations.",
+    "Source is a digital transcription, not a fresh facsimile re-edition.",
+    "Counts and immediate contexts do not establish lexical meaning or language-family affiliation."
   ]
 }
