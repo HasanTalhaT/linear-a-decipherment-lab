@@ -14,6 +14,7 @@ def test_ab81_audit_counts_glyph_shape_without_assigning_ku_sound():
             "site": "Haghia Triada",
             "support": "Tablet",
             "scribe": "Scribe A",
+            "transcription": AB81_GLYPH + chr(0x10601) + " " + AB81_GLYPH + chr(0x10633),
             "words": [
                 AB81_GLYPH,
                 AB81_GLYPH + chr(0x10601),
@@ -58,10 +59,10 @@ def test_ab81_audit_counts_glyph_shape_without_assigning_ku_sound():
     }
     assert result["conventional_KU_label"]["source_transcription_status_counts"] == {
         "empty": 1,
-        "nonempty_without_superscript_markers": 1,
+        "nonempty_without_superscript_markers": 2,
     }
     assert result["KU_RO_control"]["source_transcription_status_counts"] == {
-        "empty": 1,
+        "nonempty_without_superscript_markers": 1,
     }
 
 
