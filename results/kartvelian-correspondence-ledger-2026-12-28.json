@@ -354,15 +354,70 @@
   ],
   "verdict": {
     "strengths": [
-      "The proposal is a real morphology-led comparative hypothesis, not only a one-word resemblance.",
-      "It makes multiple, in principle testable predictions."
+      "The CK root families for bind/gather and lack/defect are independently attested across the Kartvelian branches.",
+      "Syllabic sonants, nominal ablaut/monovocalism and the relevant Zan *l > *r / C_C development are real, constrained components of reconstructed Kartvelian phonology.",
+      "The proposed *-w-ej/*-w-aj > *-oj route has a historical account in CK vocalism; it is not simply an invented ending.",
+      "The model makes multiple testable lexical and morphological predictions."
     ],
     "weaknesses": [
-      "The 2015 and 2021 notation for the core roots changes and needs an explicit bridge.",
-      "Several rules are broad enough to create high matching flexibility unless frozen and globally tested.",
-      "Many extended forms are rare and several have alternative Pre-Greek or Linear B readings.",
-      "The author explicitly notes qap- 'vessel' occurs across languages of different families."
+      "The mapping from conventional Linear A KU/KI/RO values to CK ejective velars and syllabic sonants remains a script-level hypothesis.",
+      "The Linear A second sign has a RO/LO value issue across Linear B and Cypriot comparisons; its value must not be selected separately for each desired etymology.",
+      "The nominal ablaut rule is conditioned by morphosyntactic paradigms; the exact state and case/nominal suffix must be demonstrated for each LA item.",
+      "The *l > *r development is conditioned to C_C contexts; each claimed application must satisfy that environment.",
+      "The root semantics are not unique to Kartvelian: Kvashilava's own article cites Indo-European comparisons for KU-RO and Afroasiatic/Semitic/Nostratic comparisons for KI-RO.",
+      "Many extended names and vessel words remain rare; no blind, held-out, end-to-end decoding has been independently replicated."
     ],
-    "conclusion": "Substantive hypothesis, not independently validated decipherment. Do not infer a Common Kartvelian language affiliation from the selected matches alone."
+    "conclusion": "The Kartvelian derivation is morphophonologically more grounded than a superficial word-match critique suggests. The CK roots and major sound/morphology processes have independent support. The main unresolved step is applying them to Linear A sign values and demonstrating predictive, held-out coverage. This is a serious comparative hypothesis, not an independently validated decipherment."
+  },
+  "independent_phonological_evidence": {
+    "proto_kartvelian_sonants": {
+      "status": "independently supported reconstruction",
+      "source": "Gamkrelidze 2008, pp.155-156; Butskhrikidze 2002, pp.89-91",
+      "finding": "Proto-Kartvelian sonants include syllabic and non-syllabic allophones, including *r/*r̥ and *l/*l̥ in defined phonetic environments.",
+      "limit": "This establishes the linguistic phonology, not the mapping of Linear A syllabograms KU/KI to those sonants."
+    },
+    "monovocalism": {
+      "status": "established but morphologically conditioned CK nominal ablaut",
+      "source": "Gamkrelidze & Machavariani 1965, pp.259, 279, 283, 309; Kvashilava 2016, pp.111-113",
+      "states": {
+        "state1": "full-vowel root + zero/reduced suffix",
+        "state2": "zero/reduced root + full-vowel suffix"
+      },
+      "condition": "Alternation is associated with nominal case-suffix paradigms; not an unrestricted vowel-deletion rule.",
+      "limit": "The exact case/suffix form and paradigm must be established for each proposed Linear A item."
+    },
+    "suffix_development": {
+      "status": "historically motivated; exact lexical application still requires proof",
+      "source": "Gamkrelidze & Machavariani 1965, pp.366-368; Kvashilava 2015, pp.141-143; Kvashilava 2016, p.111 n.4",
+      "process": "Later CK *o is rare; much of it is reported to arise from *we/*wa sequences. The K15 derivation uses *-w-ej/*-w-aj > *-oj.",
+      "limit": "The abstract notation *-oj in K21 should be read against the proposed historical *-w-ej/*-w-aj source; do not posit a free, unconstrained *-oj suffix."
+    },
+    "zan_l_to_r": {
+      "status": "regular conditioned sound development, not a free optional correspondence",
+      "source": "Gamkrelidze & Machavariani 1965, p.95; Kvashilava 2015, p.152 n.23",
+      "rule": "Zan *l > *r between consonants (C_C)",
+      "example": "CK *ḳl-d-aw > Zan *ḳr-d-ow; Megrelian/Laz reflexes meaning 'got less/diminishes'.",
+      "limit": "Applies only when the reconstructed *l is actually between consonants. It cannot be used word-by-word before a vowel."
+    },
+    "root_families": {
+      "KU_RO": "CK *ḳer-/*ḳar-/*ḳr- 'bind/tie/gather' has Georgian, Svan, Megrelian and Laz reflexes; cited by Kvashilava from Gamkrelidze & Machavariani 1965 and Fähnrich 2007 p.222.",
+      "KI_RO": "CK *ḳel-/*ḳal-/*ḳil-/*ḳl- 'lack/defect/lessen' has Georgian, Svan, Megrelian and Laz reflexes; cited by Kvashilava from Gordeziani and Fähnrich 2007 pp.227-228."
+    },
+    "semantic_nonexclusivity": {
+      "status": "competing family comparisons are explicit in Kvashilava 2015",
+      "KU_RO": "The 2015 paper compares the bind/gather root with Indo-European *kʷer-/*kʷor-/*kʷr- as well.",
+      "KI_RO": "The 2015 paper compares the lack/defect root with Proto-Afroasiatic, Semitic and Nostratic proposals.",
+      "implication": "The root meanings are not a unique Kartvelian genetic fingerprint."
+    },
+    "grapheme_application": {
+      "LA_sign_readings": "The same second Linear A sign is compared with Linear B RO and Cypriot LO; Kvashilava writes RO/LO as alternatives. This is a live sign-value uncertainty.",
+      "ejective_velar": "The CK roots use glottalized/ejective *ḳ; Linear A K-series values are inferred from Linear B/Cypriot correspondences that do not independently demonstrate how this contrast was encoded.",
+      "syllabic_sonant_spelling": "The Proto-Kartvelian allophony makes the proposal plausible, but does not independently prove that Linear A KU/KI spell syllabic *r̥/*l̥."
+    }
+  },
+  "model_representation_correction": {
+    "K15": "The 2015 article gives explicit derivations with zero-grade roots and *-w-ej/*-w-aj suffix sequences. KU-RO is derived from *ḳer/*ḳar to *ḳr-w-ej/*ḳr-w-aj; KI-RO/LO from *ḳel/*ḳal to *ḳl/ḳil-w-ej/*-w-aj.",
+    "K21": "The 2021 article gives canonical root-plus-suffix notations *kur-oj and *kir-oj/*kil-oj, with roots of CVS form and a suffix of VS form.",
+    "relation": "These should not be treated as entirely unrelated hypotheses. K21 may be a surface/canonical representation of the syllabic-sonant and suffixal sequences in K15; the exact mapping of syllabic sonant to the initial CV syllable and the suffix contraction must be explicitly demonstrated."
   }
 }
