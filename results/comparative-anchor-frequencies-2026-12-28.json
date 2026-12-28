@@ -798,6 +798,54 @@
             "78"
           ]
         }
+      ],
+      "embedded_component_occurrences": 2,
+      "embedded_documents": 2,
+      "embedded_in_composite_tokens": [
+        {
+          "document": "HT122b",
+          "object": "HT122",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 9",
+          "token_index": 24,
+          "composite_token": "PO-TO-KU-RO",
+          "row": [
+            "PO-TO-KU-RO",
+            "97"
+          ],
+          "previous_tokens": [
+            "2",
+            "KU-RO",
+            "65"
+          ],
+          "following_tokens": [
+            "97"
+          ]
+        },
+        {
+          "document": "HT131b",
+          "object": "HT131",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "token_index": 12,
+          "composite_token": "PO-TO-KU-RO",
+          "row": [
+            "PO-TO-KU-RO",
+            "452",
+            "¹⁄2"
+          ],
+          "previous_tokens": [
+            "2",
+            "VIN+SA",
+            "—"
+          ],
+          "following_tokens": [
+            "452",
+            "¹⁄2"
+          ]
+        }
       ]
     },
     "KI-RO": {
@@ -1132,6 +1180,33 @@
             "5"
           ]
         }
+      ],
+      "embedded_component_occurrences": 1,
+      "embedded_documents": 1,
+      "embedded_in_composite_tokens": [
+        {
+          "document": "ARKH4b",
+          "object": "ARKH4",
+          "site": "Arkhalkhori",
+          "support": "Tablet",
+          "scribe": "",
+          "token_index": 15,
+          "composite_token": "A-KI-RO",
+          "row": [
+            "A-KI-RO",
+            "3"
+          ],
+          "previous_tokens": [
+            "10",
+            "I-*47",
+            "9"
+          ],
+          "following_tokens": [
+            "3",
+            "ZA-SI-ZU",
+            "3"
+          ]
+        }
       ]
     },
     "PO-TO-KU-RO": {
@@ -1182,7 +1257,10 @@
             "¹⁄2"
           ]
         }
-      ]
+      ],
+      "embedded_component_occurrences": 0,
+      "embedded_documents": 0,
+      "embedded_in_composite_tokens": []
     },
     "PA-I-TO": {
       "token_occurrences": 2,
@@ -1234,7 +1312,10 @@
             "¹⁄₅"
           ]
         }
-      ]
+      ],
+      "embedded_component_occurrences": 0,
+      "embedded_documents": 0,
+      "embedded_in_composite_tokens": []
     },
     "KU-KU-DA-RA": {
       "token_occurrences": 1,
@@ -1265,7 +1346,10 @@
             "1"
           ]
         }
-      ]
+      ],
+      "embedded_component_occurrences": 0,
+      "embedded_documents": 0,
+      "embedded_in_composite_tokens": []
     },
     "MA-KA-RI-TE": {
       "token_occurrences": 2,
@@ -1318,7 +1402,10 @@
             "𐄁"
           ]
         }
-      ]
+      ],
+      "embedded_component_occurrences": 0,
+      "embedded_documents": 0,
+      "embedded_in_composite_tokens": []
     },
     "KA-TI": {
       "token_occurrences": 1,
@@ -1349,7 +1436,10 @@
             "ZU"
           ]
         }
-      ]
+      ],
+      "embedded_component_occurrences": 0,
+      "embedded_documents": 0,
+      "embedded_in_composite_tokens": []
     },
     "KA-DI": {
       "token_occurrences": 2,
@@ -1397,14 +1487,44 @@
             "3"
           ]
         }
-      ]
+      ],
+      "embedded_component_occurrences": 0,
+      "embedded_documents": 0,
+      "embedded_in_composite_tokens": []
     },
     "QA-PA3": {
       "token_occurrences": 0,
       "document_records": 0,
       "physical_objects_after_face_join": 0,
       "sites": {},
-      "occurrences": []
+      "occurrences": [],
+      "embedded_component_occurrences": 1,
+      "embedded_documents": 1,
+      "embedded_in_composite_tokens": [
+        {
+          "document": "HT31",
+          "object": "HT31",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 12",
+          "token_index": 10,
+          "composite_token": "*815-QA-PA3",
+          "row": [
+            "*815-QA-PA3",
+            "10"
+          ],
+          "previous_tokens": [
+            "*410-VS",
+            "𐝫",
+            "5"
+          ],
+          "following_tokens": [
+            "10",
+            "*415-VS-SU-PU",
+            "10"
+          ]
+        }
+      ]
     },
     "A-JA": {
       "token_occurrences": 3,
@@ -1467,6 +1587,41 @@
           ],
           "following_tokens": []
         }
+      ],
+      "embedded_component_occurrences": 2,
+      "embedded_documents": 2,
+      "embedded_in_composite_tokens": [
+        {
+          "document": "KH97a",
+          "object": "KH97",
+          "site": "Khania",
+          "support": "Tablet",
+          "scribe": "",
+          "token_index": 0,
+          "composite_token": "RE-A-JA",
+          "row": [
+            "RE-A-JA"
+          ],
+          "previous_tokens": [],
+          "following_tokens": [
+            "NA",
+            "𐝫"
+          ]
+        },
+        {
+          "document": "KNZf13",
+          "object": "KNZf13",
+          "site": "Knossos",
+          "support": "Metal object",
+          "scribe": "",
+          "token_index": 0,
+          "composite_token": "A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU",
+          "row": [
+            "A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU"
+          ],
+          "previous_tokens": [],
+          "following_tokens": []
+        }
       ]
     },
     "KU-TA": {
@@ -1492,6 +1647,34 @@
             "1"
           ],
           "following_tokens": []
+        }
+      ],
+      "embedded_component_occurrences": 1,
+      "embedded_documents": 1,
+      "embedded_in_composite_tokens": [
+        {
+          "document": "HT35",
+          "object": "HT35",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "",
+          "token_index": 5,
+          "composite_token": "I-KU-TA",
+          "row": [
+            "I-KU-TA",
+            "CYP",
+            "1"
+          ],
+          "previous_tokens": [
+            "𐄁",
+            "*326",
+            "𐄁"
+          ],
+          "following_tokens": [
+            "CYP",
+            "1",
+            "MI+JA+RU"
+          ]
         }
       ]
     },
@@ -1521,7 +1704,10 @@
             "—"
           ]
         }
-      ]
+      ],
+      "embedded_component_occurrences": 0,
+      "embedded_documents": 0,
+      "embedded_in_composite_tokens": []
     },
     "KI-RI-TA2": {
       "token_occurrences": 2,
@@ -1565,7 +1751,10 @@
             "SA-RA2"
           ]
         }
-      ]
+      ],
+      "embedded_component_occurrences": 0,
+      "embedded_documents": 0,
+      "embedded_in_composite_tokens": []
     },
     "SA-RA2": {
       "token_occurrences": 20,
@@ -1991,6 +2180,33 @@
             "RA2"
           ]
         }
+      ],
+      "embedded_component_occurrences": 1,
+      "embedded_documents": 1,
+      "embedded_in_composite_tokens": [
+        {
+          "document": "HT89",
+          "object": "HT89",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "scribe": "HT Scribe 2",
+          "token_index": 0,
+          "composite_token": "A-SA-RA2",
+          "row": [
+            "A-SA-RA2",
+            "𐄁",
+            "*307",
+            "𐄁",
+            "*305",
+            "23"
+          ],
+          "previous_tokens": [],
+          "following_tokens": [
+            "𐄁",
+            "*307",
+            "𐄁"
+          ]
+        }
       ]
     }
   },
@@ -2013,6 +2229,7 @@
     "The 2021 extended-claim list follows the forms discussed by Kvashilava; zero counts are retained rather than substituted with guessed variants.",
     "KI-RI-SI, KI-RI-TA2 and SA-RA2 are included as separate comparison/control forms, not attributed to Kvashilava's 2015 or 2021 ku-ro/ki-ro derivations.",
     "Source is a digital transcription, not a fresh facsimile re-edition.",
-    "Counts and immediate contexts do not establish lexical meaning or language-family affiliation."
+    "Counts and immediate contexts do not establish lexical meaning or language-family affiliation.",
+    "Embedded component strings are counted separately from standalone transliteration tokens. For example, KU-RO occurs as the final component of PO-TO-KU-RO, and QA-PA3 is transcribed within the composite token *815-QA-PA3 on HT31."
   ]
 }
