@@ -106,5 +106,5 @@ def test_ab81_audit_counts_raw_sign_without_transliteration_labels():
     assert result["document_records_with_AB81"] == 1
     assert result["conventional_KU_label"]["raw_exact_single_glyph_token_count"] == 1
     assert result["conventional_KU_label"]["single_glyph_after_ignoring_loss_mark"] == 1
-    assert result["empty_transliteration_labels"] == 1
+    assert result["empty_transliteration_labels_with_AB81"] == 1
     assert result["transliteration_label_counts"][""] == 1
