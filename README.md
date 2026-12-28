@@ -58,3 +58,7 @@ The Semitic/Tinitic proposal by Tom di Mino is tracked as hypothesis H-006. The 
 - [Structured audit results](results/dimino-hypothesis-audit-2026-12-28.json)
 
 Current lab position: serious testable hypothesis; Semitic identification provisional; Central Semitic/Tinitic assignment unverified; Linear A decipherment not established.
+
+
+- [Strict -TE/-TI distribution audit](docs/MORPHOLOGY_ENDING_AUDIT_2026-12-28.md)
+- [Machine-readable ending audit](results/morphology-ending-audit-2026-12-28.json)
