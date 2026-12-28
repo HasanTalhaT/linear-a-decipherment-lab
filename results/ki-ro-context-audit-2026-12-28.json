@@ -111,5 +111,68 @@
     "owed_gloss": "possible narrower fiscal interpretation in some contexts, not universal translation",
     "kiro_v_kuro": "The data support a contextual contrast in some accounts, but not a single invariant syntactic role.",
     "language_family": "the function of an administrative label does not identify the language family"
+  },
+  "cross_document_reconciliation": {
+    "raw_full_written_KI_RO_tokens": 16,
+    "raw_record_ids": [
+      "HT1",
+      "HT15",
+      "HT30",
+      "HT34",
+      "HT37",
+      "HT55a",
+      "HT88",
+      "HT93b",
+      "HT94b",
+      "HT117a",
+      "HT123+124a",
+      "HT123+124b"
+    ],
+    "raw_record_count": 12,
+    "excluding_HT1_as_probable_KI_DA_RO_name_error": {
+      "tokens": 15,
+      "record_ids": [
+        "HT15",
+        "HT30",
+        "HT34",
+        "HT37",
+        "HT55a",
+        "HT88",
+        "HT93b",
+        "HT94b",
+        "HT117a",
+        "HT123+124a",
+        "HT123+124b"
+      ],
+      "record_count": 11,
+      "physical_objects_after_joining_HT123_faces": 10
+    },
+    "exact_token_cooccurrence": {
+      "TE": [],
+      "SA_RA2": [
+        "HT30",
+        "HT34"
+      ],
+      "KU_RO": [
+        "HT88",
+        "HT94b",
+        "HT117a",
+        "HT123+124a",
+        "HT123+124b"
+      ]
+    },
+    "word_final_TE_not_exact_token": {
+      "HT34": [
+        "DA-JU-TE"
+      ],
+      "HT94b": [
+        "DE-ME-TE"
+      ],
+      "HT117a": [
+        "MA-KA-RI-TE",
+        "TE-JA-RE"
+      ]
+    },
+    "interpretation": "The no-TE finding applies only to a standalone exact token TE. It does not exclude words ending in -TE on three KI-RO tablets. The raw counts reconcile the project's 15 occurrences/10 tablets after excluding HT1 and joining HT123+124a/b. KI-RO/SA-RA2 co-occurrence on HT30/34 and KI-RO/KU-RO co-occurrence on HT88/94b/117a/123a/123b are compatible with an administrative contrast but not proof of translation."
   }
 }
