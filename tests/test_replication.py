@@ -1,0 +1,74 @@
+import json
+
+from linear_a_lab.replication import (
+    audit_a301,
+    hypergeom_distribution,
+    m2_ending_test,
+    parse_inscriptions_map,
+    word_flags,
+)
+
+
+def test_parse_map_data_without_evaluating_javascript():
+    source = '''var inscriptions = new Map([
+      ["DOC1", {"words": ["𐘇", "\\u{10600}"], "transliteratedWords": ["A", "TA"]}],
+      ["DOC2", {"words": ["𐘈"], "transliteratedWords": ["TE"]}],
+    ]);'''
+    docs, duplicates = parse_inscriptions_map(source)
+    assert list(docs) == ["DOC1", "DOC2"]
+    assert docs["DOC1"]["transliteratedWords"] == ["A", "TA"]
+    assert duplicates == []
+
+
+def test_duplicate_map_key_uses_last_value_and_records_duplicate():
+    source = '''var inscriptions = new Map([
+      ["DOC1", {"words": ["𐘇"], "transliteratedWords": ["A"]}],
+      ["DOC1", {"words": ["𐘈"], "transliteratedWords": ["E"]}],
+    ]);'''
+    docs, duplicates = parse_inscriptions_map(source)
+    assert docs["DOC1"]["transliteratedWords"] == ["E"]
+    assert len(duplicates) == 1
+    assert duplicates[0]["document"] == "DOC1"
+    assert duplicates[0]["identical"] is False
+
+
+def test_hypergeometric_distribution_matches_exact_small_case():
+    values = hypergeom_distribution(population=4, successes=2, draws=2)
+    assert values == [1 / 6, 4 / 6, 1 / 6]
+
+
+def test_m2_returns_holm_adjusted_ending_rows():
+    result = m2_ending_test(["A-TE", "KU-TE", "A-TA", "KU-TA", "JA-TI", "PA-TI"])
+    assert result["types"] == 6
+    assert result["tested_signs"] >= 4
+    assert all(0 <= row["p"] <= 1 for row in result["tests"])
+    assert all(0 <= row["holm_p"] <= 1 for row in result["tests"])
+
+
+def test_a301_audit_separates_standalone_and_embedded():
+    docs = {
+        "N1": {
+            "support": "Nodule",
+            "site": "Haghia Triada",
+            "words": ["𐙕"],
+            "transliteratedWords": ["*301"],
+        },
+        "V1": {
+            "support": "Stone vessel",
+            "site": "Iouktas",
+            "words": ["𐘇𐙕𐘮"],
+            "transliteratedWords": ["A-*301-WA"],
+        },
+    }
+    result = audit_a301(docs)
+    assert result["all"]["tokens"] == 2
+    assert result["standalone"]["tokens"] == 1
+    assert result["embedded"]["tokens"] == 1
+    assert result["standalone"]["by_support"]["Nodule"]["tokens"] == 1
+    assert result["embedded"]["by_support"]["Stone vessel"]["tokens"] == 1
+
+
+def test_flags_do_not_assign_a_phonetic_value():
+    flags = word_flags("*301", "𐙕")
+    assert flags == []
+    assert "raw_not_only_linear_a_signs" in word_flags("*301", "𐝫𐙕")
