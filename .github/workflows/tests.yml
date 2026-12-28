@@ -14,4 +14,17 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - run: python -m pip install -e ".[test]"
-      - run: pytest
+      - name: Fetch and verify pinned Linear A corpus
+        run: |
+          curl --location --fail --silent --show-error \
+            "https://raw.githubusercontent.com/mwenge/lineara.xyz/43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a/LinearAInscriptions.js" \
+            --output "$RUNNER_TEMP/LinearAInscriptions.js"
+          echo "4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c  $RUNNER_TEMP/LinearAInscriptions.js" | sha256sum --check
+          echo "LINEAR_A_SOURCE_PATH=$RUNNER_TEMP/LinearAInscriptions.js" >> "$GITHUB_ENV"
+      - name: Run unit and full-corpus regression tests
+        run: pytest
+      - name: Run lexical audit CLI on the pinned corpus
+        run: |
+          linear-a-lexical-audit \
+            --source "$LINEAR_A_SOURCE_PATH" \
+            --output "$RUNNER_TEMP/comparative-anchor-frequencies.json"
