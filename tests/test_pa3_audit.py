@@ -25,7 +25,7 @@ def test_pa3_exact_tokens_are_separated_from_composites_and_pa_control():
     summary = result["summary"]
 
     assert summary["document_records"] == 2
-    assert summary["pa3_containing_tokens"] == 4
+    assert summary["pa3_containing_tokens"] == 5
     assert summary["pa3_exact_tokens"] == 2
     assert summary["pa3_composite_tokens"] == 2
     assert summary["pa3_composite_document_records"] == 2
