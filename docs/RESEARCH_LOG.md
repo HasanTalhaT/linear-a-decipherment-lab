@@ -284,3 +284,12 @@ Read Montecchi (2010, pp.316–317) and Schrijver (2014, §2.2.2, note 7). Peruz
 The arithmetic identity 100 - 70 = 30 is therefore conditional on both the GORILA cancellation reading and the assumption that PA₃ marks received delivery. If the quantity is 37, the simple shortfall equation is off by 7; if PA₃ is direction-neutral, the numerals alone do not determine "delivered" versus "sent out". HT34 is retained as suggestive contextual support for an administrative balance/shortfall function, not proof that KI-RO universally means "owed".
 
 See docs/HT34_PA3_KI-RO_EPIGRAPHIC_AUDIT_2026-12-28.md and results/ht34-pa3-ki-ro-audit-2026-12-28.json.
+
+
+## 2026-12-28 — PA₃/AB56 context matrix and PA/AB03 sign control
+
+Compared Montecchi's transaction-sign discussion with object-level transcription layouts for HT 8a, HT 9b, HT 34, HT 93a and HT 132. A necessary graphemic control emerged: PA₃ is AB56, while PA is AB03; both occur on HT 8a. Treating all Latin "PA" transliterations as one group would merge distinct signs.
+
+The selected AB56 contexts are heterogeneous: HT8a.1 after OLE+KI 10; HT9b.1 isolated at the opening of side b; HT34.6 between SA+MU+KU 100 and 70; HT93a.1 both within PA₃-NI-NA and separately after GRA; HT132.2 between a livestock quantity and *305 1. The uses are compatible with a transaction/category marker, but no common incoming/outgoing direction is established. AB03 controls in HT8a.2 and HT10a.3 are excluded from the PA₃ sample.
+
+The next reproducible test is an exhaustive AB56-only corpus scan with positional classes, retaining compound-internal occurrences separately from standalone tokens, then comparing the distribution with AB03 and TE. See docs/PA3_AB56_CONTEXT_AUDIT_2026-12-28.md and results/pa3-ab56-context-audit-2026-12-28.json.
