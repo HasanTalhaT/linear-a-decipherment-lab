@@ -1,0 +1,97 @@
+"""Corpus-wide audit of lexical forms used in comparative decipherment proposals.
+
+The module counts exact normalized transliteration strings in the pinned source.
+It does not infer language, morphemes, or meanings from the strings.
+"""
+from __future__ import annotations
+
+from collections import Counter, defaultdict
+from typing import Any
+
+from .replication import normalize_label, object_id, parse_inscriptions_map, verify_source
+
+CANDIDATE_FORMS = (
+    "KU-RO",
+    "PO-TO-KU-RO",
+    "KI-RO",
+    "KI-RI-SI",
+    "KI-RI-TA2",
+    "SA-RA2",
+)
+
+
+def audit_candidate_tokens(docs: dict[str, dict]) -> dict[str, Any]:
+    """Count a fixed list of proposed Kartvelian/Semitic anchor forms."""
+    result: dict[str, Any] = {}
+    for form in CANDIDATE_FORMS:
+        occurrences = []
+        for doc_id, doc in docs.items():
+            labels = [normalize_label(token) for token in doc["transliteratedWords"]]
+            for index, label in enumerate(labels):
+                if label != form:
+                    continue
+
+                # Preserve the transcription row and adjacent tokens; do not
+                # perform lexical segmentation or translate any neighbouring item.
+                row_start = index
+                while row_start > 0 and labels[row_start - 1] != "\\n":
+                    row_start -= 1
+                row_end = index + 1
+                while row_end < len(labels) and labels[row_end] != "\\n":
+                    row_end += 1
+
+                previous = []
+                for pos in range(index - 1, -1, -1):
+                    if labels[pos] != "\\n":
+                        previous.append(labels[pos])
+                        if len(previous) == 3:
+                            break
+                following = []
+                for pos in range(index + 1, len(labels)):
+                    if labels[pos] != "\\n":
+                        following.append(labels[pos])
+                        if len(following) == 3:
+                            break
+
+                occurrences.append({
+                    "document": doc_id,
+                    "object": object_id(doc_id),
+                    "site": doc.get("site"),
+                    "support": doc.get("support"),
+                    "scribe": doc.get("scribe"),
+                    "token_index": index,
+                    "row": labels[row_start:row_end],
+                    "previous_tokens": list(reversed(previous)),
+                    "following_tokens": following,
+                })
+
+        result[form] = {
+            "token_occurrences": len(occurrences),
+            "document_records": len({item["document"] for item in occurrences}),
+            "physical_objects_after_face_join": len({item["object"] for item in occurrences}),
+            "sites": dict(Counter(item["site"] for item in occurrences)),
+            "occurrences": occurrences,
+        }
+
+    return {
+        "fixed_candidate_forms": list(CANDIDATE_FORMS),
+        "forms": result,
+        "limits": [
+            "Counts are exact normalized transliteration strings, not secure phonetic readings.",
+            "Subscript numerals are normalized to ASCII digits for matching (e.g. SA-RA₂ -> SA-RA2).",
+            "The source transcription is a digital edition, not a fresh facsimile re-edition.",
+            "Counts and immediate context do not establish lexical meaning or language affiliation.",
+            "The candidate list originates in published proposals and is not a blind or exhaustive lexicon.",
+        ],
+    }
+
+
+def audit_source(source_data: bytes) -> dict[str, Any]:
+    """Verify provenance, parse the pinned source data, and count candidate tokens."""
+    provenance = verify_source(source_data)
+    docs, duplicates = parse_inscriptions_map(source_data.decode("utf-8"))
+    result = audit_candidate_tokens(docs)
+    result["source"] = provenance
+    result["duplicate_record_keys"] = duplicates
+    result["document_records"] = len(docs)
+    return result
