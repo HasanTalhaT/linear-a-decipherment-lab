@@ -206,6 +206,74 @@ def format_quantity(value: Fraction) -> str:
     return (str(int(whole)) + "+" if whole else "") + f"{part.numerator}/{part.denominator}"
 
 
+def audit_kiro_unit_rosters(docs: dict[str, dict]) -> dict[str, Any]:
+    """Test KI-RO-headed name lists against a subsequent KU-RO headcount."""
+    matches = []
+    candidates = []
+    for doc_id, doc in docs.items():
+        rows = aligned_rows(doc)
+        if rows is None:
+            continue
+        ki_positions = [
+            i for i, row in enumerate(rows)
+            if any(token["label"] == "KI-RO" for token in row)
+        ]
+        for ki_index in ki_positions:
+            ku_index = next(
+                (
+                    i for i in range(ki_index + 1, len(rows))
+                    if any(token["label"] == "KU-RO" for token in rows[i])
+                ),
+                None,
+            )
+            if ku_index is None:
+                continue
+            entries = []
+            for row in rows[ki_index + 1:ku_index]:
+                labels = [token["label"] for token in row]
+                if len(row) != 2 or raw_integer(row[1]["raw"]) != 1:
+                    continue
+                if not is_lexical(labels[0]):
+                    continue
+                entries.append(labels[0])
+            total = next(
+                (
+                    raw_integer(token["raw"])
+                    for token in rows[ku_index]
+                    if token["label"] == "KU-RO"
+                    for following in rows[ku_index]
+                    if following["label"].isdigit()
+                    for token in [following]
+                ),
+                None,
+            )
+            row = {
+                "document": doc_id,
+                "object": object_id(doc_id),
+                "site": doc.get("site"),
+                "scribe": doc.get("scribe"),
+                "KI_RO_row": [token["label"] for token in rows[ki_index]],
+                "KU_RO_row": [token["label"] for token in rows[ku_index]],
+                "one_unit_entries": entries,
+                "entry_count": len(entries),
+                "KU_RO_total": total,
+                "count_equals_total": total is not None and len(entries) == total,
+            }
+            candidates.append(row)
+            if row["count_equals_total"]:
+                matches.append(row)
+    return {
+        "candidate_documents": candidates,
+        "exact_unit_roster_closures": matches,
+        "interpretive_caution": (
+            "Exact agreement between one-unit entries and KU-RO is compatible "
+            "with a headcount, but does not by itself prove that KI-RO means "
+            "'missing personnel'. The interpretation also depends on headings, "
+            "tablet layout and the broader administrative context."
+        ),
+    }
+
+
 def audit_kiro_document_contexts(docs: dict[str, dict]) -> dict[str, Any]:
     """Cross-tab full KI-RO documents against KU-RO, exact TE and SA-RA2."""
     rows = []
@@ -418,6 +486,7 @@ def audit_accounting(source_data: bytes) -> dict[str, Any]:
         },
         "single_KI_usage": audit_single_ki_usage(docs),
         "KI_RO_document_contexts": audit_kiro_document_contexts(docs),
+        "KI_RO_unit_rosters": audit_kiro_unit_rosters(docs),
         "KI-RO": {
             "eligible_positions": positions("KI-RO"),
             "terminal_break_positions_excluded_from_strict_sample": terminal_break_quantity_positions(docs, "KI-RO"),
