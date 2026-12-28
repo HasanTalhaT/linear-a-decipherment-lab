@@ -273,3 +273,14 @@ A closer reading of Kvashilava 2015 pp.147–148 materially improves the analysi
 The corresponding KI derivation is CK *ḳel-/*ḳal- > reduced *ḳl-/*ḳil- plus *-w-ej/*-w-aj, yielding *ḳil-oj. In a *ḳ-l-w sequence, *l is between consonantal elements and the documented Zan *l > *r / C_C change can yield the R variant; a lateral value can yield the L alternative. The final Linear A sign is not unambiguously fixed because the Linear B comparison gives RO and Cypriot comparison gives LO.
 
 This means K15 (2015 intermediate zero-grade/reduced-root derivation) and K21 (2021 canonical vocalized *kur-oj/*kir-oj forms) should be treated as linked representational stages, not as separate hypotheses that necessarily disagree. The bridge is plausible and stated, but the vowel reflex conditioning, final *j orthography, Linear A K-series neutralization of ejectivity, and RO/LO value need independent controls beyond the selected pair.
+
+
+## 2026-12-28 — HT34.6 PA₃ / KI-RO 30-versus-37 audit
+
+Compared GORILA I p.65, lineara.xyz's raw transcription, the Ariana Project, SigLA as reproduced by lineara.eu, and the current Plasma/Ya Diktu transcription. GORILA reads KI-RO 30 with an erased/cancelled 7; lineara.xyz and Ariana preserve 37; SigLA's terminal quantity is uncertain; Plasma/Ya Diktu follows 30⟦7⟧. The digit sequence cannot be settled from the online low-resolution image alone.
+
+Read Montecchi (2010, pp.316–317) and Schrijver (2014, §2.2.2, note 7). Peruzzi's interpretation treats PA₃ as incoming delivery and reads 100 expected, 70 delivered, 30 missing. Killen questioned the 30/37 reading. Montecchi notes mixed uses of PA₃ and cautions that its function may not be univocal; Schoep rejects a direct identification with Mycenaean a-pu-do-si on HT9b grounds, while Schrijver considers the objection too strong but does not establish direction. Schrijver also discusses possible correction stages in the numeral sequence.
+
+The arithmetic identity 100 - 70 = 30 is therefore conditional on both the GORILA cancellation reading and the assumption that PA₃ marks received delivery. If the quantity is 37, the simple shortfall equation is off by 7; if PA₃ is direction-neutral, the numerals alone do not determine "delivered" versus "sent out". HT34 is retained as suggestive contextual support for an administrative balance/shortfall function, not proof that KI-RO universally means "owed".
+
+See docs/HT34_PA3_KI-RO_EPIGRAPHIC_AUDIT_2026-12-28.md and results/ht34-pa3-ki-ro-audit-2026-12-28.json.
