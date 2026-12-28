@@ -166,3 +166,42 @@ def test_kiro_context_audit_separates_exact_te_from_final_te_words():
     assert result["cooccurrence"]["final_TE_word_documents"] == ["HT94b"]
     assert result["cooccurrence"]["SA_RA2_documents"] == ["HT30"]
     assert result["cooccurrence"]["KU_RO_documents"] == ["HT94b"]
+
+
+def test_kiro_unit_rosters_close_against_kuro_headcount():
+    from linear_a_lab.accounting import audit_kiro_unit_rosters
+
+    kiro = chr(0x10638) + chr(0x10601)
+    kuro = chr(0x10642) + chr(0x10601)
+    docs = {
+        "HT88": {
+            "site": "Haghia Triada",
+            "scribe": "HT Scribe 7",
+            "transliteratedWords": [
+                "KI-RO", "\\n",
+                "KU-PA3-PA3", "1", "\\n",
+                "KA-JU", "1", "\\n",
+                "KU-PA3-NU", "1", "\\n",
+                "PA-JA-RE", "1", "\\n",
+                "SA-MA-RO", "1", "\\n",
+                "DA-TA-RE", "1", "\\n",
+                "KU-RO", "6", "\\n",
+            ],
+            "words": [
+                kiro, "\\n",
+                chr(0x10600), _aegean_integer(1), "\\n",
+                chr(0x10601), _aegean_integer(1), "\\n",
+                chr(0x10602), _aegean_integer(1), "\\n",
+                chr(0x10603), _aegean_integer(1), "\\n",
+                chr(0x10604), _aegean_integer(1), "\\n",
+                chr(0x10605), _aegean_integer(1), "\\n",
+                kuro, _aegean_integer(6), "\\n",
+            ],
+        }
+    }
+    result = audit_kiro_unit_rosters(docs)
+    assert len(result["exact_unit_roster_closures"]) == 1
+    row = result["exact_unit_roster_closures"][0]
+    assert row["entry_count"] == 6
+    assert row["KU_RO_total"] == 6
+    assert row["count_equals_total"] is True
