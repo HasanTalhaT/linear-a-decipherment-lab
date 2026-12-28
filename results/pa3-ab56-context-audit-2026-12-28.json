@@ -1,73 +1,72 @@
 {
+  "schema_version": 2,
   "audit_id": "LA-LAB-PA3-AB56-CONTEXT-2026-12-28-001",
   "date": "2026-12-28",
-  "scope": "selected attested contexts; not a complete all-corpus autopsy",
-  "sign_distinction": {
-    "PA3": "AB56",
-    "PA": "AB03",
-    "merged_in_search": false
+  "source_scan": "results/pa3-ab56-full-corpus-scan-2026-12-28.json",
+  "source_commit": "43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a",
+  "summary": {
+    "source_document_records": 1721,
+    "exact_PA3_tokens": 5,
+    "exact_PA3_document_records": 5,
+    "composite_PA3_tokens": 41,
+    "composite_PA3_document_records": 34,
+    "exact_PA_tokens_AB03_control": 16
   },
-  "records": [
+  "exact_PA3_contexts": [
     {
-      "tablet": "HT8a.1",
-      "sign": "AB56",
-      "role_candidate": "isolated after OLE+KI 10, before following recipient/quantity list",
-      "direction": "unknown"
+      "tablet": "HT9b",
+      "context": "PA3 at beginning of side b before divider and WA-JA-PI",
+      "status": "standalone in word layer; relation to following list disputed"
     },
     {
-      "tablet": "HT9b.1",
-      "sign": "AB56",
-      "role_candidate": "isolated at opening of side b",
-      "direction": "unknown",
-      "caveat": "rule-line separation from body is used by Schoep against direct a-pu-do-si identification"
+      "tablet": "HT34",
+      "context": "SA+MU+KU 100; PA3 70; KI-RO 37 in raw token layer",
+      "status": "transaction context; PA3 direction and KI-RO numeral disputed"
     },
     {
-      "tablet": "HT34.6",
-      "sign": "AB56",
-      "role_candidate": "between SA+MU+KU 100 and quantity 70",
-      "direction": "unknown",
-      "caveat": "terminal KI-RO amount is disputed 30⟦7⟧ versus 37"
+      "tablet": "HT103",
+      "context": "U-TA2 / NI 40; PA3 before DA-KU-SE-NE and quantities",
+      "status": "word boundary uncertain; separate-proclitic/relational-marker possibility"
     },
     {
-      "tablet": "HT93a.1",
-      "sign": "AB56",
-      "role_candidate": "one occurrence in PA3-NI-NA, one after GRA",
-      "direction": "unknown",
-      "caveat": "must distinguish compound-internal occurrence from isolated sign"
+      "tablet": "HT132",
+      "context": "*22F 27; PA3; *305 1",
+      "status": "standalone in word layer; category/transaction relation possible"
     },
     {
-      "tablet": "HT132.2",
-      "sign": "AB56",
-      "role_candidate": "between livestock count 27 and *305 1",
-      "direction": "unknown",
-      "caveat": "tablet fragmentary"
+      "tablet": "ARKH1b",
+      "context": "PA3 after damaged A...JA-RE 3; line 3 lost",
+      "status": "epigraphically preferred over NU; context insufficient"
     }
   ],
-  "controls": [
+  "segmentation_controls": [
     {
-      "tablet": "HT8a.2",
-      "sign": "AB03",
-      "reading": "PA 3J",
-      "caveat": "not an AB56/PA3 occurrence"
+      "tablet": "HT8a",
+      "pinned_word_layer": "PA3-KA-RA-TI",
+      "interpretation": "not an uncontested standalone transaction marker"
     },
     {
-      "tablet": "HT10a.3",
-      "sign": "AB03",
-      "reading": "PA | DA-RE 16J",
-      "caveat": "not an AB56/PA3 occurrence"
+      "tablet": "HT93a",
+      "pinned_word_layer": [
+        "PA3-NI-NA",
+        "GRA-PA3"
+      ],
+      "interpretation": "one phonetic-looking compound and one GRA/PA3 combination; segmentation differs across source presentations"
+    },
+    {
+      "tablet": "HT8a",
+      "control_sign": "PA",
+      "identity": "AB03",
+      "interpretation": "separate sign from PA3/AB56"
     }
   ],
-  "provisional_function": "context-sensitive transaction/category marker",
+  "provisional_function": "rare context-sensitive administrative/relational or transaction-category marker",
   "directional_meaning_established": false,
   "lexical_translation_established": false,
-  "sources": [
-    "https://www.academia.edu/426326/Note_danalisi_testuale_delle_tavolette_in_lineare_A_di_Haghia_Triada",
-    "https://www.academia.edu/38399897/Fractions_and_food_rations_in_Linear_A",
-    "https://lineara.eu/documents/HT-8a/",
-    "https://lineara.eu/documents/HT-9b/",
-    "https://lineara.eu/documents/HT-34/",
-    "https://lineara.eu/documents/HT-93a/",
-    "https://lineara.eu/documents/HT-132/",
-    "https://lineara.eu/documents/HT-10a/"
+  "limits": [
+    "String-level scan of transliteratedWords, not sign-level paleographic audit.",
+    "A composite token can include AB56 without being a standalone transaction marker.",
+    "Line breaks do not prove word boundaries.",
+    "PA and PA3 remain separate graphemic classes."
   ]
 }
