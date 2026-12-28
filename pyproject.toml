@@ -18,6 +18,7 @@ test = ["pytest>=8.0"]
 [project.scripts]
 linear-a-lab = "linear_a_lab.cli:main"
 linear-a-replicate = "linear_a_lab.replication:main"
+linear-a-accounting = "linear_a_lab.accounting:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
