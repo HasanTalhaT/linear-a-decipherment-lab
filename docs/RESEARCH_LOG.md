@@ -164,3 +164,14 @@ The cross-tab gives:
 - exact TE-token absence does not mean -TE is absent from words on the same tablets: HT34 has DA-JU-TE; HT94b DE-ME-TE; HT117a MA-KA-RI-TE and TE-JA-RE.
 
 The no-TE result therefore needs a precise operational definition: TE as a separate logogram/administrative label, not TE as a word-final transliteration group. The same-document SA-RA₂ and KU-RO overlaps support an administrative contrast hypothesis, but exact syntactic/column structure must be inspected before assigning paid-in, due, deficit or total meanings. See docs/KI-RO_DEFICIT_CONTEXT_AUDIT_2026-12-28.md and results/ki-ro-context-audit-2026-12-28.json.
+
+## 2026-12-28 — KI-RO personnel roster count closure
+
+A separate structural test was run on the three KI-RO headings followed by KU-RO totals identified by Uchitel (2002–2003, pp.84–85). The rule was fixed in advance for this test: between a KI-RO heading and the next KU-RO row, count rows with one alphabetic multi-sign label followed by the Aegean numeral 1; compare that count with the KU-RO numeral.
+
+All three tablet records close exactly:
+- HT88: six entries (KU-PA3-PA3, KA-JU, KU-PA3-NU, PA-JA-RE, SA-MA-RO, DA-TA-RE) and KU-RO 6.
+- HT94b: five entries (TU-MA, PA-TA-NE, DE-DI, KE-KI-RU, SA-RU) and KU-RO 5.
+- HT117a: ten entries (U-SU, MI-TU, KU-RA-MU, MA-RU, KU-PA3-NU, TU-JU-MA, U-DI-MI, MI-RU-TA-RA-RE, TE-JA-RE, NA-DA-RE) and KU-RO 10.
+
+This reproduces the count relation in Uchitel's paper and strengthens the personnel-list/deficit interpretation. The arithmetic establishes only that the listed one-unit entries equal the final total. Interpreting those people as absent workers depends on the separate KA-PA roster on HT94a and the wider tablet structure. It does not prove a universal meaning for KIRO in HT123 commodity accounts.
