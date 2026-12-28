@@ -66,3 +66,11 @@ Third-party transcriptions, photographs, drawings and databases retain their own
 - LinearA.eu, A301 sign register. Its logogram label and proposed values are a secondary classification; the page itself cautions that source proposals have not been checked against all objects: https://lineara.eu/signs/A301/
 - SigLA paleographic database: https://sigla.phis.me/
 - Brent Davis, “Linear A Morphology,” in *Undeciphered Aegean Scripts*, Cambridge University Press, 2026, pp. 171–204: https://doi.org/10.1017/9781009562331.005
+
+## KI-RO accounting interpretations
+
+- Ruth Palmer, “Linear A Commodities: A Comparison of Resources,” *Politeia: Society and State in the Aegean Bronze Age*, Aegaeum 12 (1995), pp. 134–144. Especially p. 137 n.16: an “owing” analogy is possible in some contexts but not all; p. 141 discusses HT 118 and leaves KI-RO unresolved. PDF: https://electronicsandbooks.com/edt/manual/Magazine/A/Aegaeum%20US/Aegaeum%2012%20%281995%29.%20Politeia.%20Society%20and%20State%20in%20the%20Aegean%20Bronze%20Age/Palmer.pdf
+- Roland Cash and Evelyne Cash, “La tablette HT 123: une comptabilité en linéaire A,” *Kadmos* 50 (2012), 33–62, DOI: https://doi.org/10.1515/KADMOS.2011.000
+- Michele Corazza, Silvia Ferrara, Barbara Montecchi, Fabio Tamburini and Miguel Valério, “The mathematical values of fraction signs in the Linear A script,” *Journal of Archaeological Science* 125 (2021), 105214. Explicitly excludes HT 123b from its fraction sample because of doubtful readings and scribal errors: https://doi.org/10.1016/j.jas.2020.105214
+- Unicode Consortium, Linear A block, fraction/compound fraction chart: U+1074E A711 X is named but no mathematical value is assigned: https://unicode.org/Public/18.0.0/charts/nameslist/10600/
+- Plasma/Ya Diktu's [HT 123+124a page](https://linear-a.ai/inscriptions/tpl-ht-123/) and [HT 123+124b page](https://linear-a.ai/texts/HT123~2B124b/) carry a project-specific “owed” gloss; treat as proposed interpretation, not an independent decipherment.
