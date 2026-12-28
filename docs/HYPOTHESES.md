@@ -170,3 +170,34 @@ The expansion should not be generalized automatically. Montecchi is summarized a
 See [single-KI context audit](SINGLE_KI_CONTEXT_AUDIT_2026-12-28.md) and its machine-readable counts in `results/single-KI-context-audit-2026-12-28.json`.
 
 **New cross-document control (2026-12-28):** the pinned full corpus contains 16 raw KI-RO tokens in 12 record IDs. Excluding HT1, which Uchitel (2002–2003, p.84 n.9) considers a likely spelling error for KI-DA-RO, leaves 15 tokens; joining HT123+124a/b leaves ten physical objects, matching the current Ya Diktu page's count. No KI-RO record contains a standalone exact token TE, but some contain words ending in -TE (DA-JU-TE, DE-ME-TE, MA-KA-RI-TE). KI-RO shares a tablet with SA-RA₂ on HT30/HT34 and with KU-RO on HT88/HT94b/HT117a/HT123a/HT123b. This supports a possible administrative contrast but does not translate the labels. See [the deficit context audit](KI-RO_DEFICIT_CONTEXT_AUDIT_2026-12-28.md).
+
+
+## H-011 — KU-RO may be related to Semitic kl/kull, but loanword and chance remain live alternatives
+
+**Status:** plausible lexical comparison; genetic relationship not established.
+
+Linear A `KU-RO` has a secure administrative function as a total/summation marker. The comparison with Semitic `kl/kull` (“all, total”) is formally and semantically attractive and was already discussed by Meriggi and later Semitic interpreters. Duhoux (2012) argues that three explanations remain possible: chance resemblance, borrowing, or inherited lexical relationship. A loan is historically possible and would not make Linear A a Semitic language. A genetic relationship would require regular sound correspondences and additional independent Semitic isoglosses across the full corpus.
+
+The compound `PO-TO-KU-RO` is a key control: the first element `PO-TO-` has not been satisfactorily explained by the simple Semitic comparison. The possibility of a hybrid compound cannot be excluded, but it is an extra assumption, not a demonstrated analysis.
+
+**Tests:** establish the phonetic value of each sign independently; freeze the allowed correspondence set; compare a full, blind Linear A lexicon against Semitic and non-Semitic null vocabularies; test morphology and syntax, not only semantic anchors; account for `PO-TO-KU-RO` and votive texts; distinguish cognate from loanword scenarios.
+
+**Falsification/refinement:** the genetic Semitic hypothesis weakens if the proposed correspondences fail on other independently identified lexical items or if `PO-TO-` and the wider corpus remain unexplained. A loanword hypothesis remains possible even if the genetic hypothesis fails.
+
+See [Semitic and Kartvelian comparison audit](KU-RO_SEMITIC_AND_KARTVELIAN_AUDIT_2026-12-28.md) and [full-corpus anchor counts](../results/comparative-anchor-frequencies-2026-12-28.json).
+
+## H-012 — Common Kartvelian *kṛ-oj / *ḱil-oj as a source for KU-RO / KI-RO
+
+**Status:** substantive comparative hypothesis; not independently validated as a decipherment.
+
+Kvashilava (2015, pp.139–160; 2021, *Pro Georgia* 31, pp.83–100) proposes `KU-RO` from Common Kartvelian `*kṛ-oj` (“bind, gather, collect, add”) and `KI-RO` from `*ḱil-oj` (“fault, defect, lessen, subtract”), using a root-plus-suffix analysis with `*-oj` and the Kartvelian principle of monovocalism. The 2021 article extends the proposal to `PO-TO-KU-RO`, `PA-I-TO`, `KU-KU-DA-RA`, `MA-KA-RI-TE`, `KA-TI`, `KA-DI` and `QA-PA3`.
+
+The pinned corpus count is uneven: `KU-RO` 37 tokens/29 joined objects; `KI-RO` 16/11 (15/10 if HT1 is excluded as a likely KI-DA-RO personal-name error); `PO-TO-KU-RO` 2/2; `PA-I-TO` 2/2; `KU-KU-DA-RA` 1/1; `MA-KA-RI-TE` 2/2; `KA-TI` 1/1; `KA-DI` 2/2; `QA-PA3` 0. The forms `KI-RI-SI`, `KI-RI-TA2` and `SA-RA2` are retained as separate comparison targets, not silently added to Kvashilava's derivation; their counts are 1, 2 and 20 respectively.
+
+The proposal has genuine strengths: it attempts to explain a morphological pair, offers a compositional analysis for `PO-TO-KU-RO`, and makes wider predictions about names and vessel terms. Its main vulnerabilities are the dependence on Linear B/Cypriot sign values, several phonological alternations and reduced-grade rules that need to be fixed in advance, rare or absent proposed words, and the lack of independent decoding of a broad held-out corpus. Some of the roots cited by Kvashilava are also compared in his own article with Indo-European, Afroasiatic/Semitic and Nostratic reconstructions; therefore their semantics are not uniquely Kartvelian fingerprints.
+
+**Tests:** freeze the sign values and all sound changes before scoring; require `*-oj` and the proposed root grades to recur in predictable environments; test every cited name and vessel form against original facsimiles; retain absent forms as absent; compare held-out administrative and votive texts; use frequency-preserving permutation baselines and independent blind readers.
+
+**Falsification/refinement:** the Kartvelian model weakens if its fixed correspondence rules fail on unseen words, if the proposed names/vessel forms lack the predicted contexts, or if the analysis requires a different ad hoc phonological exception for each token. It strengthens if the same frozen rules decode an independent held-out sample, including syntax-rich votive texts.
+
+See [Semitic and Kartvelian comparison audit](KU-RO_SEMITIC_AND_KARTVELIAN_AUDIT_2026-12-28.md) and the [reproducible frequency result](../results/comparative-anchor-frequencies-2026-12-28.json).
