@@ -249,3 +249,18 @@ A source-date correction: KU-TA = Cyt[a]ea is in Kvashilava's 2018 conference ab
 The correspondence ledger is not a conclusion that the proposal is wrong. It is a constraint set. A fair next test is a blind held-out evaluation under fixed rules; if the model needs new optional changes for each unseen word, it fails its own predictive standard.
 
 See docs/KARTVELIAN_CORRESPONDENCE_LEDGER_2026-12-28.md and results/kartvelian-correspondence-ledger-2026-12-28.json.
+
+
+## 2026-12-28 — Corrected Kartvelian sound-law assessment
+
+A source-level check against Gamkrelidze (2008), Butskhrikidze (2002) and Kvashilava's 2016 exposition corrected the preliminary description of the Kartvelian proposal. The central historical processes are not arbitrary:
+- Proto-Kartvelian sonants have syllabic and nonsyllabic allophones, including *r̥ and *l̥ in defined phonetic positions (Gamkrelidze 2008, pp.155–156; Butskhrikidze 2002, pp.89–91).
+- The principle of monovocalism is an established but conditioned nominal ablaut system. State 1 has full-grade root + zero/reduced suffix; State 2 has zero/reduced root + full-vowel suffix; alternations are associated with nominal case paradigms (Gamkrelidze & Machavariani 1965, pp.259, 279, 283, 309; Kvashilava 2016, pp.111–113).
+- Zan *l > *r is explicitly conditioned to the C_C environment and illustrated by CK *ḳl-d-aw > Zan *ḳr-d-ow (Gamkrelidze & Machavariani 1965, p.95; Kvashilava 2015, p.152 n.23).
+- Later CK *o is rare; much of it is attributed to *we/*wa sequences (Gamkrelidze & Machavariani 1965, pp.366–368; Kvashilava 2016, p.111 n.4).
+
+The root families *ḳar-/*ḳr- “bind/gather” and *ḳel-/*ḳal-/*ḳil-/*ḳl- “lack/defect/lessen” are themselves supported by Georgian, Svan, Megrelian and Laz forms in the comparative literature. The proposal therefore has stronger internal Kartvelian linguistics than an initial “flexible sound changes” summary allowed.
+
+What remains unproved is the Linear A application: how the conventional LA syllabograms KU/KI represent CK syllabic sonants; how an LA K-series value maps to a glottalized/ejective CK *ḳ; whether the shared sign traditionally read RO can instead be LO in a specific, independently justified environment; and whether each application satisfies the relevant phonological and nominal-morphological conditions. The semantic roots also have Indo-European/Pre-Greek or Afroasiatic/Semitic/Nostratic parallels cited in Kvashilava's own 2015 paper, so they are not family-exclusive matches.
+
+See docs/KARTVELIAN_PHONOLOGICAL_EVIDENCE_AUDIT_2026-12-28.md and results/kartvelian-correspondence-ledger-2026-12-28.json.
