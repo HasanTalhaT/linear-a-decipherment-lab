@@ -20,10 +20,12 @@
 - `raw`: exact input form; never overwritten.
 - `comparison_form`: Unicode-normalized, uppercased form with square brackets removed for matching only.
 - `has_editorial_brackets`, `has_question_mark`, `has_underdot`, `has_ellipsis`: independent uncertainty flags.
-- `has_special_sign`, `has_logogram_separator`: markers for groups that must not enter the strict syllabic suffix sample.
-- `is_strict_syllabic_candidate`: at least two alphabetic CV-like segments, no editorial uncertainty, no special-sign notation, no logogram separator and no numeral.
+- `has_special_sign`, `has_logogram_separator`: markers for groups that must not enter the strict alphabetic multi-sign sample.
+- `is_strict_alphabetic_multisign_string`: at least two alphabetic hyphen-separated groups, no editorial uncertainty, no special-sign notation, no logogram separator and no numeral.
 
 The comparison key is not a new reading. It is a convenience index. Question marks, ellipses, special signs and uncertainty metadata are retained.
+
+**Important limitation:** the strict multi-sign filter is only a structural filter over transliteration strings. The transcription alphabet is not a phonological analysis. This filter does not prove that any group is a syllabogram or a CV syllable, and it may retain logographic or otherwise non-phonetic forms. Its counts must not be described as counts of syllabic words.
 
 ## Counting rules
 
