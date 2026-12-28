@@ -1,0 +1,154 @@
+{
+  "audit_id": "LA-LAB-MORPH-END-2026-12-28-001",
+  "date": "2026-12-28",
+  "source": {
+    "repo": "plasma-ai/kaphtor",
+    "path": "data/linear-a/translations.json",
+    "blob_sha": "9d4d94181d9bbc94215bc0c278cd289d100e08bd"
+  },
+  "method": {
+    "normalization": "NFKC, Unicode dash normalization, uppercase, remove square brackets and whitespace for comparison only",
+    "strict_sample": "at least two alphabetic transliteration groups; excludes restoration brackets, question marks, underdots, ellipses, special signs, logogram separators and one-sign groups",
+    "glosses_or_proposed_readings_used": false
+  },
+  "counts": {
+    "document_records": 716,
+    "token_records": 2208,
+    "unique_comparison_forms": 1054,
+    "previous_baseline_reported_forms": 1052,
+    "normalization_discrepancy": "unresolved; same source snapshot and documented comparison normalization must be traced before final publication",
+    "strict_syllabic_tokens": 732,
+    "strict_syllabic_unique_forms": 508
+  },
+  "endings": [
+    {
+      "ending": "RO",
+      "tokens": 65,
+      "documents": 55,
+      "distinct_preceding_strings": 17,
+      "site_counts": {
+        "Haghia Triada": 54,
+        "Arkhanes": 2,
+        "Zakros": 2,
+        "Khania": 2,
+        "Syme": 1,
+        "Inatos": 1,
+        "Kamilari": 1,
+        "Gournia": 1,
+        "Phaistos": 1
+      }
+    },
+    {
+      "ending": "TE",
+      "tokens": 35,
+      "documents": 34,
+      "distinct_preceding_strings": 24,
+      "site_counts": {
+        "Haghia Triada": 9,
+        "Zakros": 5,
+        "Iouktas": 3,
+        "Khania": 3,
+        "Syme": 2,
+        "Arkhalkhori": 2,
+        "Palaikastro": 2
+      }
+    },
+    {
+      "ending": "NA",
+      "tokens": 35,
+      "documents": 33,
+      "distinct_preceding_strings": 29,
+      "site_counts": {
+        "Haghia Triada": 20,
+        "Zakros": 4,
+        "Palaikastro": 3,
+        "Knossos": 2,
+        "Petras": 2
+      }
+    },
+    {
+      "ending": "TI",
+      "tokens": 33,
+      "documents": 26,
+      "distinct_preceding_strings": 28,
+      "site_counts": {
+        "Haghia Triada": 19,
+        "Knossos": 5,
+        "Palaikastro": 2
+      }
+    },
+    {
+      "ending": "RE",
+      "tokens": 32,
+      "documents": 27,
+      "distinct_preceding_strings": 22
+    },
+    {
+      "ending": "RA",
+      "tokens": 31,
+      "documents": 29,
+      "distinct_preceding_strings": 25
+    }
+  ],
+  "te_ti_same_preceding_string": [
+    {
+      "stem": "TA-NA",
+      "TE": {
+        "tokens": 1,
+        "documents": [
+          "ZA10a"
+        ],
+        "site": "Zakros",
+        "support": "Tablet"
+      },
+      "TI": {
+        "tokens": 4,
+        "documents": [
+          "HT7a",
+          "HT10b",
+          "HT49a",
+          "HT98a"
+        ],
+        "site": "Haghia Triada",
+        "support": "Tablet"
+      }
+    }
+  ],
+  "context": {
+    "ZA10a": [
+      "TA-NA-TE",
+      "PA",
+      "A-KU-MI-NA",
+      "A-TA-NA-TE",
+      "A-MI-DA-U",
+      "A-DU-KU-MI-NA",
+      "DA-I-PI-TA",
+      "DU-RE-ZA-SE"
+    ],
+    "HT10b": [
+      "U-TI",
+      "DA-RE",
+      "TA-RI-NA",
+      "*312-TA",
+      "KA-SA-RU",
+      "TA-NA-TI"
+    ]
+  },
+  "interpretation": {
+    "status": "candidate ending distribution only; no suffix function assigned",
+    "current_preprint_proposal": "The December 2026 Ya Diktu preprint interprets TA-NA-TE / TA-NA-TI as Tanat / Tanati, variants of a divine name; compares Linear B ta-na-to.",
+    "caveats": [
+      "only one strict base shows both TE and TI",
+      "TI is geographically concentrated at Haghia Triada",
+      "counts do not control scribal hand or genre",
+      "the preceding string is not proven to be a morpheme segmentation",
+      "the name interpretation is a hypothesis, not an independently confirmed gloss"
+    ]
+  },
+  "next_steps": [
+    "verify all name forms against primary editions and facsimiles",
+    "identify scribal hands and genre for HT tokens and ZA10a",
+    "test alternate-ending stems in matched syntactic slots",
+    "keep ritual, administrative, nodular and graffiti datasets stratified"
+  ]
+}
