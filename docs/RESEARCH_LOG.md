@@ -105,3 +105,26 @@ A focused cross-source review found a valuable alternative to the Semitic-theony
 The December 2026 Ya Diktu proposal identifies TA-NA-TE / TA-NA-TI with the later Punic divine name TNT (Tanit/Tinnit). The historical comparison is not straightforward. Jo Ann Hackett's 2022 study records a seventh–sixth-century BCE Sarepta inscription dedicated to TNT ʿAshtart, and surveys competing explanations of the name. The Louvre epigraphic study documents later Phoenician/Punic spellings TYNT and TNYT and Greek forms ΘΙΝΙΘ / ΘΕΝΕΙΘ, while noting that the origin of the name is not settled. This later attestation does not rule out an older name, but a direct LM IB–Punic identification needs a chronological and phonological bridge.
 
 Critical paleographic exception: the Kaphtor linear_a field exports HT 49a as TA-NA-TI without a dot. The HT 49a page's epigraphic note citing GORILA I 93 gives ]TẠ-NA-TI 1[, with the first TA underdotted. The raw token count remains four HT records, but the epigraphically unmarked count is three (HT7a, HT10b, HT98a). The -TI raw-export total drops from 33 tokens /26 documents to 32 /25 after this known manual exclusion. This shows that the source export is not always fully diplomatic. See docs/ONOMASTIC_CASE_TA-NA.md and the updated morphology audit.
+
+
+## 2026-12-28 — Fraction-aware accounting control: KU-RO and KI-RO
+
+Rebuilt the fraction-aware accounting test against the pinned Linear A Explorer source. The code decodes complete Aegean integers from raw sign characters and reads conventional fraction characters as exact rational values. Tablet rows are eligible only when the text/quantity sequence is uninterrupted and unmarked; the search compares each labelled quantity with sums of 2–12 immediately preceding eligible rows within the same parsed block.
+
+The audit returned 758 eligible rows (606 integer, 152 fractional), 97 continuous blocks of at least three rows, representing 76 inferred objects. It found 19 eligible KU-RO positions and four eligible KI-RO positions.
+
+KU-RO closes exactly in eight distinct objects:
+- HT 9b: 3+3+8+2+2+2+4 = 24
+- HT 11b: 40+30+50+30+30 = 180
+- HT 88: six entries of 1 = 6
+- HT 89: 23+22+24+13+5 = 87
+- HT 94b: five entries of 1 = 5
+- HT 104: 45½+20½+29 = 95
+- HT 117a: ten entries of 1 = 10
+- HT 127b: 156+72+24+15+11+14 = 292
+
+HT 104 is the fraction-aware check: 45½ + 20½ + 29 exactly equals the displayed KU-RO 95. The public reference repository's 4,999-permutation analysis (seed 20260914) reports p=.0002 and max-statistic adjusted p=.0002 for the eight-object result. Our independent run reproduced all eight exact sums and object IDs; it did not independently rerun that randomisation.
+
+KI-RO occurs in four eligible numeric contexts (HT 15, HT 30, HT 34 and HT 123+124a), but none is an exact preceding-sum closure under this rule. This suggests a different accounting role from KU-RO in the sampled records, but does not establish "deficit", "remaining balance" or any other gloss. In HT 123+124a, KI-RO and KU-RO alternate among commodity rows and fractional values; this full object needs a separate discourse/accounting analysis.
+
+The code and regression tests are in src/linear_a_lab/accounting.py and tests/test_accounting.py. The machine-readable outputs and interpretive limits are in results/accounting-control-2026-12-28.json and docs/ACCOUNTING_CONTROL_KU-RO_KI-RO_2026-12-28.md.
