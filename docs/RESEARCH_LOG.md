@@ -264,3 +264,12 @@ The root families *ḳar-/*ḳr- “bind/gather” and *ḳel-/*ḳal-/*ḳil-/*
 What remains unproved is the Linear A application: how the conventional LA syllabograms KU/KI represent CK syllabic sonants; how an LA K-series value maps to a glottalized/ejective CK *ḳ; whether the shared sign traditionally read RO can instead be LO in a specific, independently justified environment; and whether each application satisfies the relevant phonological and nominal-morphological conditions. The semantic roots also have Indo-European/Pre-Greek or Afroasiatic/Semitic/Nostratic parallels cited in Kvashilava's own 2015 paper, so they are not family-exclusive matches.
 
 See docs/KARTVELIAN_PHONOLOGICAL_EVIDENCE_AUDIT_2026-12-28.md and results/kartvelian-correspondence-ledger-2026-12-28.json.
+
+
+## 2026-12-28 — Explicit K15 grapheme bridge found; K15/K21 are linked stages, not competing readings
+
+A closer reading of Kvashilava 2015 pp.147–148 materially improves the analysis. The author states that in CK *ḳr-oj the syllabic quality of *r occurs at the expense of a reduced, originally non-phonemic vocalic element between *ḳ and *r. In western Kartvelian dialects this element can later become a full narrow ə/u/i vowel; the article cites Laz and Megrelian kor- > kur- > kir- reflexes for the bind/tie family. Thus the proposal does not say “the Linear A sign KU is itself syllabic r”. It treats KU-RO as a two-CV spelling of K plus the reduced/vocalized element, followed by the liquid plus suffixal vowel; final *j in *-oj is not separately written.
+
+The corresponding KI derivation is CK *ḳel-/*ḳal- > reduced *ḳl-/*ḳil- plus *-w-ej/*-w-aj, yielding *ḳil-oj. In a *ḳ-l-w sequence, *l is between consonantal elements and the documented Zan *l > *r / C_C change can yield the R variant; a lateral value can yield the L alternative. The final Linear A sign is not unambiguously fixed because the Linear B comparison gives RO and Cypriot comparison gives LO.
+
+This means K15 (2015 intermediate zero-grade/reduced-root derivation) and K21 (2021 canonical vocalized *kur-oj/*kir-oj forms) should be treated as linked representational stages, not as separate hypotheses that necessarily disagree. The bridge is plausible and stated, but the vowel reflex conditioning, final *j orthography, Linear A K-series neutralization of ejectivity, and RO/LO value need independent controls beyond the selected pair.
