@@ -56,3 +56,13 @@ Third-party transcriptions, photographs, drawings and databases retain their own
 ## Linear B cult-title / A-TA-NA comparison
 
 - Joann Gulizio, Kevin Pluta and Thomas G. Palaima, “Religion in the Room of the Chariot Tablets,” in *Potnia: Deities and Religion in the Aegean Bronze Age* (Aegaeum 22, 2001), pp. 453–461. Discusses Linear B `a-ta-na-po-ti-ni-ja`; argues `a-ta-na` is probably a genitive toponym "of Athens", not necessarily the goddess Athena: https://sites.utexas.edu/scripts/files/2020/06/2001-TGP-ReligionInTheRoomOfTheChariotTablets.pdf
+
+
+## Full-corpus replication and epigraphic role sources
+
+- Pinned Linear A Explorer corpus: https://github.com/mwenge/lineara.xyz/tree/43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a
+- Ethan Mollick, `linear-A` methods and code: [M2 ending test](https://github.com/emollick/linear-A/blob/main/scripts/phase5.py), [fraction-aware accounting](https://github.com/emollick/linear-A/blob/main/scripts/fraction_accounting.py), [reviewed statistical highlights](https://github.com/emollick/linear-A/blob/main/results/review_highlights.json)
+- Gareth Alun Owens, *From Linear A to Linear B: A Diachronic Study of the Scripts of Late Minoan Crete*, UCL PhD thesis, 1993 (digitised by ProQuest in 2016; underlying research 1986–1991), especially pp. 36–37, 40–41, 60–61 and 114: https://discovery.ucl.ac.uk/id/eprint/10098748/ ; PDF: https://discovery.ucl.ac.uk/id/eprint/10098748/1/out.pdf
+- LinearA.eu, A301 sign register. Its logogram label and proposed values are a secondary classification; the page itself cautions that source proposals have not been checked against all objects: https://lineara.eu/signs/A301/
+- SigLA paleographic database: https://sigla.phis.me/
+- Brent Davis, “Linear A Morphology,” in *Undeciphered Aegean Scripts*, Cambridge University Press, 2026, pp. 171–204: https://doi.org/10.1017/9781009562331.005
