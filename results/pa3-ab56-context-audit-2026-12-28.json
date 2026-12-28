@@ -1,0 +1,73 @@
+{
+  "audit_id": "LA-LAB-PA3-AB56-CONTEXT-2026-12-28-001",
+  "date": "2026-12-28",
+  "scope": "selected attested contexts; not a complete all-corpus autopsy",
+  "sign_distinction": {
+    "PA3": "AB56",
+    "PA": "AB03",
+    "merged_in_search": false
+  },
+  "records": [
+    {
+      "tablet": "HT8a.1",
+      "sign": "AB56",
+      "role_candidate": "isolated after OLE+KI 10, before following recipient/quantity list",
+      "direction": "unknown"
+    },
+    {
+      "tablet": "HT9b.1",
+      "sign": "AB56",
+      "role_candidate": "isolated at opening of side b",
+      "direction": "unknown",
+      "caveat": "rule-line separation from body is used by Schoep against direct a-pu-do-si identification"
+    },
+    {
+      "tablet": "HT34.6",
+      "sign": "AB56",
+      "role_candidate": "between SA+MU+KU 100 and quantity 70",
+      "direction": "unknown",
+      "caveat": "terminal KI-RO amount is disputed 30⟦7⟧ versus 37"
+    },
+    {
+      "tablet": "HT93a.1",
+      "sign": "AB56",
+      "role_candidate": "one occurrence in PA3-NI-NA, one after GRA",
+      "direction": "unknown",
+      "caveat": "must distinguish compound-internal occurrence from isolated sign"
+    },
+    {
+      "tablet": "HT132.2",
+      "sign": "AB56",
+      "role_candidate": "between livestock count 27 and *305 1",
+      "direction": "unknown",
+      "caveat": "tablet fragmentary"
+    }
+  ],
+  "controls": [
+    {
+      "tablet": "HT8a.2",
+      "sign": "AB03",
+      "reading": "PA 3J",
+      "caveat": "not an AB56/PA3 occurrence"
+    },
+    {
+      "tablet": "HT10a.3",
+      "sign": "AB03",
+      "reading": "PA | DA-RE 16J",
+      "caveat": "not an AB56/PA3 occurrence"
+    }
+  ],
+  "provisional_function": "context-sensitive transaction/category marker",
+  "directional_meaning_established": false,
+  "lexical_translation_established": false,
+  "sources": [
+    "https://www.academia.edu/426326/Note_danalisi_testuale_delle_tavolette_in_lineare_A_di_Haghia_Triada",
+    "https://www.academia.edu/38399897/Fractions_and_food_rations_in_Linear_A",
+    "https://lineara.eu/documents/HT-8a/",
+    "https://lineara.eu/documents/HT-9b/",
+    "https://lineara.eu/documents/HT-34/",
+    "https://lineara.eu/documents/HT-93a/",
+    "https://lineara.eu/documents/HT-132/",
+    "https://lineara.eu/documents/HT-10a/"
+  ]
+}
