@@ -206,6 +206,62 @@ def format_quantity(value: Fraction) -> str:
     return (str(int(whole)) + "+" if whole else "") + f"{part.numerator}/{part.denominator}"
 
 
+def audit_single_ki_usage(docs: dict[str, dict]) -> dict[str, Any]:
+    """Audit single-sign KI uses without assuming they abbreviate KI-RO."""
+    occurrences = []
+    for doc_id, doc in docs.items():
+        rows = aligned_rows(doc)
+        if rows is None:
+            continue
+        for row_index, row in enumerate(rows):
+            for position, token in enumerate(row):
+                if token["label"] != "KI":
+                    continue
+                later = row[position + 1:]
+                quantities = [
+                    item for item in later
+                    if raw_integer(item["raw"]) is not None or is_fraction_sign(item["raw"])
+                    or fraction_value(item["label"]) is not None
+                ]
+                immediate = bool(later) and later[0] in quantities
+                category = (
+                    "immediate_quantity" if immediate
+                    else "quantity_after_intervening_sign" if quantities
+                    else "no_quantity_in_same_row"
+                )
+                occurrences.append({
+                    "document": doc_id,
+                    "object": object_id(doc_id),
+                    "site": doc.get("site"),
+                    "support": doc.get("support"),
+                    "scribe": doc.get("scribe"),
+                    "row": row_index + 1,
+                    "row_labels": [item["label"] for item in row],
+                    "position": position,
+                    "following_quantity_labels": [item["label"] for item in quantities],
+                    "category": category,
+                    "record_also_contains_full_KI_RO": any(
+                        "KI-RO" in label for label in doc["transliteratedWords"]
+                    ),
+                })
+    counts = Counter(item["category"] for item in occurrences)
+    return {
+        "single_KI_occurrences": len(occurrences),
+        "documents": len({item["document"] for item in occurrences}),
+        "counts_by_context": dict(counts),
+        "documents_by_context": {
+            key: sorted({item["document"] for item in occurrences if item["category"] == key})
+            for key in sorted(counts)
+        },
+        "occurrences": occurrences,
+        "interpretive_caution": (
+            "A single KI sign before a number may be an abbreviation of KI-RO, "
+            "a logogram/classifier, or another administrative marker. The "
+            "data do not permit a universal substitution without context-specific testing."
+        ),
+    }
+
+
 def terminal_break_quantity_positions(docs: dict[str, dict], form: str) -> list[dict]:
     """Find visible integer quantities followed by a terminal loss/break marker.
 
@@ -298,6 +354,7 @@ def audit_accounting(source_data: bytes) -> dict[str, Any]:
             "matching_objects": next((row for row in ranking if row["form"] == "KU-RO"), None),
             "matches": [row for row in matches if row["form"] == "KU-RO"],
         },
+        "single_KI_usage": audit_single_ki_usage(docs),
         "KI-RO": {
             "eligible_positions": positions("KI-RO"),
             "terminal_break_positions_excluded_from_strict_sample": terminal_break_quantity_positions(docs, "KI-RO"),
