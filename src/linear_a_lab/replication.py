@@ -20,7 +20,7 @@ SOURCE_COMMIT = "43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a"
 SOURCE_URL = "https://raw.githubusercontent.com/mwenge/lineara.xyz/" + SOURCE_COMMIT + "/LinearAInscriptions.js"
 SOURCE_SHA256 = "4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c"
 SOURCE_GIT_BLOB = "ef41c58802a3135f295072ba60fc0df39450a10c"
-LOSS_MARK = chr(0x1067B)
+LOSS_MARK = chr(0x1076B)
 SIGN_RE = re.compile(r"^(?:[A-Z]{1,2}[2-4]?|\*\d{1,3}[MFab]?)$")
 JS_MAP_RE = re.compile(r"\bvar\s+inscriptions\s*=\s*new\s+Map\(")
 TRAILING_COMMA_RE = re.compile(r'("(?:\\.|[^"\\])*")|(,\s*[}\]])', re.DOTALL)
