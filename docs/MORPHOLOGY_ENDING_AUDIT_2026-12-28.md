@@ -9,7 +9,7 @@
 
 Using the repository's current comparison normalization (NFKC, dash normalization, uppercasing, square-bracket removal and whitespace removal), the snapshot yields 1,054 comparison forms. A prior baseline notebook reported 1,052. The two-form discrepancy is unresolved and is retained in the research log rather than concealed.
 
-The strict alphabetic multi-sign sample contains 732 tokens and 508 distinct comparison forms. It is only a transliteration-shape filter, not proof of syllabogram/CV status, and can retain logograms. It excludes editorially restored or uncertain tokens, underdots, ellipses, special signs, logogram separators and single-sign entries.
+The strict alphabetic multi-sign sample contains 732 tokens and 508 distinct comparison forms in the Kaphtor linear_a field. It is only a transliteration-shape filter, not proof of syllabogram/CV status, and can retain logograms. HT 49a also shows that the source field can omit epigraphic underdots: GORILA I 93 gives its first sign in TA-NA-TI as underdotted TẠ. The adjusted secure count for this precise string is therefore three, not four. It excludes editorially restored or uncertain tokens, underdots, ellipses, special signs, logogram separators and single-sign entries.
 
 ## 2. Most frequent strict word-final syllables
 
@@ -42,9 +42,9 @@ This uneven geography and the administrative/ritual support mix create a confoun
 Within the strict alphabetic multi-sign sample, the only exact preceding string attested with both final TE and TI is TA-NA:
 
 - TA-NA-TE: once, ZA 10a, Zakros, tablet.
-- TA-NA-TI: four times, HT 7a, HT 10b, HT 49a and HT 98a, all Haghia Triada tablets.
+- TA-NA-TI: four times in the Kaphtor transliteration field (HT 7a, HT 10b, HT 49a and HT 98a), all Haghia Triada tablets. However, HT 49a's GORILA I 93 epigraphic note gives the initial sign as underdotted TẠ. Only three of these are unmarked in the epigraphic note.
 
-ZA 10a also has A-TA-NA-TE elsewhere in the same list. The four Haghia Triada examples are similarly concentrated in one site and may reflect one scribal or administrative tradition. The wider raw corpus includes longer or damaged TA-NA forms, but these are not automatically the same lexical item and were not merged into this strict comparison.
+ZA 10a also has A-TA-NA-TE elsewhere in the same list. The four raw-export Haghia Triada examples are concentrated in one site and may reflect one scribal or administrative tradition; after the HT 49a underdot correction, three remain unmarked. The wider raw corpus includes longer or damaged TA-NA forms, but these are not automatically the same lexical item and were not merged into this strict comparison.
 
 The December 2026 Ya Diktu preprint explicitly interprets TA-NA-TE as Tanāt and TA-NA-TI as Tanāti, variants of a proposed divine name, and compares Linear B ta-na-to. This is an important proposed onomastic explanation for the exact TE/TI alternation. If correct, the pair is evidence about the spelling of a name, not evidence that -TE and -TI are productive general-purpose suffixes.
 
