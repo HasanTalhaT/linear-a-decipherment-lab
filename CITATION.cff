@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this research protocol or code, cite the repository and upstream inscription editions separately."
+title: "Linear A Decipherment Lab"
+version: 0.1.0
+date-released: 2026-12-28
+type: software
+authors:
+  - name: "Linear A Decipherment Lab contributors"
+license: MIT
