@@ -56,6 +56,13 @@ def test_ab81_audit_counts_glyph_shape_without_assigning_ku_sound():
         "Tablet": 2,
         "Nodule": 1,
     }
+    assert result["conventional_KU_label"]["source_transcription_status_counts"] == {
+        "empty": 1,
+        "nonempty_without_superscript_markers": 1,
+    }
+    assert result["KU_RO_control"]["source_transcription_status_counts"] == {
+        "empty": 1,
+    }
 
 
 def test_pinned_full_corpus_ab81_sign_audit():
@@ -85,7 +92,29 @@ def test_pinned_full_corpus_ab81_sign_audit():
         "4-sided bar": 1,
         "Roundel": 1,
     }
+    assert result["conventional_KU_label"]["source_transcription_status_counts"] == {
+        "empty": 150,
+        "nonempty_with_superscript_markers": 1,
+        "nonempty_without_superscript_markers": 19,
+    }
+    assert result["conventional_KU_label"]["support_by_source_transcription_status"] == {
+        "Tablet|nonempty_without_superscript_markers": 16,
+        "Nodule|empty": 150,
+        "Nodule|nonempty_with_superscript_markers": 1,
+        "Nodule|nonempty_without_superscript_markers": 1,
+        "4-sided bar|nonempty_without_superscript_markers": 1,
+        "Roundel|nonempty_without_superscript_markers": 1,
+    }
+    assert result["source_transcription_status_counts_by_AB81_sign"] == {
+        "empty": 150,
+        "nonempty_with_superscript_markers": 1,
+        "nonempty_without_superscript_markers": 157,
+    }
     assert result["KU_RO_control"]["token_occurrences"] == 37
+    assert result["KU_RO_control"]["source_transcription_status_counts"] == {
+        "nonempty_without_superscript_markers": 37,
+    }
+    assert result["KU_RO_control"]["all_have_nonempty_source_transcription"] is True
     assert result["KU_RO_control"]["all_occurrences_use_AB81_plus_AB02_after_ignoring_loss_marks"] is True
     assert result["site_occurrence_counts"]["Haghia Triada"] == 262
     assert result["site_occurrence_counts"]["Zakros"] == 15
@@ -108,3 +137,36 @@ def test_ab81_audit_counts_raw_sign_without_transliteration_labels():
     assert result["conventional_KU_label"]["single_glyph_after_ignoring_loss_mark"] == 1
     assert result["empty_transliteration_labels_with_AB81"] == 1
     assert result["transliteration_label_counts"][""] == 1
+
+
+def test_ab81_source_transcription_status_is_separate_from_derived_ku_label():
+    docs = {
+        "HTtablet": {
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "transcription": AB81_GLYPH,
+            "words": [AB81_GLYPH],
+            "transliteratedWords": ["KU"],
+        },
+        "HTWaEmpty": {
+            "site": "Haghia Triada",
+            "support": "Nodule",
+            "transcription": "",
+            "words": [AB81_GLYPH],
+            "transliteratedWords": ["KU"],
+        },
+        "HTWaGroup": {
+            "site": "Haghia Triada",
+            "support": "Nodule",
+            "transcription": AB81_GLYPH + "¹⁴⁹⁰",
+            "words": [AB81_GLYPH],
+            "transliteratedWords": ["KU"],
+        },
+    }
+    result = audit_ab81(docs)
+    assert result["conventional_KU_label"]["token_occurrences"] == 3
+    assert result["conventional_KU_label"]["source_transcription_status_counts"] == {
+        "nonempty_without_superscript_markers": 1,
+        "empty": 1,
+        "nonempty_with_superscript_markers": 1,
+    }
