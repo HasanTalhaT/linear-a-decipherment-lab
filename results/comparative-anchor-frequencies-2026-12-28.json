@@ -21,13 +21,15 @@
       "KA-TI",
       "KA-DI",
       "QA-PA3",
-      "A-JA",
-      "KU-TA"
+      "A-JA"
     ],
     "additional_unassigned_comparanda": [
       "KI-RI-SI",
       "KI-RI-TA2",
       "SA-RA2"
+    ],
+    "Kvashilava_2018_extended_claims": [
+      "KU-TA"
     ]
   },
   "forms": {
