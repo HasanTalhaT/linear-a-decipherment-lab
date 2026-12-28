@@ -206,6 +206,43 @@ def format_quantity(value: Fraction) -> str:
     return (str(int(whole)) + "+" if whole else "") + f"{part.numerator}/{part.denominator}"
 
 
+def terminal_break_quantity_positions(docs: dict[str, dict], form: str) -> list[dict]:
+    """Find visible integer quantities followed by a terminal loss/break marker.
+
+    These are not in the strict sample. A final break does not necessarily
+    make the preceding numeral illegible, so the record is reported separately.
+    """
+    matches = []
+    for doc_id, doc in docs.items():
+        rows = aligned_rows(doc)
+        if rows is None:
+            continue
+        for row_index, row in enumerate(rows):
+            if form not in [token["label"] for token in row]:
+                continue
+            for token in row:
+                raw = token["raw"]
+                if not raw.endswith(LOSS_MARK):
+                    continue
+                value = raw_integer(raw[:-1])
+                if value is None or token["label"] != str(value):
+                    continue
+                matches.append({
+                    "document": doc_id, "object": object_id(doc_id),
+                    "site": doc.get("site"), "scribe": doc.get("scribe"),
+                    "parsed_row": row_index + 1, "label": form,
+                    "visible_quantity": value,
+                    "raw_quantity_followed_by_terminal_break": raw,
+                    "context": " ".join(item["label"] for item in row),
+                    "strict_filter_reason": "terminal break marker in raw quantity token",
+                    "epigraphic_caution": (
+                        "The numeral is visibly legible before the terminal break; "
+                        "the row remains excluded from the strict automated sample."
+                    ),
+                })
+    return matches
+
+
 def audit_accounting(source_data: bytes) -> dict[str, Any]:
     provenance = verify_source(source_data)
     docs, duplicates = parse_inscriptions_map(source_data.decode("utf-8"))
@@ -263,6 +300,7 @@ def audit_accounting(source_data: bytes) -> dict[str, Any]:
         },
         "KI-RO": {
             "eligible_positions": positions("KI-RO"),
+            "terminal_break_positions_excluded_from_strict_sample": terminal_break_quantity_positions(docs, "KI-RO"),
             "matching_objects": next((row for row in ranking if row["form"] == "KI-RO"), None),
             "matches": [row for row in matches if row["form"] == "KI-RO"],
         },
