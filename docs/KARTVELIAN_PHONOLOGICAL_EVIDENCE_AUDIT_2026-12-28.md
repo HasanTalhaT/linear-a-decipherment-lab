@@ -30,7 +30,7 @@ Butskhrikidze (2002, pp.89–91) independently reviews the historical and compar
 
 This supports a central premise in Kvashilava's analysis: the reconstructed root need not have an ordinary vowel between its initial stop and liquid. A syllabic sonant can occupy the nucleus position.
 
-**Limit:** this does not itself prove that Linear A `KU` encodes `*ḳr̥` or `KI` encodes `*ḳl̥`. The Proto-Kartvelian distribution is an independent linguistic fact; the mapping of those allophones onto particular Linear A syllabograms is an additional script hypothesis.
+**Limit:** this does not itself prove the Linear A K + reduced-vowel + liquid spelling proposed by Kvashilava. The Proto-Kartvelian distribution is an independent linguistic fact; the mapping of those allophones and their vocalized reflexes onto particular Linear A CV signs is an additional script hypothesis.
 
 ## 3. Monovocalism is a constrained nominal ablaut system, not free vowel deletion
 
