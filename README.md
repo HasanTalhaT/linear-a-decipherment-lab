@@ -102,3 +102,7 @@ Expected SHA-256: `4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a577
 
 - [PA₃/AB56 transaction-sign context audit](docs/PA3_AB56_CONTEXT_AUDIT_2026-12-28.md)
 - [PA₃/AB56 structured occurrence matrix](results/pa3-ab56-context-audit-2026-12-28.json)
+
+- [Full-corpus PA₃/AB56 standalone-versus-composite scan](docs/PA3_AB56_FULL_CORPUS_SCAN_2026-12-28.md)
+- [PA₃ full-corpus scan results](results/pa3-ab56-full-corpus-scan-2026-12-28.json)
+- [Reproducible PA₃ scan module](src/linear_a_lab/pa3_audit.py)
