@@ -1,0 +1,89 @@
+from __future__ import annotations
+
+import os
+from pathlib import Path
+
+import pytest
+
+from linear_a_lab.sign_values import AB81_GLYPH, LOSS_MARK, audit_ab81
+
+
+def test_ab81_audit_counts_glyph_shape_without_assigning_ku_sound():
+    docs = {
+        "HT10": {
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "scribe": "Scribe A",
+            "words": [
+                AB81_GLYPH,
+                AB81_GLYPH + chr(0x10601),
+                chr(0x10607) + AB81_GLYPH + chr(0x10633),
+                AB81_GLYPH + LOSS_MARK,
+                "\\n",
+            ],
+            "transliteratedWords": [
+                "KU",
+                "KU-RO",
+                "A-KU-TA",
+                "KU",
+                "\\n",
+            ],
+        },
+        "HTWa1": {
+            "site": "Haghia Triada",
+            "support": "Nodule",
+            "scribe": "Wa Scribe 1",
+            "words": [AB81_GLYPH, "\\n"],
+            "transliteratedWords": ["KU", "\\n"],
+        },
+    }
+
+    result = audit_ab81(docs)
+    assert result["AB81_sign_occurrences"] == 5
+    assert result["document_records_with_AB81"] == 2
+    assert result["physical_objects_after_face_join"] == 2
+    assert result["positions_after_ignoring_loss_mark"] == {
+        "whole_token": 3,
+        "initial": 1,
+        "medial": 1,
+    }
+    assert result["transliteration_label_counts"]["KU"] == 3
+    assert result["transliteration_label_counts"]["KU-RO"] == 1
+    assert result["KU_RO_control"]["all_occurrences_use_AB81_plus_AB02_after_ignoring_loss_marks"] is True
+    assert result["conventional_KU_label"]["support_counts"] == {
+        "Tablet": 2,
+        "Nodule": 1,
+    }
+
+
+def test_pinned_full_corpus_ab81_sign_audit():
+    source_path = os.environ.get("LINEAR_A_SOURCE_PATH")
+    if not source_path:
+        pytest.skip("Set LINEAR_A_SOURCE_PATH to the pinned upstream corpus for the AB81 full-corpus test.")
+
+    from linear_a_lab.sign_values import audit_source
+
+    result = audit_source(Path(source_path).read_bytes())
+    assert result["document_records_in_source"] == 1721
+    assert result["AB81_sign_occurrences"] == 308
+    assert result["document_records_with_AB81"] == 265
+    assert result["physical_objects_after_face_join"] == 248
+    assert result["positions_after_ignoring_loss_mark"] == {
+        "whole_token": 171,
+        "initial": 91,
+        "medial": 33,
+        "final": 13,
+    }
+    assert result["conventional_KU_label"]["token_occurrences"] == 170
+    assert result["conventional_KU_label"]["raw_single_glyph_after_ignoring_loss_mark"] == 158
+    assert result["conventional_KU_label"]["support_counts"] == {
+        "Tablet": 16,
+        "Nodule": 152,
+        "4-sided bar": 1,
+        "Roundel": 1,
+    }
+    assert result["KU_RO_control"]["token_occurrences"] == 37
+    assert result["KU_RO_control"]["all_occurrences_use_AB81_plus_AB02_after_ignoring_loss_marks"] is True
+    assert result["site_occurrence_counts"]["Haghia Triada"] == 262
+    assert result["site_occurrence_counts"]["Zakros"] == 15
+    assert result["site_occurrence_counts"]["Khania"] == 8
