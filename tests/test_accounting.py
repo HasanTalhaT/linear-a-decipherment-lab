@@ -105,20 +105,20 @@ def test_single_ki_usage_audit_distinguishes_direct_intervening_and_non_numeric_
         "D1": {
             "site": "Haghia Triada",
             "support": "Tablet",
-            "transliteratedWords": ["KI", "3", "\\n", "KI-RO", "5", "\\n"],
-            "words": [ki, _aegean_integer(3), "\\n", ki + chr(0x10601), _aegean_integer(5), "\\n"],
+            "transliteratedWords": ["KI", "3", "\n", "KI-RO", "5", "\n"],
+            "words": [ki, _aegean_integer(3), "\n", ki + chr(0x10601), _aegean_integer(5), "\n"],
         },
         "D2": {
             "site": "Khania",
             "support": "Tablet",
-            "transliteratedWords": ["KI", "*334", "4", "\\n"],
-            "words": [ki, extra_sign, _aegean_integer(4), "\\n"],
+            "transliteratedWords": ["KI", "*334", "4", "\n"],
+            "words": [ki, extra_sign, _aegean_integer(4), "\n"],
         },
         "D3": {
             "site": "Zakros",
             "support": "Clay vessel",
-            "transliteratedWords": ["KI", "\\n"],
-            "words": [ki, "\\n"],
+            "transliteratedWords": ["KI", "\n"],
+            "words": [ki, "\n"],
         },
     }
     result = audit_single_ki_usage(docs)
@@ -143,19 +143,19 @@ def test_kiro_context_audit_separates_exact_te_from_final_te_words():
     docs = {
         "HT1": {
             **base,
-            "transliteratedWords": ["KI-RO", "197", "\\n"],
-            "words": [chr(0x10638) + chr(0x10601), _aegean_integer(197), "\\n"],
+            "transliteratedWords": ["KI-RO", "197", "\n"],
+            "words": [chr(0x10638) + chr(0x10601), _aegean_integer(197), "\n"],
         },
         "HT30": {
             **base,
-            "transliteratedWords": ["SA-RA₂", "KI-RO", "CYP", "8", "\\n"],
-            "words": [chr(0x10600), chr(0x10638) + chr(0x10601), chr(0x10601), _aegean_integer(8), "\\n"],
+            "transliteratedWords": ["SA-RA₂", "KI-RO", "CYP", "8", "\n"],
+            "words": [chr(0x10600), chr(0x10638) + chr(0x10601), chr(0x10601), _aegean_integer(8), "\n"],
         },
         "HT94b": {
             **base,
-            "transliteratedWords": ["KI-RO", "DE-ME-TE", "1", "KU-RO", "5", "\\n"],
+            "transliteratedWords": ["KI-RO", "DE-ME-TE", "1", "KU-RO", "5", "\n"],
             "words": [chr(0x10638) + chr(0x10601), chr(0x10600), _aegean_integer(1),
-                      chr(0x10642) + chr(0x10601), _aegean_integer(5), "\\n"],
+                      chr(0x10642) + chr(0x10601), _aegean_integer(5), "\n"],
         },
     }
     result = audit_kiro_document_contexts(docs)
@@ -178,24 +178,24 @@ def test_kiro_unit_rosters_close_against_kuro_headcount():
             "site": "Haghia Triada",
             "scribe": "HT Scribe 7",
             "transliteratedWords": [
-                "KI-RO", "\\n",
-                "KU-PA3-PA3", "1", "\\n",
-                "KA-JU", "1", "\\n",
-                "KU-PA3-NU", "1", "\\n",
-                "PA-JA-RE", "1", "\\n",
-                "SA-MA-RO", "1", "\\n",
-                "DA-TA-RE", "1", "\\n",
-                "KU-RO", "6", "\\n",
+                "KI-RO", "\n",
+                "KU-PA3-PA3", "1", "\n",
+                "KA-JU", "1", "\n",
+                "KU-PA3-NU", "1", "\n",
+                "PA-JA-RE", "1", "\n",
+                "SA-MA-RO", "1", "\n",
+                "DA-TA-RE", "1", "\n",
+                "KU-RO", "6", "\n",
             ],
             "words": [
-                kiro, "\\n",
-                chr(0x10600), _aegean_integer(1), "\\n",
-                chr(0x10601), _aegean_integer(1), "\\n",
-                chr(0x10602), _aegean_integer(1), "\\n",
-                chr(0x10603), _aegean_integer(1), "\\n",
-                chr(0x10604), _aegean_integer(1), "\\n",
-                chr(0x10605), _aegean_integer(1), "\\n",
-                kuro, _aegean_integer(6), "\\n",
+                kiro, "\n",
+                chr(0x10600), _aegean_integer(1), "\n",
+                chr(0x10601), _aegean_integer(1), "\n",
+                chr(0x10602), _aegean_integer(1), "\n",
+                chr(0x10603), _aegean_integer(1), "\n",
+                chr(0x10604), _aegean_integer(1), "\n",
+                chr(0x10605), _aegean_integer(1), "\n",
+                kuro, _aegean_integer(6), "\n",
             ],
         }
     }
