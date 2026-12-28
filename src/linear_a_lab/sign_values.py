@@ -155,10 +155,11 @@ def audit_ab81(docs: dict[str, dict]) -> dict[str, Any]:
             "token_occurrences": label_counts.get("KU-RO", 0),
             "site_counts": dict(ku_ro_sites),
             "scribe_counts": dict(ku_ro_scribes),
-            "all_occurrences_use_AB81_plus_AB02": all(
-                item["raw_codepoints"] == ["U+10642", "U+10601"]
-                or item["raw_codepoints"] == ["U+1076B", "U+10642", "U+10601"]
-                or item["raw_codepoints"] == ["U+10642", "U+10601", "U+1076B"]
+            "all_occurrences_use_AB81_plus_AB02_after_ignoring_loss_marks": all(
+                [
+                    code for code in item["raw_codepoints"]
+                    if code != "U+1076B"
+                ] == ["U+10642", "U+10601"]
                 for item in occurrences if item["transliteration_label"] == "KU-RO"
             ),
         },
