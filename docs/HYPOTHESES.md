@@ -39,7 +39,7 @@ Treat `-TI` as unresolved. A verbal-person interpretation is only one possible m
 
 **Independent descriptive scan of the complete 1,721-record word layer (29 Dec 2026):** 49 token strings end in -TI, representing 42 forms across 40 records. HT104 contains three such forms on one tablet and one hand: DA-KU-SE-NE-TI, I-DU-TI and PA-DA-SU-TI. DA-KU-SE-NE occurs twice without -TI on HT103. This strengthens the case for testing a shared final element, but HT104 is one dependent cluster, not three independent observations. GORILA allows TI as an ideogram; the third form is also paleographically disputed (PA-DA-SU-TI / PA-RO-SU-TI). The string scan is not a morphological segmentation.
 
-These results justify retaining -TI as a candidate ending, but do not establish a suffix, a person/tense value or a Semitic morpheme. The test is exploratory, uses conventional Linear B-derived vowel groups, and does not fully control lexical, genre, site or scribal dependence. See [full-corpus replication](FULL_CORPUS_REPLICATION_2026-12-28.md), [morphology audit](MORPHOLOGY_ENDING_AUDIT_2026-12-28.md), and [HT103–HT104 cluster audit](HT103_HT104_TI_CLUSTER_AUDIT_2026-12-29.md) with its [machine-readable scan](../results/ti-final-token-scan-2026-12-29.json).
+These results justify retaining -TI as a candidate ending, but do not establish a suffix, a person/tense value or a Semitic morpheme. The test is exploratory, uses conventional Linear B-derived vowel groups, and does not fully control lexical, genre, site or scribal dependence. See [full-corpus replication](FULL_CORPUS_REPLICATION_2026-12-28.md), [morphology audit](MORPHOLOGY_ENDING_AUDIT_2026-12-28.md), and [HT103–HT104 cluster audit](HT103_HT104_TI_CLUSTER_AUDIT_2026-12-29.md) with its [machine-readable scan](../results/ti-final-token-scan-2026-12-29.json). AB37's broader syllabogram/logogram question is tracked separately in [H-010](#h-010--ab37-ti-may-be-context-sensitive) and the [AB37 function audit](AB37_FUNCTION_AUDIT_2026-12-29.md).
 
 ## H-004 — A-/JA- alternation in a libation-formula slot
 
@@ -248,3 +248,20 @@ See [AB81 phonetic-value audit](AB81_PHONETIC_VALUE_AUDIT_2026-12-28.md) and [fu
 
 
 HT103 internal repetition and corpus-wide check: see [DA-KU-SE-NE repetition audit](HT103_DA-KU-SE-NE_REPETITION_AUDIT_2026-12-28.md) and [machine-readable corpus scan](../results/ht103-da-ku-se-ne-corpus-scan-2026-12-28.json).
+
+
+## H-010 — AB37 (TI) may be context-sensitive
+
+**Status:** sign function unresolved; context-sensitive polyvalence is a testable possibility, not an accepted value.
+
+The conventional sign register labels AB37 a syllabogram, conventionally transcribed *ti*. The current lineara.eu dossier (accessed 29 December 2026) reports 103 word-list occurrences in 80 records, 108 sign-by-sign occurrences in 86 records, and 81 SigLA-traced occurrences in 61 records. These are separate editorial layers and must not be pooled. Displayed contexts include HT104's three line-final list entries, isolated MA1c *ti*, line-initial ZA12b *ti 13 ru 26* and HT27a *ti ni/FIC ta*, and contexts where AB37 occurs after a quantity or within a longer sequence.
+
+Patria proposes logographic TI “paid”, including an analysis of HT117a, KN1 and MA1. GORILA I, pp.170–171, allows an ideographic interpretation for HT104. Salgarella's typological account notes that simple Linear A signs tend to behave syllabically but may also behave logographically depending on context. None of these observations establishes the specific value or function of AB37.
+
+**Competing models:** (1) syllabogram /ti/; (2) logogram/status marker TI; (3) context-sensitive syllabic/logographic polyvalence; (4) apparent distribution partly caused by editorial word division. A bare *ti* entry is compatible with an elliptical logogram, so it is not by itself a decisive counterexample. Conversely, a conventional syllabogram label is not proof that every occurrence is phonetic.
+
+**Tests:** compare all SigLA occurrences at object/face/line level; classify isolated, embedded, line-initial, post-quantity and post-commodity contexts; inspect physical spacing and dividers; test Patria's “paid” proposal on held-out administrative records; treat HT104 as one tablet/hand cluster.
+
+**Falsification:** a universal syllabic model weakens if secure isolated administrative uses consistently predict a logographic role; a universal logogram model weakens if AB37 participates in recurring phonetic sequences or appears in positions not predicted by its proposed administrative function; a polyvalent model weakens if one simpler model explains the secure contexts without residuals.
+
+See [AB37 function audit](AB37_FUNCTION_AUDIT_2026-12-29.md).
