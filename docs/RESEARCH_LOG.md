@@ -404,3 +404,14 @@ This does not logically exclude a second sign for a different kind of fig produc
 
 
 Palmer's 1995 list of nine ideograms with secure or close Linear B commodity parallels includes AB30/NI (figs), AB120 (barley), AB131 (wine), AB122 (olives), AB21/22/23 (livestock), AB85 (pigs) and AB100/102 (humans); AB37/TI is not among those identified commodity signs. This strengthens the requirement that a separate TI = figs reading explain why the established AB30 fig logogram coexists with it and what distinct commodity category the second sign would represent. The ZA12 interpretation does not currently provide that distinction.
+
+
+## 2026-12-29 — Hurrian onomastic alternative for DA-KU-SE-NE
+
+Read Alexander Uchitel's 2016 article “Ships and shipment in Minoan Linear A”, especially Table 7 (pp.13–14). Uchitel places HT103 and HT104 in one comparative frame, noting NI 40 on HT103 and the DA-KU-SE-NE / DA-KU-NA list entries alongside *188 and the HT104 list of three names/labels ending in TI. He proposes DA-KU-SE-NE as Hurrian Daku-šeni “dear brother”, possibly a Hurrian merchant's name. His commodity/shipment reconstruction is a published hypothesis, not an established translation of the tablets.
+
+The Hurrian onomastic element -šeni “brother” has independent parallels in Sasson's survey of Hurrian names at Mari: Adal-šeni, Kipu-šeni and Turip-šeni (1974, p.385). Wegner and Bomhard record Hurrian šena “brother” and šenni < šen(a)+ne. Van Soesbergen (2022) offers a different morphology, Dagu-šen(n)e, connecting the first element to “make beautiful” and also comparing DA-KU-NA. These alternative normalizations must not be silently merged.
+
+The analysis has important limits. Linear A AB09 is conventionally labelled SE; its correspondence to Hurrian /š/ must be independently justified. The first element's form and meaning remain disputed. A Hurrian personal name would not establish that Linear A as a whole records Hurrian. Nor does Hurrian 1sg enclitic -tta directly explain Linear A -TI without an explicit phonological and morphological bridge. The first HT103 DA-KU-SE-NE occurrence is damaged in two sign positions, so its proposed exact form needs facsimile-level checking.
+
+Added docs/HURRIAN_DA-KU-SE-NE_ONOMASTIC_AUDIT_2026-12-29.md and H-015. Updated H-003 to track a Hurrian personal-name alternative alongside suffix, classifier, and logogram analyses. This raises the priority of Hurrian as an onomastic/contact hypothesis for the DA-KU family, not as a proven archive language.
