@@ -119,4 +119,7 @@ Expected SHA-256: `4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a577
 - [Reproducible final -TI scan module](src/linear_a_lab/ti_cluster.py)
 
 - [AB37/TI syllabogram, logogram and context audit](docs/AB37_FUNCTION_AUDIT_2026-12-29.md)
-- [H-010: AB37 context-sensitive function hypothesis](docs/HYPOTHESES.md#h-010--ab37-ti-may-be-context-sensitive)
+- [H-014: AB37 context-sensitive function hypothesis](docs/HYPOTHESES.md#h-014--ab37-ti-may-be-context-sensitive)
+
+- [AB37 selected syllabogram/logogram instance audit](docs/AB37_SYLLABIC_LOGOGRAPHIC_SPLIT_2026-12-29.md)
+- [AB37 instance-role matrix](results/ab37-instance-role-matrix-2026-12-29.json)
