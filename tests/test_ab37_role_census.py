@@ -42,5 +42,5 @@ def test_ab37_census_does_not_claim_logogram_gloss():
     data = load_ab37_role_census()
     caution_text = " ".join(data["interpretations"]["cautions"]).lower()
 
-    assert "does not establish" in caution_text
+    assert "not proof" in caution_text
     assert "paid" in caution_text
