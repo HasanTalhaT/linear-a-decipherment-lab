@@ -34,7 +34,7 @@
       "occurrences": 3,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT104/data.json"
+      "source_json": "https://lineara.eu/documents/HT-104/data.json"
     },
     {
       "document": "HT108",
@@ -45,7 +45,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT108/data.json"
+      "source_json": "https://lineara.eu/documents/HT-108/data.json"
     },
     {
       "document": "HT10b",
@@ -57,7 +57,7 @@
       "occurrences": 2,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT10b/data.json"
+      "source_json": "https://lineara.eu/documents/HT-10b/data.json"
     },
     {
       "document": "HT115b",
@@ -68,7 +68,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT115b/data.json"
+      "source_json": "https://lineara.eu/documents/HT-115b/data.json"
     },
     {
       "document": "HT117a",
@@ -80,7 +80,7 @@
       "occurrences": 2,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT117a/data.json"
+      "source_json": "https://lineara.eu/documents/HT-117a/data.json"
     },
     {
       "document": "HT119",
@@ -91,7 +91,7 @@
       "occurrences": 1,
       "role": "logogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT119/data.json"
+      "source_json": "https://lineara.eu/documents/HT-119/data.json"
     },
     {
       "document": "HT12",
@@ -102,7 +102,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT12/data.json"
+      "source_json": "https://lineara.eu/documents/HT-12/data.json"
     },
     {
       "document": "HT123b",
@@ -113,7 +113,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT123b/data.json"
+      "source_json": "https://lineara.eu/documents/HT-123b/data.json"
     },
     {
       "document": "HT154",
@@ -124,7 +124,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT154/data.json"
+      "source_json": "https://lineara.eu/documents/HT-154/data.json"
     },
     {
       "document": "HT17",
@@ -135,7 +135,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT17/data.json"
+      "source_json": "https://lineara.eu/documents/HT-17/data.json"
     },
     {
       "document": "HT19",
@@ -146,7 +146,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT19/data.json"
+      "source_json": "https://lineara.eu/documents/HT-19/data.json"
     },
     {
       "document": "HT25b",
@@ -157,7 +157,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT25b/data.json"
+      "source_json": "https://lineara.eu/documents/HT-25b/data.json"
     },
     {
       "document": "HT26a",
@@ -168,7 +168,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT26a/data.json"
+      "source_json": "https://lineara.eu/documents/HT-26a/data.json"
     },
     {
       "document": "HT27a",
@@ -179,7 +179,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT27a/data.json"
+      "source_json": "https://lineara.eu/documents/HT-27a/data.json"
     },
     {
       "document": "HT31",
@@ -190,7 +190,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT31/data.json"
+      "source_json": "https://lineara.eu/documents/HT-31/data.json"
     },
     {
       "document": "HT35",
@@ -202,7 +202,7 @@
       "occurrences": 2,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT35/data.json"
+      "source_json": "https://lineara.eu/documents/HT-35/data.json"
     },
     {
       "document": "HT39",
@@ -213,7 +213,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT39/data.json"
+      "source_json": "https://lineara.eu/documents/HT-39/data.json"
     },
     {
       "document": "HT4",
@@ -224,7 +224,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT4/data.json"
+      "source_json": "https://lineara.eu/documents/HT-4/data.json"
     },
     {
       "document": "HT49a",
@@ -236,7 +236,7 @@
       "occurrences": 2,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT49a/data.json"
+      "source_json": "https://lineara.eu/documents/HT-49a/data.json"
     },
     {
       "document": "HT51a",
@@ -247,7 +247,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT51a/data.json"
+      "source_json": "https://lineara.eu/documents/HT-51a/data.json"
     },
     {
       "document": "HT58",
@@ -258,7 +258,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT58/data.json"
+      "source_json": "https://lineara.eu/documents/HT-58/data.json"
     },
     {
       "document": "HT61",
@@ -269,7 +269,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT61/data.json"
+      "source_json": "https://lineara.eu/documents/HT-61/data.json"
     },
     {
       "document": "HT62+73",
@@ -280,7 +280,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT62+73/data.json"
+      "source_json": "https://lineara.eu/documents/HT-62-plus-73/data.json"
     },
     {
       "document": "HT63",
@@ -291,7 +291,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT63/data.json"
+      "source_json": "https://lineara.eu/documents/HT-63/data.json"
     },
     {
       "document": "HT6b",
@@ -302,7 +302,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT6b/data.json"
+      "source_json": "https://lineara.eu/documents/HT-6b/data.json"
     },
     {
       "document": "HT7a",
@@ -314,7 +314,7 @@
       "occurrences": 2,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT7a/data.json"
+      "source_json": "https://lineara.eu/documents/HT-7a/data.json"
     },
     {
       "document": "HT84",
@@ -325,7 +325,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT84/data.json"
+      "source_json": "https://lineara.eu/documents/HT-84/data.json"
     },
     {
       "document": "HT8a",
@@ -336,7 +336,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT8a/data.json"
+      "source_json": "https://lineara.eu/documents/HT-8a/data.json"
     },
     {
       "document": "HT93a",
@@ -347,7 +347,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT93a/data.json"
+      "source_json": "https://lineara.eu/documents/HT-93a/data.json"
     },
     {
       "document": "HT96a",
@@ -359,7 +359,7 @@
       "occurrences": 2,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT96a/data.json"
+      "source_json": "https://lineara.eu/documents/HT-96a/data.json"
     },
     {
       "document": "HT97a",
@@ -372,7 +372,7 @@
       "occurrences": 3,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT97a/data.json"
+      "source_json": "https://lineara.eu/documents/HT-97a/data.json"
     },
     {
       "document": "HT98a",
@@ -383,7 +383,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT98a/data.json"
+      "source_json": "https://lineara.eu/documents/HT-98a/data.json"
     },
     {
       "document": "HT Zd 155",
@@ -418,7 +418,7 @@
       "occurrences": 1,
       "role": "logogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/ZA12a/data.json"
+      "source_json": "https://lineara.eu/documents/ZA-12a/data.json"
     },
     {
       "document": "ZA12b",
@@ -429,7 +429,7 @@
       "occurrences": 1,
       "role": "logogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/ZA12b/data.json"
+      "source_json": "https://lineara.eu/documents/ZA-12b/data.json"
     },
     {
       "document": "ZA14",
@@ -441,7 +441,7 @@
       "occurrences": 2,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/ZA14/data.json"
+      "source_json": "https://lineara.eu/documents/ZA-14/data.json"
     },
     {
       "document": "ZA15a",
@@ -452,7 +452,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/ZA15a/data.json"
+      "source_json": "https://lineara.eu/documents/ZA-15a/data.json"
     },
     {
       "document": "ZA4a",
@@ -463,7 +463,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/ZA4a/data.json"
+      "source_json": "https://lineara.eu/documents/ZA-4a/data.json"
     },
     {
       "document": "ZA6b",
@@ -474,7 +474,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/ZA6b/data.json"
+      "source_json": "https://lineara.eu/documents/ZA-6b/data.json"
     },
     {
       "document": "ZA9",
@@ -485,7 +485,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/ZA9/data.json"
+      "source_json": "https://lineara.eu/documents/ZA-9/data.json"
     },
     {
       "document": "ZA Wc 2",
@@ -507,7 +507,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/KN1a/data.json"
+      "source_json": "https://lineara.eu/documents/KN-1a/data.json"
     },
     {
       "document": "KN1b",
@@ -518,7 +518,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/KN1b/data.json"
+      "source_json": "https://lineara.eu/documents/KN-1b/data.json"
     },
     {
       "document": "KN Za 10",
@@ -574,7 +574,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/MA1c/data.json"
+      "source_json": "https://lineara.eu/documents/MA-1c/data.json"
     },
     {
       "document": "MA2b",
@@ -587,7 +587,7 @@
       "occurrences": 3,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/MA2b/data.json"
+      "source_json": "https://lineara.eu/documents/MA-2b/data.json"
     },
     {
       "document": "MA2c",
@@ -598,7 +598,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/MA2c/data.json"
+      "source_json": "https://lineara.eu/documents/MA-2c/data.json"
     },
     {
       "document": "PK1",
@@ -612,7 +612,7 @@
       "occurrences": 4,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/PK1/data.json"
+      "source_json": "https://lineara.eu/documents/PK-1/data.json"
     },
     {
       "document": "KH105",
@@ -623,7 +623,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/KH105/data.json"
+      "source_json": "https://lineara.eu/documents/KH-105/data.json"
     },
     {
       "document": "KH7a",
@@ -634,7 +634,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/KH7a/data.json"
+      "source_json": "https://lineara.eu/documents/KH-7a/data.json"
     },
     {
       "document": "KH Wc 2005",
@@ -656,7 +656,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/PH30/data.json"
+      "source_json": "https://lineara.eu/documents/PH-30/data.json"
     },
     {
       "document": "PH31b",
@@ -667,7 +667,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/PH31b/data.json"
+      "source_json": "https://lineara.eu/documents/PH-31b/data.json"
     },
     {
       "document": "PH54",
@@ -678,7 +678,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/PH54/data.json"
+      "source_json": "https://lineara.eu/documents/PH-54/data.json"
     },
     {
       "document": "PS Za 2",
@@ -701,7 +701,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/ARKH4a/data.json"
+      "source_json": "https://lineara.eu/documents/ARKH-4a/data.json"
     },
     {
       "document": "PYR1",
@@ -712,7 +712,7 @@
       "occurrences": 1,
       "role": "syllabogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/PYR1/data.json"
+      "source_json": "https://lineara.eu/documents/PYR-1/data.json"
     }
   ],
   "interpretations": {
