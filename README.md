@@ -126,3 +126,6 @@ Expected SHA-256: `4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a577
 
 - [AB37 full 81-occurrence SigLA role census](docs/AB37_FULL_SIGLA_ROLE_CENSUS_2026-12-29.md)
 - [AB37 full role data](results/ab37-sigla-role-census-2026-12-29.json)
+
+- [Hurrian onomastic audit: DA-KU-SE-NE, HT103 and HT104](docs/HURRIAN_DA-KU-SE-NE_ONOMASTIC_AUDIT_2026-12-29.md)
+- [H-015: DA-KU-SE-NE Hurrian personal-name hypothesis](docs/HYPOTHESES.md#h-015--da-ku-se-ne-may-be-a-hurrian-personal-name)
