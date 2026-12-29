@@ -129,3 +129,6 @@ Expected SHA-256: `4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a577
 
 - [Hurrian onomastic audit: DA-KU-SE-NE, HT103 and HT104](docs/HURRIAN_DA-KU-SE-NE_ONOMASTIC_AUDIT_2026-12-29.md)
 - [H-015: DA-KU-SE-NE Hurrian personal-name hypothesis](docs/HYPOTHESES.md#h-015--da-ku-se-ne-may-be-a-hurrian-personal-name)
+
+- [HT104 Hurrian -tti model and Greek rival audit](docs/HT104_HURRIAN_TTI_MODEL_AUDIT_2026-12-29.md)
+- [H-016: HT104 Hurrian 1sg enclitic -tti hypothesis](docs/HYPOTHESES.md#h-016--ht104-final--ti-may-encode-hurrian-1sg-enclitic--tti-in-one-word-names)
