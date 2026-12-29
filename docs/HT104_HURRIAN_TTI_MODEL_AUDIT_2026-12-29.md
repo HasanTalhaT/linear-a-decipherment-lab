@@ -87,7 +87,8 @@ This result raises Hurrian from a possible source for one name to a high-priorit
 
 ## Sources
 
-- Van Soesbergen, Peter G. 2022. *The Decipherment of Minoan Linear A*, Vol. I, Part VI, especially the HT103/HT104 discussion and the -tte/-tti onomastic allomorph argument. [Author's online text](https://sites.google.com/view/minoan-script/volume-i/vol-i-part-vi); [HT104 analysis excerpt](https://www.academia.edu/143802535/Lecture_3_Prayers_On_Libation_Tables_THE_DECIPHERMENT_OF_MINOAN_LINEAR_A).
+- Van Soesbergen, Peter G. 2022. *The Decipherment of Minoan Linear A*, Vol. I, Part VI, for the cited Hurrian -tte/-tti onomastic allomorphs (Ullutta/Ullutti, Akitta/Akitte/Akitti) and the KH10 A-KI-PI-E-TE proposal. [Author's online text](https://sites.google.com/view/minoan-script/volume-i/vol-i-part-vi).
+- Van Soesbergen, Peter G. 2022. “Lecture 3: Prayers on Libation Tables”, for the specific HT103/HT104 -tti analysis, the proposed HT103 line-break restoration and the sentence-name interpretations. [Lecture text](https://www.academia.edu/143802535/Lecture_3_Prayers_On_Libation_Tables_THE_DECIPHERMENT_OF_MINOAN_LINEAR_A).
 - Wegner, Ilse & Allan R. Bomhard. 2020. *An Introduction to the Hurrian Language*, especially the enclitic pronoun paradigm (1sg -tta/-t) and šena “brother”. [Online reference](https://www.researchgate.net/publication/343976361_Wegner_Bomhard_-_An_Introduction_to_the_Hurrian_Language_2020).
 - Sasson, Jack M. 1974. “Hurrians and Hurrian Names in the Mari Texts”, *Ugarit-Forschungen* 6, pp. 357–393, especially p.385. [PDF](https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/240/2017/01/Sasson-1974_Hurrian-names-at-Mari_UF-1974.pdf).
 - Uchitel, Alexander. 2016. “Ships and shipment in Minoan Linear A”, *Minos* 39, pp.9–16, especially pp.13–14, Table 7. [Repository record](https://gredos.usal.es/handle/10366/133945).
