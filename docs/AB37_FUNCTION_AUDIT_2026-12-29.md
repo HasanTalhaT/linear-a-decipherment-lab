@@ -62,3 +62,10 @@ Salgarella’s account of Linear A as a logo-syllabary is relevant: simple signs
 - Patria, Enrica. *Reading Linear A before translating it*, pp. 2, 12; *Linear A between sound and meaning*, p. 6. Her AB37/TI logogram and “paid” proposal is recorded as a competing hypothesis, not adopted.
 - Godart, Louis & Jean-Pierre Olivier. 1976. *Recueil des inscriptions en linéaire A*, vol. I, pp. 170–171, for the HT104 discussion of an ideographic TI.
 - [HT104 lineara.eu dossier](https://www.lineara.eu/documents/HT-104/); [HT117a Patria dossier](https://patriapugliese.com/en/tablets/ht117a).
+
+
+## Follow-up: instance-level role control
+
+A selected check of ten records using the per-instance `signs[].role` field in lineara.eu's SigLA-derived JSON finds both syllabogram and logogram classifications for AB37. The selected set has 12 syllabogram positions and two logogram positions; these are diagnostic cases, not corpus prevalence. Syllabic contexts include HT61 MI-TI, HT63 KA-TI, HT7a QE-TI and TA-NA-TI, HT84 NU-TI, KN1a JA-KU-TI, HT Zd155 TI-TI, and all three HT104 examples. Logographic contexts include HT119 TI 7 and ZA12b TI 13. MA1c shows that an isolated TI without a numeral can still be classified by SigLA as a syllabogram.
+
+SigLA's own methodological paper says that simple signs may behave syllabically or logographically according to context; it also states that per-instance function assignments can be uncertain and revised. Accordingly, this audit records the database's classifications rather than treating them as final independent readings. See [the full selected instance-role audit](AB37_SYLLABIC_LOGOGRAPHIC_SPLIT_2026-12-29.md) and [machine-readable matrix](../results/ab37-instance-role-matrix-2026-12-29.json).
