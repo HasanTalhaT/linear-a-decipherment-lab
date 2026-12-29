@@ -34,6 +34,16 @@ The first HT 104 form is securely transcribed `DA-KU-SE-NE-TI` in the current si
 
 The HT 104 commentary on linear-a.ai proposes Hurrian-style `Takušenni` for `DA-KU-SE-NE` and several Semitic name readings for the other forms. Those are candidate interpretations, not independent evidence for either a Hurrian or Semitic language. The present audit deliberately does not adopt them.
 
+## A Hurrian -tti analysis of all three HT104 endings
+
+Van Soesbergen's revised 2022 proposal reads the three final TI signs as Hurrian -tti, a proposed onomastic allomorph of the standard 1sg enclitic -tta in one-word sentence-names. His parses are DA-KU-SE-NE-TI `{dag=u-šen(a)=ne-tti}`, I-DU-TI `{id=u=tti}`, and PA-DA-SU-TI `{pand=aš=u=tti}`. This is a unified local explanation for the repeated final sign and is compatible with SigLA's current classification of the three AB37 signs as syllabograms.
+
+The proposal is not established. Wegner and Bomhard's standard Hurrian paradigm lists -tta/-t, while Van Soesbergen's -tti relies on personal-name variants such as Ullutti and Akitti/Akitte. The third HT104 form is disputed (PA-DA-SU-TI / PA-RO-SU-TI); the proposed Hurrian root for the third item depends on PA-DA. AB09=SE must be justified as Hurrian /š/ independently. In addition, the cuneiform spelling A-ki-it-ti uses doubled -tt-, whereas Linear A records one CV sign TI; the orthographic treatment of gemination requires a separate control.
+
+Van Soesbergen also proposes that the first damaged HT103 DA-KU-SE-NE may have included TI across the line break. The pinned word layer has no such token, so the proposed restoration must remain separate from the two literal DA-KU-SE-NE tokens. His model therefore potentially treats the damaged first form as DA-KU-SE-NE-TI and the later occurrence as a distinct bare name, rather than as a simple base/extended pair.
+
+A rival Greek proposal by Mosenkis (2018) reads the three HT104 entries as Greek participial forms in -οντι, within a carpet-working interpretation of the heading. It also treats the final element as recurring inflection but requires non-standard sign correspondences; it deserves a fixed-rule test, not uncritical acceptance. See [full Hurrian -tti and Greek rival audit](HT104_HURRIAN_TTI_MODEL_AUDIT_2026-12-29.md) and [H-016](HYPOTHESES.md#h-016--ht104-final--ti-may-encode-hurrian-1sg-enclitic--tti-in-one-word-names).
+
 ## What the wider distribution says
 
 Across the full token-string scan, repeated final forms include `TA-NA-TI` (four records), and `I-TI`, `TA-TI`, `NU-TI`, and `RE-TI` (two each). The other forms are mostly singletons. This is compatible with a productive ending, but also with a recurring independent sign, a small number of formulaic names, or inherited word segmentation. The scan does not test whether the preceding material forms a stable stem, nor does it compare the sign's physical spacing and divider marks.
