@@ -22,6 +22,7 @@ linear-a-accounting = "linear_a_lab.accounting:main"
 linear-a-lexical-audit = "linear_a_lab.lexical_candidates:main"
 linear-a-pa3-audit = "linear_a_lab.pa3_audit:main"
 linear-a-sign-audit = "linear_a_lab.sign_values:main"
+linear-a-ti-scan = "linear_a_lab.ti_cluster:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
