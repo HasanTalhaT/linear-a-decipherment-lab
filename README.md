@@ -117,3 +117,6 @@ Expected SHA-256: `4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a577
 - [HT103–HT104 final -TI cluster audit](docs/HT103_HT104_TI_CLUSTER_AUDIT_2026-12-29.md)
 - [Full-corpus final -TI token scan](results/ti-final-token-scan-2026-12-29.json)
 - [Reproducible final -TI scan module](src/linear_a_lab/ti_cluster.py)
+
+- [AB37/TI syllabogram, logogram and context audit](docs/AB37_FUNCTION_AUDIT_2026-12-29.md)
+- [H-010: AB37 context-sensitive function hypothesis](docs/HYPOTHESES.md#h-010--ab37-ti-may-be-context-sensitive)
