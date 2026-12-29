@@ -113,3 +113,7 @@ Expected SHA-256: `4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a577
 
 - [HT103 DA-KU-SE-NE repetition and PA₃ boundary test](docs/HT103_DA-KU-SE-NE_REPETITION_AUDIT_2026-12-28.md)
 - [HT103 DA-KU-SE-NE corpus scan](results/ht103-da-ku-se-ne-corpus-scan-2026-12-28.json)
+
+- [HT103–HT104 final -TI cluster audit](docs/HT103_HT104_TI_CLUSTER_AUDIT_2026-12-29.md)
+- [Full-corpus final -TI token scan](results/ti-final-token-scan-2026-12-29.json)
+- [Reproducible final -TI scan module](src/linear_a_lab/ti_cluster.py)
