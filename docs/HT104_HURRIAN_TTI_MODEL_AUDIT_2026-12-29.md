@@ -25,6 +25,10 @@ Van Soesbergen's more specific claim is that -tte and -tti are optional allomorp
 
 The internal name element in DA-KU-SE-NE also has support independent of HT104. Hurrian šena means “brother”; related -šeni/-šenni elements occur in personal names at Mari, including Adal-šeni, Kipu-šeni and Turip-šeni (Sasson 1974, p. 385). Wegner and Bomhard record šenni < šen(a)+ne, with the so-called singular article/individualizing suffix.
 
+A further lexical control is positive for the second HT104 form: Wegner and Bomhard list Hurrian **id-** as a verb root meaning “to strike, to hit, to beat”, and provide forms such as `id=i=Ø`, `id=i=a` and `id=i=e(n)`. Thus the root in Van Soesbergen's `{id=u=tti}` is independently attested. The precise class marker is a separate issue: the standard Mittani paradigm uses -i- for transitive active/antipassive forms, whereas older Hurrian sources also attest a transitive -o/u- class marker in ergative constructions. Van Soesbergen's -u- analysis therefore needs an Old Hurrian/one-word-name account, not just the lexical root `id-`.
+
+The evidence is less even for the third stem. Van Soesbergen proposes `pand-` “to be right, just, good / to make right, just, good” and analyses `PA-DA-SU-TI` as `pand=aš=u=tti`. The root and its transitive/intransitive alternation are part of his own Linear A-Hurrian framework; the cited standard glossary search has not yet produced an independently verified `pand-` entry in the same form. This item is consequently weaker than the independently attested `id-` root and should remain a candidate pending a primary Hurrian lexical citation.
+
 ## 3. What the model explains well
 
 1. **Three parallel endings:** the same -tti proposal applies to DA-KU-SE-NE-TI, I-DU-TI and PA-DA-SU-TI on one tablet. This is a more economical local explanation than three unrelated suffixes, provided the roots and morphology are correct.
@@ -47,14 +51,18 @@ Van Soesbergen's Hurrian parse requires PA-DA-SU-TI, which he analyses as pand-a
 
 The analysis requires conventional Linear A transcriptions to map to Hurrian forms: DA to dag-, KU to -u-, SE to š, NE to -ne, and TI to -tti. The value of AB09 is conventionally written SE, but its correspondence to Hurrian /š/ needs independent control. The model cannot use a proposed Hurrian reading to validate the sign values that generated it.
 
-### D. Three name interpretations need a syntactic context
+### D. The double-object parse is unusual and underdetermined
+
+For DA-KU-SE-NE-TI, the proposal parses `-šena=ne` as “the brother” and then adds -tti as “me”, yielding a construction with two object-like elements (“make me, the brother, beautiful”). Van Soesbergen explicitly acknowledges that a double-object or double-case sentence-name analysis is unusual and offers other replacement-name interpretations involving a deceased brother. This flexibility means the form is compatible with the Hurrian model but does not uniquely confirm it. The exact syntax, case assignment and function of -ne must be demonstrated from independent Hurrian sentence-names.
+
+### F. Orthographic and morphological representation of -tti
 
 The tablet's arithmetic is secure (45½ + 20½ + 29 = 95), but it does not tell us whether the three entries are names, categories, commodities, partners or some mixture. A list of three Hurrian sentence-names ending in “me” is possible in the author's model, but the account context and the semantics of those names need to be explained independently. The three cases are one tablet/hand cluster, not three independent demonstrations of Hurrian morphology.
 ### E. Orthographic and morphological representation of -tti
 
 The Hurrian name evidence is written in cuneiform as spellings such as A-ki-it-ti, with doubled -tt-. Linear A is a CV syllabary and the HT104 form is written with the single sign AB37 conventionally transcribed TI. A syllabic spelling may not record consonant gemination in the same way as cuneiform, but that orthographic bridge must be stated and tested, not assumed. Van Soesbergen's own discussion of Hurrian cuneiform explains the contrast between doubled and single medial stops; the Linear A representation therefore needs a separate comparison with other geminates and consonant sequences. The value /tti/ is not independently demonstrated merely because the conventional sign label is TI.
 
-### F. The external status of the proposal
+### G. The external status of the proposal
 
 Van Soesbergen's six-part revised 2022 work is an author-published proposal that claims a Hurrian decipherment of Linear A. Its specific HT104 analysis is detailed and falsifiable, and its cited Hurrian onomastic forms can be checked independently. The broader decipherment claim has not been independently reproduced by a separate research team. The local HT104 proposal should therefore be tested on its own merits without adopting the whole-language claim.
 
@@ -89,7 +97,8 @@ This result raises Hurrian from a possible source for one name to a high-priorit
 
 - Van Soesbergen, Peter G. 2022. *The Decipherment of Minoan Linear A*, Vol. I, Part VI, for the cited Hurrian -tte/-tti onomastic allomorphs (Ullutta/Ullutti, Akitta/Akitte/Akitti) and the KH10 A-KI-PI-E-TE proposal. [Author's online text](https://sites.google.com/view/minoan-script/volume-i/vol-i-part-vi).
 - Van Soesbergen, Peter G. 2022. “Lecture 3: Prayers on Libation Tables”, for the specific HT103/HT104 -tti analysis, the proposed HT103 line-break restoration and the sentence-name interpretations. [Lecture text](https://www.academia.edu/143802535/Lecture_3_Prayers_On_Libation_Tables_THE_DECIPHERMENT_OF_MINOAN_LINEAR_A).
-- Wegner, Ilse & Allan R. Bomhard. 2020. *An Introduction to the Hurrian Language*, especially the enclitic pronoun paradigm (1sg -tta/-t) and šena “brother”. [Online reference](https://www.researchgate.net/publication/343976361_Wegner_Bomhard_-_An_Introduction_to_the_Hurrian_Language_2020).
+- Wegner, Ilse & Allan R. Bomhard. 2020. *An Introduction to the Hurrian Language*, especially the 1sg enclitic paradigm (-tta/-t), the šena “brother” entry, and the verb root id- “to strike/hit/beat” (p.111). [Online reference](https://www.researchgate.net/publication/343976361_Wegner_Bomhard_-_An_Introduction_to_the_Hurrian_Language_2020).
+- Wilhelm, Gernot. 2008. “The Hurrian Language”, in *The Ancient Languages of Asia Minor*, on transitivity markers: -i- in Mittani Hurrian and an older -o/u- class marker in some ergative constructions. [Online PDF extract](https://www.bisi.ac.uk/wp-content/uploads/languages_of_iraq.pdf).
 - Sasson, Jack M. 1974. “Hurrians and Hurrian Names in the Mari Texts”, *Ugarit-Forschungen* 6, pp. 357–393, especially p.385. [PDF](https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/240/2017/01/Sasson-1974_Hurrian-names-at-Mari_UF-1974.pdf).
 - Uchitel, Alexander. 2016. “Ships and shipment in Minoan Linear A”, *Minos* 39, pp.9–16, especially pp.13–14, Table 7. [Repository record](https://gredos.usal.es/handle/10366/133945).
 - [HT103 current epigraphic discussion](https://linear-a.ai/texts/HT103/) and [lineara.eu sign-by-sign transcription](https://lineara.eu/documents/HT-103/).
