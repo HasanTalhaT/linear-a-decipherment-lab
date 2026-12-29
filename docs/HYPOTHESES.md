@@ -37,7 +37,9 @@ Treat `-TI` as unresolved. A verbal-person interpretation is only one possible m
 
 **Candidate base/extended pairs:** only three exact pairs occur in the full 599-type sample: `DA-KU-SE-NE / DA-KU-SE-NE-TI` (HT103/HT104), `JA-KU / JA-KU-TI` (MA2b/KN1a), and `RI-RU-MA / RI-RU-MA-TI` (HT118/PH(?)31b). No pair shares an object or assigned scribe. The last record has uncertain provenance.
 
-These results justify retaining -TI as a candidate ending, but do not establish a suffix, a person/tense value or a Semitic morpheme. The test is exploratory, uses conventional Linear B-derived vowel groups, and does not fully control lexical, genre, site or scribal dependence. See [full-corpus replication](FULL_CORPUS_REPLICATION_2026-12-28.md) and [morphology audit](MORPHOLOGY_ENDING_AUDIT_2026-12-28.md).
+**Independent descriptive scan of the complete 1,721-record word layer (29 Dec 2026):** 49 token strings end in -TI, representing 42 forms across 40 records. HT104 contains three such forms on one tablet and one hand: DA-KU-SE-NE-TI, I-DU-TI and PA-DA-SU-TI. DA-KU-SE-NE occurs twice without -TI on HT103. This strengthens the case for testing a shared final element, but HT104 is one dependent cluster, not three independent observations. GORILA allows TI as an ideogram; the third form is also paleographically disputed (PA-DA-SU-TI / PA-RO-SU-TI). The string scan is not a morphological segmentation.
+
+These results justify retaining -TI as a candidate ending, but do not establish a suffix, a person/tense value or a Semitic morpheme. The test is exploratory, uses conventional Linear B-derived vowel groups, and does not fully control lexical, genre, site or scribal dependence. See [full-corpus replication](FULL_CORPUS_REPLICATION_2026-12-28.md), [morphology audit](MORPHOLOGY_ENDING_AUDIT_2026-12-28.md), and [HT103–HT104 cluster audit](HT103_HT104_TI_CLUSTER_AUDIT_2026-12-29.md) with its [machine-readable scan](../results/ti-final-token-scan-2026-12-29.json).
 
 ## H-004 — A-/JA- alternation in a libation-formula slot
 
