@@ -23,13 +23,13 @@ def audit_ti_final_tokens(documents: dict[str, dict[str, Any]]) -> dict[str, Any
     for document_id, document in documents.items():
         labels = [normalize_label(str(value)) for value in document.get("transliteratedWords", [])]
         for index, label in enumerate(labels):
-            if label == "\\n" or not label.endswith("-TI"):
+            if label == "\n" or not label.endswith("-TI"):
                 continue
             start = index
-            while start > 0 and labels[start - 1] != "\\n":
+            while start > 0 and labels[start - 1] != "\n":
                 start -= 1
             end = index + 1
-            while end < len(labels) and labels[end] != "\\n":
+            while end < len(labels) and labels[end] != "\n":
                 end += 1
             raw_words = document.get("words", [])
             row = {
@@ -115,7 +115,7 @@ def main(argv: list[str] | None = None) -> int:
             if mismatches:
                 raise ValueError(f"Pinned -TI counts changed: {mismatches}")
         args.output.parent.mkdir(parents=True, exist_ok=True)
-        args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+        args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     except (OSError, ValueError, KeyError, UnicodeDecodeError) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 1
