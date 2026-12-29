@@ -5,6 +5,9 @@
 
 ## 1. Main result
 
+> **Scope note (29 December 2026):** this document is a selected ten-object diagnostic sample (12 syllabogram labels and two logogram labels), not a prevalence estimate. The subsequent full SigLA-traced census covers all 81 positions across 61 records and supersedes this sample for role-frequency reporting: 78 syllabogram labels and three logogram labels. See [full census](AB37_FULL_SIGLA_ROLE_CENSUS_2026-12-29.md) and [machine-readable data](../results/ab37-sigla-role-census-2026-12-29.json).
+
+
 The per-instance role field surfaced by lineara.eu assigns AB37 both **syllabogram** and **logogram** functions in different contexts. In the selected case set, 12 AB37 positions are annotated as syllabograms and two as logograms. These figures describe only the cases chosen for this audit; they are not corpus-wide role frequencies.
 
 This matters because the sign's global dossier labels AB37 a syllabogram, while its occurrence-level database can classify a particular instance differently. The distinction is not contradictory. SigLA's published methodology explicitly says that simple Linear A signs may behave syllabically or logographically according to context. It also says that ambiguous instances are assigned the most likely role based on context and that the assignment may be revised.
