@@ -356,3 +356,10 @@ Reviewed the current lineara.eu AB37 sign dossier and the displayed SigLA-traced
 The displayed contexts include HT104's three final TI entries, isolated MA1c TI, line-initial ZA12b TI before 13 and HT27a TI, and occurrences after a quantity or within longer strings. These contexts make an unqualified “TI always follows an overt term” claim too strong, but do not by themselves refute a logogram: an isolated sign may be elliptical or contextually supplied. Patria's proposed logogram “paid” is retained as a competing hypothesis; Salgarella's logo-syllabary account makes context-sensitive function typologically possible but does not prove it for AB37.
 
 Added docs/AB37_FUNCTION_AUDIT_2026-12-29.md and H-010 to the hypothesis register. The audit keeps syllabogram, logogram/status-marker, polyvalent and editorial-segmentation models distinct. The next decisive step is an object-level export of every AB37 occurrence with face, line, physical spacing, divider marks, damage and scribe. No new phonetic value or decipherment is claimed.
+
+
+## 2026-12-29 — HT117a control: Patria's TI segmentation is not neutral
+
+Compared the Ariana Project's conventional transcription of HT117a with Patria's published reading. The neutral sequence records KO-SA-I-TI and DA-NE-KU-TI as sign groups. Patria separates the final AB37 as a TI logogram in both entries; for DA-NE-KU-TI she also assigns AB24 the disputed value *jo* rather than the conventional *ne*. Her “TI follows the term” observation at HT117a therefore depends on a re-segmentation and sign-value proposal. It cannot be counted as independent evidence for the logogram without first validating those two steps.
+
+This does not refute the logogram proposal. It identifies its evidential dependency and a direct test: establish the physical word boundary and AB24 value independently of the proposed translation. Updated docs/AB37_FUNCTION_AUDIT_2026-12-29.md and H-010 accordingly.
