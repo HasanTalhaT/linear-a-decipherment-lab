@@ -20,7 +20,9 @@
       "logogram": 3.7
     },
     "all_occurrence_labels_certain": true,
-    "ht104_positions_are_one_tablet_hand_cluster": true
+    "ht104_positions_are_one_tablet_hand_cluster": true,
+    "logogram_physical_object_clusters": 2,
+    "logogram_record_count": 3
   },
   "objects": [
     {
@@ -91,7 +93,8 @@
       "occurrences": 1,
       "role": "logogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/HT-119/data.json"
+      "source_json": "https://lineara.eu/documents/HT-119/data.json",
+      "physical_object_group": "HT119 tablet"
     },
     {
       "document": "HT12",
@@ -418,7 +421,9 @@
       "occurrences": 1,
       "role": "logogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/ZA-12a/data.json"
+      "source_json": "https://lineara.eu/documents/ZA-12a/data.json",
+      "physical_object_group": "ZA12 recto/verso tablet",
+      "surface": "recto"
     },
     {
       "document": "ZA12b",
@@ -429,7 +434,9 @@
       "occurrences": 1,
       "role": "logogram",
       "certainty": "certain",
-      "source_json": "https://lineara.eu/documents/ZA-12b/data.json"
+      "source_json": "https://lineara.eu/documents/ZA-12b/data.json",
+      "physical_object_group": "ZA12 recto/verso tablet",
+      "surface": "verso"
     },
     {
       "document": "ZA14",
@@ -718,9 +725,9 @@
   "interpretations": {
     "central_result": "The full 81-occurrence SigLA-traced census assigns 78 AB37 instances to syllabogram and 3 to logogram.",
     "logogram_contexts": [
-      "HT119 position 12: TI occurs as an accounting entry associated with a quantity of 7.",
-      "ZA12a position 2: TI occurs before 13; the sign-by-sign record also classifies neighbouring PA and RU as logograms.",
-      "ZA12b position 3: TI occurs before 13; the sign-by-sign record also classifies neighbouring PA and RU as logograms."
+      "HT119 position 12: AB37 occurs after the preceding quantity 7 and before its own quantity 7; lineara.eu's derived account rows count TI 7 as an entry.",
+      "ZA12a position 2 (recto) and ZA12b position 3 (verso) are the same physical tablet, not two independent tablets. Both faces preserve the PA–TI–RU commodity sequence, and TI is followed by 13 on each face.",
+      "The linear-a.ai reading proposes PA = wheat, TI = figs, RU = pomegranates. These are candidate/speculative lexical identifications, not accepted glosses."
     ],
     "syllabogram_controls": [
       "HT35 positions 1–2 are consecutive AB37 syllabograms in TI-TI-KU.",
@@ -732,7 +739,9 @@
       "The 78/3 split is the database's classification, not proof of the sign's actual linguistic function.",
       "The three logogram instances are not three independent semantic observations: ZA12a and ZA12b are closely related Zakros tablets and HT119 is an accounting tablet.",
       "A single-sign word layer entry (for example MA1c or MA2b) may still be classified as a syllabogram; isolation alone does not imply logography.",
-      "The 81-occurrence census concerns traced positions only; the 103 word-list and 108 sign-by-sign layer counts have different coverage and must not be pooled."
+      "The 81-occurrence census concerns traced positions only; the 103 word-list and 108 sign-by-sign layer counts have different coverage and must not be pooled.",
+      "The three logogram positions belong to only two physical tablets: HT119 and the two faces ZA12a/ZA12b of the same tablet.",
+      "HT119's derived accounting entries add to 159, whereas its KU-RO total is 160; this one-unit discrepancy means its TI 7 entry cannot be used as an exact arithmetic validation of a proposed semantic role."
     ]
   }
 }
