@@ -29,12 +29,9 @@ The internal name element in DA-KU-SE-NE also has support independent of HT104. 
 
 A further lexical control is positive for the second HT104 form: Wegner and Bomhard list Hurrian **id-** as a verb root meaning “to strike, to hit, to beat”, and provide forms such as `id=i=Ø`, `id=i=a` and `id=i=e(n)`. Thus the root in Van Soesbergen's `{id=u=tti}` is independently attested. The precise class marker is a separate issue: the standard Mittani paradigm uses -i- for transitive active/antipassive forms, whereas older Hurrian sources also attest a transitive -o/u- class marker in ergative constructions. Van Soesbergen's -u- analysis therefore needs an Old Hurrian/one-word-name account, not just the lexical root `id-`.
 
-The evidence is less even for the third stem. Van Soesbergen proposes `pand-` “to be right, just, good / to make right, just, good” and analyses `PA-DA-SU-TI` as `pand=aš=u=tti`. The root and its transitive/intransitive alternation are part of his own Linear A-Hurrian framework; the cited standard glossary search has not yet produced an independently verified `pand-` entry in the same form. This item is consequently weaker than the independently attested `id-` root and should remain a candidate pending a primary Hurrian lexical citation.
+The evidence is less even for the third stem. Van Soesbergen proposes `pand-` “to be right, just, good / to make right, just, good” and analyses `PA-DA-SU-TI` as `pand=aš=u=tti`. Wegner and Bomhard independently record the related adverb `pand-/fand-` “to the right; rightly” and the noun `fandari-nni` (“cook”), but do not list the exact transitive verb “to make right/good” in this paradigm. This provides a semantic/phonological neighbour, not independent confirmation of the full verb stem, its transitive extension, or the proposed HT104 parse. The item remains weaker than the independently attested `id-` root.
 
 ## 3. What the model explains well
-
-The second HT104 form has stronger independent lexical support than a mere resemblance: Hurrian `id-` “to strike/hit/beat” is recorded by Wegner and Bomhard. However, their attested forms use `-i-` (for example `id=i=a`) and their treatment of `-u` is disputed. The exact proposed `id=u=tti` “Hit me” must be tested as a whole against the Old Hurrian transitive-perfect analysis and the alternative description of `=u` forms as unclear/intransitive.
-
 
 1. **Three parallel endings:** the same -tti proposal applies to DA-KU-SE-NE-TI, I-DU-TI and PA-DA-SU-TI on one tablet. This is a more economical local explanation than three unrelated suffixes, provided the roots and morphology are correct.
 2. **SigLA's role labels:** the current SigLA instance data classifies all three HT104 AB37 positions as syllabograms. A phonetic sequence /tti/ is therefore compatible with the current per-instance classification, although the classification itself is an editorial judgment.
@@ -60,9 +57,8 @@ The analysis requires conventional Linear A transcriptions to map to Hurrian for
 
 For DA-KU-SE-NE-TI, the proposal parses `-šena=ne` as “the brother” and then adds -tti as “me”, yielding a construction with two object-like elements (“make me, the brother, beautiful”). Van Soesbergen explicitly acknowledges that a double-object or double-case sentence-name analysis is unusual and offers other replacement-name interpretations involving a deceased brother. This flexibility means the form is compatible with the Hurrian model but does not uniquely confirm it. The exact syntax, case assignment and function of -ne must be demonstrated from independent Hurrian sentence-names.
 
-### F. Orthographic and morphological representation of -tti
-
 The tablet's arithmetic is secure (45½ + 20½ + 29 = 95), but it does not tell us whether the three entries are names, categories, commodities, partners or some mixture. A list of three Hurrian sentence-names ending in “me” is possible in the author's model, but the account context and the semantics of those names need to be explained independently. The three cases are one tablet/hand cluster, not three independent demonstrations of Hurrian morphology.
+
 ### E. The -u- class marker and object syntax remain disputed
 
 The reading of I-DU-TI as `id=u=tti` is not a straightforward application of the core Hurrian paradigm. Wegner and Bomhard list the root `id-` with `id=i=Ø`, `id=i=a`, `id=i+l=anni` and `id=i=e(n)`. Their discussion of old `=u` forms says the function is unclear and notes that these forms lack an absolutive object; elsewhere they report a Khačikjan analysis of `-u-` as a transitive perfect marker in the Tiš-atal variety (`pa=ašt=u=m`, “he built”). Fournet and Bomhard discuss yet another interpretation of `-u-` as a transitive passive valency marker. The proposals are not identical and cannot be merged into one settled rule.
@@ -78,7 +74,7 @@ Wegner and Bomhard's glossary independently records `pand- [fand-]` as an adverb
 
 The Hurrian name evidence is written in cuneiform as spellings such as A-ki-it-ti, with doubled -tt-. Linear A is a CV syllabary and the HT104 form is written with the single sign AB37 conventionally transcribed TI. A syllabic spelling may not record consonant gemination in the same way as cuneiform, but that orthographic bridge must be stated and tested, not assumed. Van Soesbergen's own discussion of Hurrian cuneiform explains the contrast between doubled and single medial stops; the Linear A representation therefore needs a separate comparison with other geminates and consonant sequences. The value /tti/ is not independently demonstrated merely because the conventional sign label is TI.
 
-### G. The external status of the proposal
+### H. The external status of the proposal
 
 Van Soesbergen's six-part revised 2022 work is an author-published proposal that claims a Hurrian decipherment of Linear A. Its specific HT104 analysis is detailed and falsifiable, and its cited Hurrian onomastic forms can be checked independently. The broader decipherment claim has not been independently reproduced by a separate research team. The local HT104 proposal should therefore be tested on its own merits without adopting the whole-language claim.
 
