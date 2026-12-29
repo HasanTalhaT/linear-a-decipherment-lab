@@ -94,3 +94,17 @@ The census reproduces the current database's `signs[].role` and `certain` fields
 The ZA 12a and ZA 12b records are the recto and verso of the same physical tablet, not two independent tablets. Both faces preserve the same PA–TI–RU commodity sequence and the amount 13 after TI. The alternative linear-a.ai reading proposes wheat / figs / pomegranates; TI = figs is only a candidate identification. This repeated two-face pattern is more coherent evidence for a logographic commodity label than HT119 alone, but remains one tablet-level observation. See [ZA 12a](https://linear-a.ai/texts/ZA12a/) and [ZA 12b](https://linear-a.ai/texts/ZA12b/).
 
 HT119 requires a separate caution. Its derived accounting rows sum to 159 (34 + 68 + 13 + 10 + 7 + 7 + 10 + 2 + 8), while the closing KU-RO is 160. The one-unit difference means the TI 7 line cannot be presented as an exact arithmetic closure or as semantic proof. The sign's SigLA role label remains logogram; what it denotes remains unknown.
+
+
+## Additional lexical control: AB30/NI is already the fig logogram
+
+The candidate gloss “TI = figs” in the linear-a.ai ZA 12 interpretation needs an independent control. Ruth Palmer's 1995 commodity survey lists AB 30 / NI as the Linear A fig ideogram among the nine commodities with close Linear B parallels. Ester Salgarella's 2026 chapter, “Designing Signs: Processes of Sign Creation in Bronze Age Aegean Scripts”, goes further: AB 30/NI is both a syllabogram (conventionally /ni/) and the logogram for figs in Linear A and Linear B; its shape is interpreted as a fig-tree branch and the phonetic value as acrophonic from the Minoan word for fig, *nikyleon*.
+
+This does not logically exclude another fig-related sign or a distinct processed-fig category at ZA 12. But the current TI = figs proposal is not independently established and conflicts with an already recognised fig logogram. It also derives TI's proposed reading from Semitic *tiʾin*, within the Tinitic analysis, so it cannot be used as independent evidence for either a Semitic decipherment or the semantic identification of AB37.
+
+**Working treatment:** retain SigLA's logogram classification for AB37 in the ZA 12 commodity-list context; leave its commodity meaning unknown. Record TI = figs as a low-confidence external candidate that must explain the existing AB30/NI identification and predict an independently observable distinction between the two signs.
+
+Sources:
+- Palmer, Ruth. 1995. “Linear A Commodities: A Comparison of Resources”, in *Politeia: Society and State in the Aegean Bronze Age*, Aegaeum 12, pp. 133–144, especially pp. 134–135.
+- Salgarella, Ester. 2026. “Designing Signs: Processes of Sign Creation in Bronze Age Aegean Scripts”, in *La voce, il segno e il mezzo*, especially pp. 44–47.
+- The TI = figs candidate appears in the [linear-a.ai ZA 12a](https://linear-a.ai/texts/ZA12a/) and [ZA 12b](https://linear-a.ai/texts/ZA12b/) commentary; both pages classify the reading as Candidate and the overall translation as Speculative.
