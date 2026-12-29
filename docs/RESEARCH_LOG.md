@@ -394,3 +394,10 @@ The three AB37 positions classified by SigLA as logograms occur on only two phys
 HT119 is a separate tablet by HT Scribe 9. Its sign sequence has `... TU 7 TI 7`, and SigLA classifies AB37 as a logogram. However, the derived accounting rows sum to 159 (34 + 68 + 13 + 10 + 7 + 7 + 10 + 2 + 8), while the final KU-RO is 160. The one-unit mismatch means HT119 cannot be used as an exact arithmetic validation of the TI entry or its semantic interpretation.
 
 Updated the full census JSON with `physical_object_group` and `surface` fields for ZA12a/ZA12b, recorded two physical object clusters for the three logogram positions, and revised the full census report and H-014. The 78/3 result remains a count of SigLA-traced instances, not an independence-adjusted frequency.
+
+
+## 2026-12-29 — AB30/NI control weakens the proposed TI = figs gloss
+
+The ZA12 recto/verso logogram context prompted a lexical cross-check. Palmer (1995, pp.134–135) lists AB30/NI as the Linear A fig ideogram among the commodities with close Linear B parallels. Salgarella (2026, pp.44–47), in “Designing Signs: Processes of Sign Creation in Bronze Age Aegean Scripts”, states that AB30/NI is both a syllabogram /ni/ and the logogram for figs in Linear A and Linear B; she relates the sign's shape to a fig-tree branch and its phonetic value to acrophony from Minoan *nikyleon*.
+
+This does not logically exclude a second sign for a different kind of fig product, but no such distinction is independently demonstrated here. The linear-a.ai reading of TI as Semitic *tiʾin* (“figs”) is labelled Candidate within its Tinitic proposal, while the overall ZA12 translations are labelled Speculative. It therefore cannot be treated as an independent semantic confirmation of AB37's role or of a Semitic decipherment. The safest result remains: AB37 is classified as a logogram in the ZA12 commodity-list context; the commodity is unknown. H-014 and the full census report now record the AB30/NI counter-control.
