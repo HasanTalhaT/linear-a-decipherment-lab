@@ -8,10 +8,10 @@ def test_final_ti_scan_counts_forms_without_claiming_morphemes():
             "support": "Tablet",
             "scribe": "HT Scribe 5",
             "transliteratedWords": [
-                "DA-KU-SE-NE-TI", "45", "\\n", "I-DU-TI", "20", "\\n",
+                "DA-KU-SE-NE-TI", "45", "\n", "I-DU-TI", "20", "\n",
                 "PA-DA-SU-TI", "29",
             ],
-            "words": ["a", "b", "\\n", "c", "d", "\\n", "e", "f"],
+            "words": ["a", "b", "\n", "c", "d", "\n", "e", "f"],
         },
         "HT103": {
             "site": "Haghia Triada",
