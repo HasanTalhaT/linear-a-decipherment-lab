@@ -415,3 +415,18 @@ The Hurrian onomastic element -šeni “brother” has independent parallels in 
 The analysis has important limits. Linear A AB09 is conventionally labelled SE; its correspondence to Hurrian /š/ must be independently justified. The first element's form and meaning remain disputed. A Hurrian personal name would not establish that Linear A as a whole records Hurrian. Nor does Hurrian 1sg enclitic -tta directly explain Linear A -TI without an explicit phonological and morphological bridge. The first HT103 DA-KU-SE-NE occurrence is damaged in two sign positions, so its proposed exact form needs facsimile-level checking.
 
 Added docs/HURRIAN_DA-KU-SE-NE_ONOMASTIC_AUDIT_2026-12-29.md and H-015. Updated H-003 to track a Hurrian personal-name alternative alongside suffix, classifier, and logogram analyses. This raises the priority of Hurrian as an onomastic/contact hypothesis for the DA-KU family, not as a proven archive language.
+
+
+## 2026-12-29 — HT104 Hurrian -tti model: a unified but narrowly based explanation
+
+A close reading of Van Soesbergen's 2022 revised work identified a specific Hurrian analysis for all three HT104 final TI signs. He proposes -tti as an optional onomastic allomorph of standard 1sg enclitic -tta in one-word sentence-names, citing Ullutta/Ullutti (Šuššarrā, Mari, Tigunāni) and Akitta/Akitte/Akitti (Nuzi). He applies it to DA-KU-SE-NE-TI {dag=u-šen(a)=ne-tti}, I-DU-TI {id=u=tti}, and PA-DA-SU-TI {pand=aš=u=tti}. He interprets these as sentence-names ending in “me”, including “Make me, the brother, beautiful”, “Hit me”, and “Make me right/good”.
+
+This strengthens the local Hurrian hypothesis because the same morphological element explains three parallel endings on HT104, and the current SigLA data classifies all three AB37 signs as syllabograms. However, Wegner and Bomhard's standard Hurrian paradigm lists 1sg -tta (long) and -t (short), not -tti. Van Soesbergen's -tti depends on special onomastic variants, not the basic paradigm. Cuneiform forms show doubled -tt-, while Linear A writes a single CV sign TI; the orthographic representation of gemination is a separate unproven step.
+
+A further Linear A comparator in Van Soesbergen is KH10 A-KI-PI-E-TE, which he offers as a possible one-word name in -tte ({ag=i=b=tte}, “He/she (a numen) brought me”), alongside an alternative theophoric -Tešub explanation. This is a useful prediction to test with fixed rules, but not an independent replication because the same author proposes both interpretations.
+
+The HT103 connection is also revised: Van Soesbergen suggests that the first damaged DA-KU-SE-NE on HT103 may have had TI written at the beginning of the next line, so that it is another DA-KU-SE-NE-TI sentence-name; the later HT103 DA-KU-SE-NE would then be a distinct bare name. The pinned corpus word layer still records two bare DA-KU-SE-NE tokens and no -TI token on HT103. This restoration must remain separate from the transcription until the tablet edge is re-inspected.
+
+A rival Greek analysis by Iurii Mosenkis (2018) treats the HT104 entries as dative participles in -οντι under a carpet-production heading: “to the carder”, “to the wool-stretcher”, “to the primary processor”. It uses non-standard Linear A sign equivalences and disputed NE/NO readings, so it is speculative; nonetheless, it offers an explicit competitor to score under fixed rules.
+
+Added docs/HT104_HURRIAN_TTI_MODEL_AUDIT_2026-12-29.md, H-016 and a section in the HT103–HT104 cluster audit. The earlier research-log statement that Hurrian -tta does not explain Linear A -TI is now qualified: the normal paradigm is -tta/-t, but a specific, contested -tti allomorph is proposed for one-word personal names. This does not establish that Linear A as a whole is Hurrian.
