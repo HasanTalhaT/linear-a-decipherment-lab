@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-29",
+  "title": "Selected AB37 instance-role matrix",
+  "method": {
+    "source": "lineara.eu per-document data.json, merged from lineara.xyz and SigLA",
+    "field": "signs[].role",
+    "note": "Selected diagnostic cases only; not a random sample and not a full-corpus prevalence estimate. SigLA states that per-instance function is assigned contextually and may be revised.",
+    "independence": "Multiple signs on the same tablet are clustered by document; HT104's three signs count as one document/hand cluster."
+  },
+  "role_counts_in_selected_case_set": {
+    "syllabogram_instances": 12,
+    "logogram_instances": 2,
+    "documents": 10,
+    "warning": "Counts describe only the selected diagnostic cases listed below, not all AB37 occurrences."
+  },
+  "cases": [
+    {
+      "document": "HT 61",
+      "site": "Haghia Triada",
+      "support": "tablet",
+      "scribe": null,
+      "positions": [
+        2
+      ],
+      "sigla_roles": [
+        "syllabogram"
+      ],
+      "certain": true,
+      "word_layer": [
+        "mi-ti"
+      ],
+      "context": "AB73 mi + AB37 ti | A579 + 6",
+      "interpretation_class": "syllabic-word-context",
+      "source_json": "https://lineara.eu/documents/HT-61/data.json",
+      "source_page": "https://lineara.eu/documents/HT-61/"
+    },
+    {
+      "document": "HT 63",
+      "site": "Haghia Triada",
+      "support": "tablet",
+      "scribe": "HT Scribe 23",
+      "positions": [
+        4
+      ],
+      "sigla_roles": [
+        "syllabogram"
+      ],
+      "certain": true,
+      "word_layer": [
+        "ka-ti"
+      ],
+      "context": "A305 | te 1 ka AB37-ti 1 su AB29",
+      "interpretation_class": "syllabic-word-context",
+      "source_json": "https://lineara.eu/documents/HT-63/data.json",
+      "source_page": "https://lineara.eu/documents/HT-63/"
+    },
+    {
+      "document": "HT 7a",
+      "site": "Haghia Triada",
+      "support": "tablet",
+      "scribe": "HT Scribe 11",
+      "positions": [
+        2,
+        11
+      ],
+      "sigla_roles": [
+        "syllabogram",
+        "syllabogram"
+      ],
+      "certain": true,
+      "word_layer": [
+        "qe-ti",
+        "ta-na-ti"
+      ],
+      "context": "qe-ti | VIR; ta-na-ti 1 da-re",
+      "interpretation_class": "syllabic-word-context",
+      "source_json": "https://lineara.eu/documents/HT-7a/data.json",
+      "source_page": "https://lineara.eu/documents/HT-7a/"
+    },
+    {
+      "document": "HT 84",
+      "site": "Haghia Triada",
+      "support": "tablet",
+      "scribe": null,
+      "positions": [
+        6
+      ],
+      "sigla_roles": [
+        "syllabogram"
+      ],
+      "certain": true,
+      "word_layer": [
+        "nu-ti"
+      ],
+      "context": "[damaged sign] nu-ti | VIR",
+      "interpretation_class": "syllabic-word-context",
+      "source_json": "https://lineara.eu/documents/HT-84/data.json",
+      "source_page": "https://lineara.eu/documents/HT-84/"
+    },
+    {
+      "document": "HT Zd 155",
+      "site": "Haghia Triada",
+      "support": "graffiti",
+      "scribe": null,
+      "positions": [
+        6,
+        7
+      ],
+      "sigla_roles": [
+        "syllabogram",
+        "syllabogram"
+      ],
+      "certain": true,
+      "word_layer": [
+        "na-ma-ma-ti-ti-*319"
+      ],
+      "context": "na-ma-ma + AB37-ti + AB37-ti + A319; no numerals",
+      "interpretation_class": "repeated-syllabogram-sequence",
+      "source_json": "https://lineara.eu/documents/HT-Zd-155/data.json",
+      "source_page": "https://lineara.eu/documents/HT-Zd-155/"
+    },
+    {
+      "document": "KN 1a",
+      "site": "Knossos",
+      "support": "tablet",
+      "scribe": null,
+      "positions": [
+        3
+      ],
+      "sigla_roles": [
+        "syllabogram"
+      ],
+      "certain": true,
+      "word_layer": [
+        "ja-ku-ti"
+      ],
+      "context": "ja-ku-ti on line 1; E 240 on line 2",
+      "interpretation_class": "syllabic-word-context",
+      "source_json": "https://lineara.eu/documents/KN-1a/data.json",
+      "source_page": "https://lineara.eu/documents/KN-1a/"
+    },
+    {
+      "document": "HT 104",
+      "site": "Haghia Triada",
+      "support": "tablet",
+      "scribe": "HT Scribe 5",
+      "positions": [
+        8,
+        12,
+        17
+      ],
+      "sigla_roles": [
+        "syllabogram",
+        "syllabogram",
+        "syllabogram"
+      ],
+      "certain": true,
+      "word_layer": [
+        "da-ku-se-ne-ti",
+        "i-du-ti",
+        "pa-da-su-ti"
+      ],
+      "context": "three sign groups, each ending AB37, each followed by an amount (45½, 20½, 29)",
+      "interpretation_class": "syllabic-word-context; one dependent tablet/hand cluster",
+      "source_json": "https://lineara.eu/documents/HT-104/data.json",
+      "source_page": "https://lineara.eu/documents/HT-104/"
+    },
+    {
+      "document": "MA 1c",
+      "site": "Mallia",
+      "support": "tablet",
+      "scribe": null,
+      "positions": [
+        1
+      ],
+      "sigla_roles": [
+        "syllabogram"
+      ],
+      "certain": true,
+      "word_layer": [
+        "ti"
+      ],
+      "context": "isolated AB37; no numerals",
+      "interpretation_class": "isolated-sign-control; SigLA labels syllabogram",
+      "source_json": "https://lineara.eu/documents/MA-1c/data.json",
+      "source_page": "https://lineara.eu/documents/MA-1c/"
+    },
+    {
+      "document": "HT 119",
+      "site": "Haghia Triada",
+      "support": "tablet",
+      "scribe": "HT Scribe 9",
+      "positions": [
+        12
+      ],
+      "sigla_roles": [
+        "logogram"
+      ],
+      "certain": true,
+      "word_layer": [],
+      "context": "KU AB56 NA TU 7 + AB37-ti + 7; derived entry layer records TI 7 as its own entry",
+      "interpretation_class": "isolated-accounting-logogram-context",
+      "source_json": "https://lineara.eu/documents/HT-119/data.json",
+      "source_page": "https://lineara.eu/documents/HT-119/"
+    },
+    {
+      "document": "ZA 12b",
+      "site": "Zakros",
+      "support": "tablet",
+      "scribe": null,
+      "positions": [
+        3
+      ],
+      "sigla_roles": [
+        "logogram"
+      ],
+      "certain": true,
+      "word_layer": [],
+      "context": "AB37-ti 13 + AB26-ru 26; no word layer; upper lines damaged",
+      "interpretation_class": "isolated-accounting-logogram-context",
+      "source_json": "https://lineara.eu/documents/ZA-12b/data.json",
+      "source_page": "https://lineara.eu/documents/ZA-12b/"
+    }
+  ],
+  "interpretation": {
+    "result": "The selected SigLA instance annotations assign AB37 both syllabogram and logogram roles, depending on context.",
+    "not_established": [
+      "The phonetic value /ti/ is not independently proven by these role labels.",
+      "The logogram's semantic value is unknown; this does not validate Patria's proposed gloss 'paid'.",
+      "The selected cases do not establish the percentage of all AB37 occurrences in either role.",
+      "SigLA's word boundaries and per-instance roles are editorial analyses, not direct physical dividers in every case."
+    ],
+    "research_implication": "A context-sensitive role model is better supported than either a universal syllabogram or universal logogram model. The terminal -TI strings must be tested separately from the sign's per-instance role."
+  }
+}
