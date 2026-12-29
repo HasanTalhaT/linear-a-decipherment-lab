@@ -16,11 +16,13 @@ The AB37 dossier lists **81 traced occurrences across 61 document records**. Che
 
 All 81 AB37 entries in this traced set are marked `certain: true` in the current JSON export. The role labels are SigLA/lineara's contextual editorial classifications; they are not 81 independent paleographic re-evaluations by this lab.
 
-The three logogram-classified positions are:
+The three logogram-classified positions occur on **two physical tablets**, not three. ZA 12a and ZA 12b are the recto and verso of the same tablet (as explicitly described in the linear-a.ai tablet records). The positions are:
 
 - **HT 119, position 12:** AB37 occurs in an accounting line after a preceding quantity and before its own quantity (`... 7 TI 7`).
-- **ZA 12a, position 2:** AB37 occurs before 13 in a line transcribed `PA ? 64 ? TI 13 ?`.
-- **ZA 12b, position 3:** AB37 begins the displayed line `TI 13 RU 26`.
+- **ZA 12a, position 2, recto:** AB37 occurs before 13 in a damaged line transcribed `PA ? 64 ? TI 13 ?`.
+- **ZA 12b, position 3, verso:** AB37 occurs before 13 in `TI 13 RU 26`.
+
+The two ZA faces preserve the same three-sign sequence PA–TI–RU and the amount associated with TI is 13 on both faces. Linear-a.ai proposes that PA, TI and RU are agricultural commodity abbreviations, tentatively wheat, figs and pomegranates. This is a candidate/speculative reading, not an accepted decipherment. The paired faces give one repeated tablet-level commodity-list context, not two independent tablet attestations.
 
 The other 78 traced AB37 instances are classified as syllabograms. The complete object-by-object record, including every position and source JSON URL, is in the [machine-readable census](../results/ab37-sigla-role-census-2026-12-29.json).
 
@@ -60,7 +62,7 @@ HT 104 deserves special care. GORILA I, pp. 170–171, leaves open an ideographi
 
 ## 5. Interpretation
 
-The full traced sample supports a **context-sensitive role model** more strongly than either a universal syllabogram or universal logogram model, according to SigLA's own classifications: 78 syllabogram positions and three logogram positions. The logogram examples cluster in accounting-style contexts; the syllabogram examples recur widely in multi-sign groups, including four separate `TI-TI` sequences.
+The full traced sample supports a **context-sensitive role model** more strongly than either a universal syllabogram or universal logogram model, according to SigLA's own classifications: 78 syllabogram positions and three logogram positions. Those three logogram positions belong to only two physical tablets: HT 119 and the ZA 12 tablet (recto/verso). The syllabogram examples recur widely in multi-sign groups, including four separate `TI-TI` sequences.
 
 This does **not** establish the spoken value `/ti/` in every syllabic case, nor does it establish a semantic value for the three logographic cases. In particular, the three logogram labels do not validate the proposed gloss 'paid'. HT 119 and the two ZA 12 entries do not independently identify the item or transaction represented by TI.
 
@@ -72,7 +74,7 @@ The AB37 role census and the lexical `-TI` scan answer different questions. The 
 
 ## 7. Next falsifiable tests
 
-1. Independently inspect the physical spacing, line layout and quantity associations in HT 119, ZA 12a and ZA 12b; determine whether SigLA's three logogram labels are warranted.
+1. Independently inspect the physical spacing, line layout and quantity associations in HT 119 and both faces of ZA 12; determine whether SigLA's three logogram labels are warranted.
 2. Preserve the same-hand contrast between HT 117a and HT 119; inspect both tablets and verify the HT Scribe 9 assignment independently.
 3. Test Patria's 'paid' proposal on held-out accounting texts, with predictions stated before examining the records.
 4. Re-run the lexical ending tests only on word-layer tokens, with explicit tablet/hand clustering; do not merge standalone logograms into the lexical sample.
@@ -85,3 +87,10 @@ The AB37 role census and the lexical `-TI` scan answer different questions. The 
 - All 61 object-level JSON URLs and all 81 position-level role records are preserved in [the machine-readable census](../results/ab37-sigla-role-census-2026-12-29.json).
 
 The census reproduces the current database's `signs[].role` and `certain` fields. It is not an independent re-classification and should be updated if the source dataset changes. The current source JSON export shows `generated: 2026-12-20`; the AB37 dossier was accessed on 29 December 2026.
+
+
+## Additional object-level qualification (29 December 2026)
+
+The ZA 12a and ZA 12b records are the recto and verso of the same physical tablet, not two independent tablets. Both faces preserve the same PA–TI–RU commodity sequence and the amount 13 after TI. The alternative linear-a.ai reading proposes wheat / figs / pomegranates; TI = figs is only a candidate identification. This repeated two-face pattern is more coherent evidence for a logographic commodity label than HT119 alone, but remains one tablet-level observation. See [ZA 12a](https://linear-a.ai/texts/ZA12a/) and [ZA 12b](https://linear-a.ai/texts/ZA12b/).
+
+HT119 requires a separate caution. Its derived accounting rows sum to 159 (34 + 68 + 13 + 10 + 7 + 7 + 10 + 2 + 8), while the closing KU-RO is 160. The one-unit difference means the TI 7 line cannot be presented as an exact arithmetic closure or as semantic proof. The sign's SigLA role label remains logogram; what it denotes remains unknown.
