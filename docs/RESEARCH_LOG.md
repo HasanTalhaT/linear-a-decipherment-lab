@@ -363,3 +363,14 @@ Added docs/AB37_FUNCTION_AUDIT_2026-12-29.md and H-010 to the hypothesis registe
 Compared the Ariana Project's conventional transcription of HT117a with Patria's published reading. The neutral sequence records KO-SA-I-TI and DA-NE-KU-TI as sign groups. Patria separates the final AB37 as a TI logogram in both entries; for DA-NE-KU-TI she also assigns AB24 the disputed value *jo* rather than the conventional *ne*. Her “TI follows the term” observation at HT117a therefore depends on a re-segmentation and sign-value proposal. It cannot be counted as independent evidence for the logogram without first validating those two steps.
 
 This does not refute the logogram proposal. It identifies its evidential dependency and a direct test: establish the physical word boundary and AB24 value independently of the proposed translation. Updated docs/AB37_FUNCTION_AUDIT_2026-12-29.md and H-010 accordingly.
+
+
+## 2026-12-29 — AB37 instance-role split: syllabogram and logogram contexts
+
+A targeted review of lineara.eu's per-document JSON, which carries SigLA instance-role labels, shows both function classes for AB37. The selected diagnostic matrix covers ten records: 12 AB37 positions are labelled syllabograms and two logograms. This is not a random sample or a corpus-wide role-frequency estimate.
+
+Syllabogram contexts include HT61 MI-TI, HT63 KA-TI, HT7a QE-TI and TA-NA-TI, HT84 NU-TI, KN1a JA-KU-TI, HT Zd155 TI-TI inside a single graffiti word group, and all three HT104 AB37 instances. MA1c is an isolated AB37 without a numeral but is still assigned the syllabogram role. Logogram contexts include HT119 TI 7 and ZA12b TI 13, both standalone accounting entries before quantities. These two positions have no word-layer segmentation in the current data.
+
+This is not independent proof of the reading: Salgarella and Castellan's SigLA paper explains that per-instance roles are context-based judgments, and that ambiguous assignments can be revised. The result nevertheless sharpens H-014: a context-sensitive role model is the best working explanation, while a universal syllabogram or universal logogram account is too simple. For HT104 specifically, SigLA classifies all three final AB37s as syllabograms, although GORILA allows an ideographic interpretation. The conflict is preserved; the three tokens remain one dependent tablet/hand cluster.
+
+Added docs/AB37_SYLLABIC_LOGOGRAPHIC_SPLIT_2026-12-29.md and results/ab37-instance-role-matrix-2026-12-29.json; updated H-014, H-003 and the README. Next test: obtain the full 81-occurrence role export and check the physical spacing/dividers in HT119 and ZA12b. No phonetic value, logogram gloss or suffix is established.
