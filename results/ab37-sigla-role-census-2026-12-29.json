@@ -1,0 +1,738 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-29",
+  "title": "AB37 SigLA-traced instance-role census",
+  "source": {
+    "dossier": "https://lineara.eu/signs/AB37/",
+    "dossier_census": "81 of 81 SigLA-traced AB37 occurrences across 61 document records",
+    "extraction": "Per-document lineara.eu data.json; signs[] entries where sign == AB37; role and certain fields transcribed as published",
+    "limitation": "This records SigLA/lineara occurrence-level editorial classifications. It is not an independent paleographic reclassification."
+  },
+  "summary": {
+    "distinct_document_records": 61,
+    "total_AB37_occurrences": 81,
+    "role_occurrences": {
+      "syllabogram": 78,
+      "logogram": 3
+    },
+    "role_percentages": {
+      "syllabogram": 96.3,
+      "logogram": 3.7
+    },
+    "all_occurrence_labels_certain": true,
+    "ht104_positions_are_one_tablet_hand_cluster": true
+  },
+  "objects": [
+    {
+      "document": "HT104",
+      "site": "Haghia Triada",
+      "positions": [
+        8,
+        12,
+        17
+      ],
+      "occurrences": 3,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT104/data.json"
+    },
+    {
+      "document": "HT108",
+      "site": "Haghia Triada",
+      "positions": [
+        15
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT108/data.json"
+    },
+    {
+      "document": "HT10b",
+      "site": "Haghia Triada",
+      "positions": [
+        2,
+        20
+      ],
+      "occurrences": 2,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT10b/data.json"
+    },
+    {
+      "document": "HT115b",
+      "site": "Haghia Triada",
+      "positions": [
+        6
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT115b/data.json"
+    },
+    {
+      "document": "HT117a",
+      "site": "Haghia Triada",
+      "positions": [
+        51,
+        58
+      ],
+      "occurrences": 2,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT117a/data.json"
+    },
+    {
+      "document": "HT119",
+      "site": "Haghia Triada",
+      "positions": [
+        12
+      ],
+      "occurrences": 1,
+      "role": "logogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT119/data.json"
+    },
+    {
+      "document": "HT12",
+      "site": "Haghia Triada",
+      "positions": [
+        2
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT12/data.json"
+    },
+    {
+      "document": "HT123b",
+      "site": "Haghia Triada",
+      "positions": [
+        6
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT123b/data.json"
+    },
+    {
+      "document": "HT154",
+      "site": "Haghia Triada",
+      "positions": [
+        2
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT154/data.json"
+    },
+    {
+      "document": "HT17",
+      "site": "Haghia Triada",
+      "positions": [
+        3
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT17/data.json"
+    },
+    {
+      "document": "HT19",
+      "site": "Haghia Triada",
+      "positions": [
+        3
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT19/data.json"
+    },
+    {
+      "document": "HT25b",
+      "site": "Haghia Triada",
+      "positions": [
+        8
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT25b/data.json"
+    },
+    {
+      "document": "HT26a",
+      "site": "Haghia Triada",
+      "positions": [
+        6
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT26a/data.json"
+    },
+    {
+      "document": "HT27a",
+      "site": "Haghia Triada",
+      "positions": [
+        1
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT27a/data.json"
+    },
+    {
+      "document": "HT31",
+      "site": "Haghia Triada",
+      "positions": [
+        2
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT31/data.json"
+    },
+    {
+      "document": "HT35",
+      "site": "Haghia Triada",
+      "positions": [
+        1,
+        2
+      ],
+      "occurrences": 2,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT35/data.json"
+    },
+    {
+      "document": "HT39",
+      "site": "Haghia Triada",
+      "positions": [
+        10
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT39/data.json"
+    },
+    {
+      "document": "HT4",
+      "site": "Haghia Triada",
+      "positions": [
+        3
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT4/data.json"
+    },
+    {
+      "document": "HT49a",
+      "site": "Haghia Triada",
+      "positions": [
+        6,
+        12
+      ],
+      "occurrences": 2,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT49a/data.json"
+    },
+    {
+      "document": "HT51a",
+      "site": "Haghia Triada",
+      "positions": [
+        5
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT51a/data.json"
+    },
+    {
+      "document": "HT58",
+      "site": "Haghia Triada",
+      "positions": [
+        2
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT58/data.json"
+    },
+    {
+      "document": "HT61",
+      "site": "Haghia Triada",
+      "positions": [
+        2
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT61/data.json"
+    },
+    {
+      "document": "HT62+73",
+      "site": "Haghia Triada",
+      "positions": [
+        13
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT62+73/data.json"
+    },
+    {
+      "document": "HT63",
+      "site": "Haghia Triada",
+      "positions": [
+        4
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT63/data.json"
+    },
+    {
+      "document": "HT6b",
+      "site": "Haghia Triada",
+      "positions": [
+        7
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT6b/data.json"
+    },
+    {
+      "document": "HT7a",
+      "site": "Haghia Triada",
+      "positions": [
+        2,
+        11
+      ],
+      "occurrences": 2,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT7a/data.json"
+    },
+    {
+      "document": "HT84",
+      "site": "Haghia Triada",
+      "positions": [
+        6
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT84/data.json"
+    },
+    {
+      "document": "HT8a",
+      "site": "Haghia Triada",
+      "positions": [
+        7
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT8a/data.json"
+    },
+    {
+      "document": "HT93a",
+      "site": "Haghia Triada",
+      "positions": [
+        34
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT93a/data.json"
+    },
+    {
+      "document": "HT96a",
+      "site": "Haghia Triada",
+      "positions": [
+        2,
+        3
+      ],
+      "occurrences": 2,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT96a/data.json"
+    },
+    {
+      "document": "HT97a",
+      "site": "Haghia Triada",
+      "positions": [
+        8,
+        14,
+        21
+      ],
+      "occurrences": 3,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT97a/data.json"
+    },
+    {
+      "document": "HT98a",
+      "site": "Haghia Triada",
+      "positions": [
+        7
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT98a/data.json"
+    },
+    {
+      "document": "HT Zd 155",
+      "site": "Haghia Triada",
+      "positions": [
+        6,
+        7
+      ],
+      "occurrences": 2,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT-Zd-155/data.json"
+    },
+    {
+      "document": "HT Zd 157",
+      "site": "Haghia Triada",
+      "positions": [
+        5,
+        6
+      ],
+      "occurrences": 2,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/HT-Zd-157/data.json"
+    },
+    {
+      "document": "ZA12a",
+      "site": "Zakros",
+      "positions": [
+        2
+      ],
+      "occurrences": 1,
+      "role": "logogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/ZA12a/data.json"
+    },
+    {
+      "document": "ZA12b",
+      "site": "Zakros",
+      "positions": [
+        3
+      ],
+      "occurrences": 1,
+      "role": "logogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/ZA12b/data.json"
+    },
+    {
+      "document": "ZA14",
+      "site": "Zakros",
+      "positions": [
+        11,
+        17
+      ],
+      "occurrences": 2,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/ZA14/data.json"
+    },
+    {
+      "document": "ZA15a",
+      "site": "Zakros",
+      "positions": [
+        11
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/ZA15a/data.json"
+    },
+    {
+      "document": "ZA4a",
+      "site": "Zakros",
+      "positions": [
+        9
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/ZA4a/data.json"
+    },
+    {
+      "document": "ZA6b",
+      "site": "Zakros",
+      "positions": [
+        4
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/ZA6b/data.json"
+    },
+    {
+      "document": "ZA9",
+      "site": "Zakros",
+      "positions": [
+        3
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/ZA9/data.json"
+    },
+    {
+      "document": "ZA Wc 2",
+      "site": "Zakros",
+      "positions": [
+        2
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/ZA-Wc-2/data.json"
+    },
+    {
+      "document": "KN1a",
+      "site": "Knossos",
+      "positions": [
+        3
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/KN1a/data.json"
+    },
+    {
+      "document": "KN1b",
+      "site": "Knossos",
+      "positions": [
+        4
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/KN1b/data.json"
+    },
+    {
+      "document": "KN Za 10",
+      "site": "Knossos",
+      "positions": [
+        4
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/KN-Za-10/data.json"
+    },
+    {
+      "document": "KN Zb 5",
+      "site": "Knossos",
+      "positions": [
+        5
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/KN-Zb-5/data.json"
+    },
+    {
+      "document": "KN Zc 6",
+      "site": "Knossos",
+      "positions": [
+        2,
+        8
+      ],
+      "occurrences": 2,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/KN-Zc-6/data.json"
+    },
+    {
+      "document": "KN Zc 7",
+      "site": "Knossos",
+      "positions": [
+        5
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/KN-Zc-7/data.json"
+    },
+    {
+      "document": "MA1c",
+      "site": "Mallia",
+      "positions": [
+        1
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/MA1c/data.json"
+    },
+    {
+      "document": "MA2b",
+      "site": "Mallia",
+      "positions": [
+        3,
+        4,
+        7
+      ],
+      "occurrences": 3,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/MA2b/data.json"
+    },
+    {
+      "document": "MA2c",
+      "site": "Mallia",
+      "positions": [
+        7
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/MA2c/data.json"
+    },
+    {
+      "document": "PK1",
+      "site": "Palaikastro",
+      "positions": [
+        4,
+        14,
+        34,
+        40
+      ],
+      "occurrences": 4,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/PK1/data.json"
+    },
+    {
+      "document": "KH105",
+      "site": "Khania",
+      "positions": [
+        3
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/KH105/data.json"
+    },
+    {
+      "document": "KH7a",
+      "site": "Khania",
+      "positions": [
+        18
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/KH7a/data.json"
+    },
+    {
+      "document": "KH Wc 2005",
+      "site": "Khania",
+      "positions": [
+        4
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/KH-Wc-2005/data.json"
+    },
+    {
+      "document": "PH30",
+      "site": "Phaistos",
+      "positions": [
+        2
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/PH30/data.json"
+    },
+    {
+      "document": "PH31b",
+      "site": "Phaistos",
+      "positions": [
+        17
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/PH31b/data.json"
+    },
+    {
+      "document": "PH54",
+      "site": "Phaistos",
+      "positions": [
+        6
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/PH54/data.json"
+    },
+    {
+      "document": "PS Za 2",
+      "site": "Psykhro",
+      "positions": [
+        5,
+        8
+      ],
+      "occurrences": 2,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/PS-Za-2/data.json"
+    },
+    {
+      "document": "ARKH4a",
+      "site": "Arkhanes",
+      "positions": [
+        16
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/ARKH4a/data.json"
+    },
+    {
+      "document": "PYR1",
+      "site": "Pyrgos",
+      "positions": [
+        1
+      ],
+      "occurrences": 1,
+      "role": "syllabogram",
+      "certainty": "certain",
+      "source_json": "https://lineara.eu/documents/PYR1/data.json"
+    }
+  ],
+  "interpretations": {
+    "central_result": "The full 81-occurrence SigLA-traced census assigns 78 AB37 instances to syllabogram and 3 to logogram.",
+    "logogram_contexts": [
+      "HT119 position 12: TI occurs as an accounting entry associated with a quantity of 7.",
+      "ZA12a position 2: TI occurs before 13; the sign-by-sign record also classifies neighbouring PA and RU as logograms.",
+      "ZA12b position 3: TI occurs before 13; the sign-by-sign record also classifies neighbouring PA and RU as logograms."
+    ],
+    "syllabogram_controls": [
+      "HT35 positions 1–2 are consecutive AB37 syllabograms in TI-TI-KU.",
+      "HT96a positions 2–3 are consecutive AB37 syllabograms in I-TI-TI-KU-NI.",
+      "HT Zd155 positions 6–7 and HT Zd157 positions 5–6 each form a separate TI-TI sequence, both classified as syllabograms.",
+      "MA2b has three AB37 syllabogram instances, including two isolated TI entries with quantities; MA1c has a lone TI classified as syllabogram."
+    ],
+    "cautions": [
+      "The 78/3 split is the database's classification, not proof of the sign's actual linguistic function.",
+      "The three logogram instances are not three independent semantic observations: ZA12a and ZA12b are closely related Zakros tablets and HT119 is an accounting tablet.",
+      "A single-sign word layer entry (for example MA1c or MA2b) may still be classified as a syllabogram; isolation alone does not imply logography.",
+      "The 81-occurrence census concerns traced positions only; the 103 word-list and 108 sign-by-sign layer counts have different coverage and must not be pooled."
+    ]
+  }
+}
