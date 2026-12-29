@@ -385,3 +385,12 @@ The syllabic examples include four independent Haghia Triada objects with a TI-T
 The three logogram labels cluster in accounting-style contexts, but do not establish the proposed gloss "paid". In ZA12a/ZA12b, AB37 occurs among other signs classified as logograms before quantities. HT119 has a different placement, between two quantities. Physical spacing and line divisions still need direct inspection. The 78/3 split is a census of the current traced role labels, not a new epigraphic decipherment.
 
 Added docs/AB37_FULL_SIGLA_ROLE_CENSUS_2026-12-29.md and results/ab37-sigla-role-census-2026-12-29.json; upgraded H-014. The earlier 12-syllabogram/2-logogram matrix remains only a selected diagnostic subset and is superseded for prevalence by the complete 81-instance census. The lexical -TI token scan remains separate: standalone logographic entries are not to be added to its 49 token strings.
+
+
+## 2026-12-29 — ZA12 recto/verso control and HT119 arithmetic discrepancy
+
+The three AB37 positions classified by SigLA as logograms occur on only two physical tablets. linear-a.ai explicitly identifies ZA12a as the recto and ZA12b as the verso of the same Zakros tablet. Both sides preserve the same PA–TI–RU commodity sequence, and the sign TI is followed by 13 on both faces. The proposed readings PA = wheat, TI = figs and RU = pomegranates are candidate/speculative, not established translations. The paired faces therefore provide a repeated commodity-list context for logographic TI, but only one tablet-level observation.
+
+HT119 is a separate tablet by HT Scribe 9. Its sign sequence has `... tu 7 ti 7, and SigLA classifies AB37 as a logogram. However, the derived accounting rows sum to 159 (34 + 68 + 13 + 10 + 7 + 7 + 10 + 2 + 8), while the final KU-RO is 160. The one-unit mismatch means HT119 cannot be used as an exact arithmetic validation of the TI entry or its semantic interpretation.
+
+Updated the full census JSON with `physical_object_group` and `surface` fields for ZA12a/ZA12b, recorded two physical object clusters for the three logogram positions, and revised the full census report and H-014. The 78/3 result remains a count of SigLA-traced instances, not an independence-adjusted frequency.
