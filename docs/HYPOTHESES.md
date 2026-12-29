@@ -39,7 +39,9 @@ Treat `-TI` as unresolved. A verbal-person interpretation is only one possible m
 
 **Independent descriptive scan of the complete 1,721-record word layer (29 Dec 2026):** 49 token strings end in -TI, representing 42 forms across 40 records. HT104 contains three such forms on one tablet and one hand: DA-KU-SE-NE-TI, I-DU-TI and PA-DA-SU-TI. DA-KU-SE-NE occurs twice without -TI on HT103. This strengthens the case for testing a shared final element, but HT104 is one dependent cluster, not three independent observations. GORILA allows TI as an ideogram; however, the current SigLA instance data classifies all three HT104 AB37 occurrences as syllabograms inside the three word groups. This is an explicit editorial disagreement to preserve, not a reason to count the three items as three independent logograms. The third form is also paleographically disputed (PA-DA-SU-TI / PA-RO-SU-TI). The string scan is not a morphological segmentation.
 
-These results justify retaining -TI as a candidate ending, but do not establish a suffix, a person/tense value or a Semitic morpheme. The test is exploratory, uses conventional Linear B-derived vowel groups, and does not fully control lexical, genre, site or scribal dependence. See [full-corpus replication](FULL_CORPUS_REPLICATION_2026-12-28.md), [morphology audit](MORPHOLOGY_ENDING_AUDIT_2026-12-28.md), and [HT103–HT104 cluster audit](HT103_HT104_TI_CLUSTER_AUDIT_2026-12-29.md) with its [machine-readable scan](../results/ti-final-token-scan-2026-12-29.json). AB37's broader syllabogram/logogram question is tracked separately in [H-014](#h-014--ab37-ti-may-be-context-sensitive) and the [AB37 function audit](AB37_FUNCTION_AUDIT_2026-12-29.md).
+The HT103–HT104 relationship also has a serious Hurrian onomastic alternative. Uchitel (2016, pp.13–14) links the records and proposes DA-KU-SE-NE as a Hurrian personal name Daku-šeni, “dear brother”. The Hurrian name element -šeni “brother” is independently attested in Mari names such as Adal-šeni, Kipu-šeni and Turip-šeni (Sasson 1974, p.385); see [Hurrian onomastic audit](HURRIAN_DA-KU-SE-NE_ONOMASTIC_AUDIT_2026-12-29.md). This supports a candidate analysis of the base name, not a Hurrian language-family identification. Hurrian 1sg enclitic -tta is not a direct equivalent of Linear A -TI without additional phonological and morphological argument.
+
+These results justify retaining -TI as a candidate ending, but do not establish a suffix, a person/tense value or a Semitic or Hurrian morpheme. The test is exploratory, uses conventional Linear B-derived vowel groups, and does not fully control lexical, genre, site or scribal dependence. See [full-corpus replication](FULL_CORPUS_REPLICATION_2026-12-28.md), [morphology audit](MORPHOLOGY_ENDING_AUDIT_2026-12-28.md), and [HT103–HT104 cluster audit](HT103_HT104_TI_CLUSTER_AUDIT_2026-12-29.md) with its [machine-readable scan](../results/ti-final-token-scan-2026-12-29.json). AB37's broader syllabogram/logogram question is tracked separately in [H-014](#h-014--ab37-ti-may-be-context-sensitive) and the [AB37 function audit](AB37_FUNCTION_AUDIT_2026-12-29.md).
 
 ## H-004 — A-/JA- alternation in a libation-formula slot
 
@@ -269,3 +271,20 @@ A particularly useful same-hand control occurs in Haghia Triada Scribe 9's recor
 **Falsification:** a universal syllabogram model weakens if isolated accounting entries consistently occupy a logographic position and have independently established administrative semantics. A universal logogram model weakens because 78 of the 81 traced instances are classified syllabically, including TI-TI sequences and the same-hand HT117a/HT119 contrast. A polyvalent model weakens if a simpler single-function model explains the secure object-level contexts without residuals.
 
 See [AB37 function audit](AB37_FUNCTION_AUDIT_2026-12-29.md), [selected instance-role audit](AB37_SYLLABIC_LOGOGRAPHIC_SPLIT_2026-12-29.md), [full 81-occurrence census](AB37_FULL_SIGLA_ROLE_CENSUS_2026-12-29.md), and [machine-readable role census](../results/ab37-sigla-role-census-2026-12-29.json).
+
+
+## H-015 — DA-KU-SE-NE may be a Hurrian personal name
+
+**Status:** plausible onomastic candidate; not evidence that Linear A as a whole is Hurrian.
+
+HT103 has two DA-KU-SE-NE entries and one DA-KU-NA entry; HT104 has DA-KU-SE-NE-TI. Uchitel (2016, pp.13–14, Table 7) compares HT103 and HT104 in a proposed trade/shipment context and interprets DA-KU-SE-NE as Hurrian Daku-šeni, “dear brother”, perhaps the name of a Hurrian merchant. The element -šeni “brother” has independent Hurrian onomastic parallels in names such as Adal-šeni, Kipu-šeni and Turip-šeni (Sasson 1974, p.385); Hurrian grammars record šena “brother” and šenni < šen(a)+ne.
+
+Van Soesbergen (2022) proposes a different normalization, Dagu-šen(n)e, connecting the first element to a Hurrian root “make beautiful” and also relating DA-KU-NA on HT103. This is a competing author's interpretation, not consensus. The phonological gate remains serious: Linear A AB09 is conventionally transcribed SE, and its correspondence to Hurrian /š/ must be established rather than assumed. The first element's form and meaning are also disputed.
+
+**HT103 control:** Uchitel's Table 7 places NI 40, DA-KU-SE-NE, *188 13, DA-KU-NA 1 and DA-KU-SE-NE 1 on HT103, beside the three HT104 entries. NI 40 is independently consistent with the established AB30/NI fig commodity, but the associated shipment and personal-name interpretations remain contextual proposals.
+
+**Predictions and tests:** establish the full Hurrian personal-name pattern for -šeni; test AB09=/š/ against independent sign contexts; compare DA-KU-NA with Hurrian and Semitic roots; inspect the damaged first HT103 occurrence and PA₃ boundary; and test the analysis against held-out HT104 partners I-DU-TI and PA-DA-SU-TI. The Hurrian 1sg enclitic -tta is not automatically equivalent to Linear A -TI.
+
+**Falsification:** the Hurrian onomastic reading weakens if AB09 cannot represent /š/ under regular correspondences, if the -šeni element fails to match Hurrian name morphology, or if a rival model predicts the DA-KU family and held-out forms with fewer exceptions.
+
+See [Hurrian DA-KU-SE-NE audit](HURRIAN_DA-KU-SE-NE_ONOMASTIC_AUDIT_2026-12-29.md).
