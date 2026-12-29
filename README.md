@@ -123,3 +123,6 @@ Expected SHA-256: `4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a577
 
 - [AB37 selected syllabogram/logogram instance audit](docs/AB37_SYLLABIC_LOGOGRAPHIC_SPLIT_2026-12-29.md)
 - [AB37 instance-role matrix](results/ab37-instance-role-matrix-2026-12-29.json)
+
+- [AB37 full 81-occurrence SigLA role census](docs/AB37_FULL_SIGLA_ROLE_CENSUS_2026-12-29.md)
+- [AB37 full role data](results/ab37-sigla-role-census-2026-12-29.json)
