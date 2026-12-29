@@ -727,7 +727,8 @@
     "logogram_contexts": [
       "HT119 position 12: AB37 occurs after the preceding quantity 7 and before its own quantity 7; lineara.eu's derived account rows count TI 7 as an entry.",
       "ZA12a position 2 (recto) and ZA12b position 3 (verso) are the same physical tablet, not two independent tablets. Both faces preserve the PA–TI–RU commodity sequence, and TI is followed by 13 on each face.",
-      "The linear-a.ai reading proposes PA = wheat, TI = figs, RU = pomegranates. These are candidate/speculative lexical identifications, not accepted glosses."
+      "The linear-a.ai reading proposes PA = wheat, TI = figs, RU = pomegranates. These are candidate/speculative lexical identifications, not accepted glosses.",
+      "A candidate gloss in linear-a.ai proposes TI = figs, by abbreviation of Semitic tiʾin. This is not accepted here: Palmer (1995) and Salgarella (2026) identify AB30/NI as the Linear A/B fig logogram, so TI = figs requires an explanation for the competing established sign and evidence for a separate fig category."
     ],
     "syllabogram_controls": [
       "HT35 positions 1–2 are consecutive AB37 syllabograms in TI-TI-KU.",
@@ -741,7 +742,8 @@
       "A single-sign word layer entry (for example MA1c or MA2b) may still be classified as a syllabogram; isolation alone does not imply logography.",
       "The 81-occurrence census concerns traced positions only; the 103 word-list and 108 sign-by-sign layer counts have different coverage and must not be pooled.",
       "The three logogram positions belong to only two physical tablets: HT119 and the two faces ZA12a/ZA12b of the same tablet.",
-      "HT119's derived accounting entries add to 159, whereas its KU-RO total is 160; this one-unit discrepancy means its TI 7 entry cannot be used as an exact arithmetic validation of a proposed semantic role."
+      "HT119's derived accounting entries add to 159, whereas its KU-RO total is 160; this one-unit discrepancy means its TI 7 entry cannot be used as an exact arithmetic validation of a proposed semantic role.",
+      "The proposed TI = figs gloss conflicts with the established AB30/NI = figs identification in Palmer 1995 and Salgarella 2026. It remains a candidate reading from the Tinitic proposal, not an independently established commodity value."
     ]
   }
 }
