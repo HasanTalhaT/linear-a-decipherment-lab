@@ -39,7 +39,7 @@ Treat `-TI` as unresolved. A verbal-person interpretation is only one possible m
 
 **Independent descriptive scan of the complete 1,721-record word layer (29 Dec 2026):** 49 token strings end in -TI, representing 42 forms across 40 records. HT104 contains three such forms on one tablet and one hand: DA-KU-SE-NE-TI, I-DU-TI and PA-DA-SU-TI. DA-KU-SE-NE occurs twice without -TI on HT103. This strengthens the case for testing a shared final element, but HT104 is one dependent cluster, not three independent observations. GORILA allows TI as an ideogram; however, the current SigLA instance data classifies all three HT104 AB37 occurrences as syllabograms inside the three word groups. This is an explicit editorial disagreement to preserve, not a reason to count the three items as three independent logograms. The third form is also paleographically disputed (PA-DA-SU-TI / PA-RO-SU-TI). The string scan is not a morphological segmentation.
 
-The HT103–HT104 relationship also has a serious Hurrian onomastic alternative. Uchitel (2016, pp.13–14) links the records and proposes DA-KU-SE-NE as a Hurrian personal name Daku-šeni, “dear brother”. The Hurrian name element -šeni “brother” is independently attested in Mari names such as Adal-šeni, Kipu-šeni and Turip-šeni (Sasson 1974, p.385); see [Hurrian onomastic audit](HURRIAN_DA-KU-SE-NE_ONOMASTIC_AUDIT_2026-12-29.md). This supports a candidate analysis of the base name, not a Hurrian language-family identification. Hurrian 1sg enclitic -tta is not a direct equivalent of Linear A -TI without additional phonological and morphological argument.
+The HT103–HT104 relationship also has a serious Hurrian onomastic alternative. Uchitel (2016, pp.13–14) links the records and proposes DA-KU-SE-NE as a Hurrian personal name Daku-šeni, “dear brother”. The Hurrian name element -šeni “brother” is independently attested in Mari names such as Adal-šeni, Kipu-šeni and Turip-šeni (Sasson 1974, p.385); see [Hurrian onomastic audit](HURRIAN_DA-KU-SE-NE_ONOMASTIC_AUDIT_2026-12-29.md). This supports a candidate analysis of the base name, not a Hurrian language-family identification. Van Soesbergen's revised 2022 reading proposes that the HT104 final TI signs represent a Hurrian onomastic allomorph -tti of 1sg enclitic -tta, citing Ullutti and Akitti/Akitte. This is a specific one-word-name proposal, not the default Hurrian pronoun paradigm; it remains dependent on sign values, orthographic representation and the disputed HT104 readings. See H-016.
 
 These results justify retaining -TI as a candidate ending, but do not establish a suffix, a person/tense value or a Semitic or Hurrian morpheme. The test is exploratory, uses conventional Linear B-derived vowel groups, and does not fully control lexical, genre, site or scribal dependence. See [full-corpus replication](FULL_CORPUS_REPLICATION_2026-12-28.md), [morphology audit](MORPHOLOGY_ENDING_AUDIT_2026-12-28.md), and [HT103–HT104 cluster audit](HT103_HT104_TI_CLUSTER_AUDIT_2026-12-29.md) with its [machine-readable scan](../results/ti-final-token-scan-2026-12-29.json). AB37's broader syllabogram/logogram question is tracked separately in [H-014](#h-014--ab37-ti-may-be-context-sensitive) and the [AB37 function audit](AB37_FUNCTION_AUDIT_2026-12-29.md).
 
@@ -283,8 +283,36 @@ Van Soesbergen (2022) proposes a different normalization, Dagu-šen(n)e, connect
 
 **HT103 control:** Uchitel's Table 7 places NI 40, DA-KU-SE-NE, *188 13, DA-KU-NA 1 and DA-KU-SE-NE 1 on HT103, beside the three HT104 entries. NI 40 is independently consistent with the established AB30/NI fig commodity, but the associated shipment and personal-name interpretations remain contextual proposals.
 
-**Predictions and tests:** establish the full Hurrian personal-name pattern for -šeni; test AB09=/š/ against independent sign contexts; compare DA-KU-NA with Hurrian and Semitic roots; inspect the damaged first HT103 occurrence and PA₃ boundary; and test the analysis against held-out HT104 partners I-DU-TI and PA-DA-SU-TI. The Hurrian 1sg enclitic -tta is not automatically equivalent to Linear A -TI.
+**Predictions and tests:** establish the full Hurrian personal-name pattern for -šeni; test AB09=/š/ against independent sign contexts; compare DA-KU-NA with Hurrian and Semitic roots; inspect the damaged first HT103 occurrence and PA₃ boundary; and test the analysis against held-out HT104 partners I-DU-TI and PA-DA-SU-TI. Van Soesbergen's revised 2022 reading proposes a Hurrian onomastic allomorph -tti for HT104; see H-016. This requires a separate test of Linear A's representation of cuneiform -tt-.
 
 **Falsification:** the Hurrian onomastic reading weakens if AB09 cannot represent /š/ under regular correspondences, if the -šeni element fails to match Hurrian name morphology, or if a rival model predicts the DA-KU family and held-out forms with fewer exceptions.
 
 See [Hurrian DA-KU-SE-NE audit](HURRIAN_DA-KU-SE-NE_ONOMASTIC_AUDIT_2026-12-29.md).
+
+
+## H-016 — HT104 final -TI may encode Hurrian 1sg enclitic -tti in one-word names
+
+**Status:** high-priority, falsifiable local hypothesis for HT104; not an established reading of the archive.
+
+Van Soesbergen (2022, revised Volume I, Part VI and the HT104 discussion in Lecture 3) proposes that all three final TI signs on HT104 represent Hurrian **-tti**, an optional onomastic allomorph of the standard first-person singular enclitic **-tta** in one-word personal names. He cites Ullutta/Ullutti at Šuššarrā, Mari and Tigunāni, and Akitta/Akitte/Akitti at Nuzi. His interpretations are:
+- DA-KU-SE-NE-TI: {dag=u-šen(a)=ne-tti}, approximately “Make me, the brother, beautiful.”
+- I-DU-TI: {id=u=tti}, “Hit me.”
+- PA-DA-SU-TI: {pand=aš=u=tti}, “Make me right/good.”
+
+The model's central strength is that it supplies one morphological explanation for all three parallel HT104 endings. It is also compatible with SigLA's current classification of all three AB37 instances as syllabograms. Van Soesbergen also proposes KH10 A-KI-PI-E-TE as a possible one-word name ending in -tte, {ag=i=b=tte}, “He/she (a numen) brought me”; however, he also gives an alternative theophoric -Tešub analysis, so KH10 is not an independent confirmation.
+
+**Independent Hurrian controls:** Wegner and Bomhard's standard paradigm lists 1sg enclitic absolutive -tta (long) and -t (short), not -tti. Van Soesbergen's -tte/-tti forms are specifically supported by cuneiform personal-name variants. Sasson (1974, p.385) independently documents the Hurrian name element -šeni “brother” in Mari personal names. These controls support the pieces of the proposal, but the combination in Linear A remains unverified.
+
+**Dependency gates:**
+1. AB09 conventionally read SE must be shown independently to correspond to Hurrian /š/.
+2. The cuneiform -tt- spelling and the proposed Linear A spelling with one AB37 sign must be reconciled with Linear A CV orthography and its treatment of gemination.
+3. The HT104 third group is disputed: GORILA dots PA-DA-SU-TI and does not exclude PA-RO-SU-TI; Schoep (2002, p.47) reads PA-RO-SU-TI. The proposed pand- root depends on PA-DA.
+4. Van Soesbergen proposes that HT103's first damaged DA-KU-SE-NE may have carried TI across the line break; the pinned word layer does not record that sign. This must remain a restoration hypothesis until the facsimile supports it.
+5. The three HT104 examples are one tablet/hand cluster, not three independent attestations. The list context does not by itself prove that the entries are one-word personal names.
+6. The basic Hurrian pronoun paradigm does not list -tti as a general allomorph; the evidence is onomastic and must not be generalized to every final -TI string.
+
+**Rival hypothesis:** Mosenkis (2018) proposes a Greek occupational/participial analysis of HT104: the three entries may reflect forms in -οντι, roughly “to the carder / wool-stretcher / primary processor”, under a carpet-related heading. His proposal requires non-standard sign correspondences and disputed readings; see the [HT104 Hurrian -tti audit](HT104_HURRIAN_TTI_MODEL_AUDIT_2026-12-29.md) for details and tests.
+
+**Falsification:** the Hurrian -tti model weakens if the cited name allomorphs cannot be verified; if Linear A cannot plausibly render the relevant geminate/ending; if AB09=/š/ fails independent tests; if PA-RO proves preferable and no Hurrian root can account for it; or if the three entries fail to behave like name-like one-word sentences in comparable administrative contexts.
+
+See [HT104 Hurrian -tti audit](HT104_HURRIAN_TTI_MODEL_AUDIT_2026-12-29.md), [Hurrian DA-KU-SE-NE onomastic audit](HURRIAN_DA-KU-SE-NE_ONOMASTIC_AUDIT_2026-12-29.md), and [HT103–HT104 -TI cluster audit](HT103_HT104_TI_CLUSTER_AUDIT_2026-12-29.md).
