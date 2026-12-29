@@ -1,0 +1,1204 @@
+{
+  "schema_version": 1,
+  "source": {
+    "url": "https://github.com/mwenge/lineara.xyz/blob/43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a/LinearAInscriptions.js",
+    "commit": "43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a",
+    "sha256": "4da8e1f9693d30880ee505e56541fc189add70605bad88436c44a8e11a57764c"
+  },
+  "analysis_policy": {
+    "source_field": "transliteratedWords",
+    "normalization": "subscript numerals normalized",
+    "selection": "literal token string ends with -TI",
+    "glosses_and_translations_used": false,
+    "morphological_segmentation_assumed": false
+  },
+  "summary": {
+    "document_records": 1721,
+    "final_ti_token_occurrences": 49,
+    "distinct_final_ti_forms": 42,
+    "document_records_with_final_ti": 40,
+    "HT104_occurrences": 3,
+    "HT104_forms": [
+      "DA-KU-SE-NE-TI",
+      "I-DU-TI",
+      "PA-DA-SU-TI"
+    ],
+    "HT103_occurrences": 0,
+    "forms_occurring_more_than_once": {
+      "TA-NA-TI": 4,
+      "I-TI": 2,
+      "TA-TI": 2,
+      "NU-TI": 2,
+      "RE-TI": 2
+    }
+  },
+  "by_document": {
+    "HT7a": [
+      "QE-TI",
+      "TA-NA-TI"
+    ],
+    "HT8a": [
+      "PA3-KA-RA-TI"
+    ],
+    "HT10b": [
+      "U-TI",
+      "TA-NA-TI"
+    ],
+    "HT17": [
+      "RA-󽇫-TI"
+    ],
+    "HT19": [
+      "RA-*164-TI"
+    ],
+    "HT25b": [
+      "I-TI"
+    ],
+    "HT26a": [
+      "TA-TI"
+    ],
+    "HT39": [
+      "SA-MA-TI"
+    ],
+    "HT49a": [
+      "TA-NA-TI"
+    ],
+    "HT61": [
+      "MI-TI"
+    ],
+    "HT62+73": [
+      "*28B-TI"
+    ],
+    "HT63": [
+      "KA-TI"
+    ],
+    "HT84": [
+      "NU-TI"
+    ],
+    "HT93a": [
+      "O-TI"
+    ],
+    "HT97a": [
+      "KA-NU-TI",
+      "NA-TI",
+      "TA-TI"
+    ],
+    "HT98a": [
+      "TA-NA-TI"
+    ],
+    "HT104": [
+      "DA-KU-SE-NE-TI",
+      "I-DU-TI",
+      "PA-DA-SU-TI"
+    ],
+    "HT108": [
+      "RA2-TI"
+    ],
+    "HT117a": [
+      "KO-SA-I-TI",
+      "DA-NE-KU-TI"
+    ],
+    "HTZd157+156": [
+      "WI-JA-SU-MA-TI-TI"
+    ],
+    "IOZa12": [
+      "I-TI"
+    ],
+    "KHWc2005": [
+      "KA-NA-NI-TI"
+    ],
+    "KN1a": [
+      "JA-KU-TI"
+    ],
+    "KN1b": [
+      "JA-DU-RA-TI"
+    ],
+    "KNZa10": [
+      "TA-NU-MU-TI"
+    ],
+    "KNZb5": [
+      "A-TU-RI-SI-TI"
+    ],
+    "KNZc7": [
+      "A-KA-NU-ZA-TI"
+    ],
+    "KNZf31": [
+      "TI-DI-TE-QA-TI"
+    ],
+    "MA2b": [
+      "RE-TI"
+    ],
+    "MA2c": [
+      "JA-MA-U-TI"
+    ],
+    "MIZb3": [
+      "RE-TI"
+    ],
+    "PH(?)31b": [
+      "RI-RU-MA-TI"
+    ],
+    "PK1": [
+      "NE-TI",
+      "MA-TE-TI"
+    ],
+    "PKZa11": [
+      "U-NA-RU-KA-NA-TI"
+    ],
+    "PLZf1": [
+      "U-QE-TI"
+    ],
+    "PSZa2": [
+      "TA-NA-I-*301-TI",
+      "𐄌-JA-TI"
+    ],
+    "SKOZc1": [
+      "QA-KI-TI"
+    ],
+    "ZA9": [
+      "NU-TI"
+    ],
+    "CR(?)Zf1": [
+      "QA-KI-SE-NU-TI"
+    ],
+    "KH105": [
+      "DE-KI-TI"
+    ]
+  },
+  "form_counts": {
+    "QE-TI": 1,
+    "TA-NA-TI": 4,
+    "PA3-KA-RA-TI": 1,
+    "U-TI": 1,
+    "RA-󽇫-TI": 1,
+    "RA-*164-TI": 1,
+    "I-TI": 2,
+    "TA-TI": 2,
+    "SA-MA-TI": 1,
+    "MI-TI": 1,
+    "*28B-TI": 1,
+    "KA-TI": 1,
+    "NU-TI": 2,
+    "O-TI": 1,
+    "KA-NU-TI": 1,
+    "NA-TI": 1,
+    "DA-KU-SE-NE-TI": 1,
+    "I-DU-TI": 1,
+    "PA-DA-SU-TI": 1,
+    "RA2-TI": 1,
+    "KO-SA-I-TI": 1,
+    "DA-NE-KU-TI": 1,
+    "WI-JA-SU-MA-TI-TI": 1,
+    "KA-NA-NI-TI": 1,
+    "JA-KU-TI": 1,
+    "JA-DU-RA-TI": 1,
+    "TA-NU-MU-TI": 1,
+    "A-TU-RI-SI-TI": 1,
+    "A-KA-NU-ZA-TI": 1,
+    "TI-DI-TE-QA-TI": 1,
+    "RE-TI": 2,
+    "JA-MA-U-TI": 1,
+    "RI-RU-MA-TI": 1,
+    "NE-TI": 1,
+    "MA-TE-TI": 1,
+    "U-NA-RU-KA-NA-TI": 1,
+    "U-QE-TI": 1,
+    "TA-NA-I-*301-TI": 1,
+    "𐄌-JA-TI": 1,
+    "QA-KI-TI": 1,
+    "QA-KI-SE-NU-TI": 1,
+    "DE-KI-TI": 1
+  },
+  "occurrences": [
+    {
+      "document": "HT7a",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "HT Scribe 11",
+      "token_index": 0,
+      "token": "QE-TI",
+      "base_if_cut_before_ti": "QE",
+      "row": [
+        "QE-TI",
+        "𐄁",
+        "VIR+[?]"
+      ],
+      "raw_token_codepoints": [
+        "U+1063F",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT7a",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "HT Scribe 11",
+      "token_index": 10,
+      "token": "TA-NA-TI",
+      "base_if_cut_before_ti": "TA-NA",
+      "row": [
+        "TA-NA-TI",
+        "1"
+      ],
+      "raw_token_codepoints": [
+        "U+10633",
+        "U+10605",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT8a",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "HT Scribe 2",
+      "token_index": 4,
+      "token": "PA3-KA-RA-TI",
+      "base_if_cut_before_ti": "PA3-KA-RA",
+      "row": [
+        "PA3-KA-RA-TI",
+        "1",
+        "¹⁄2"
+      ],
+      "raw_token_codepoints": [
+        "U+10630",
+        "U+1063E",
+        "U+10634",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT10b",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "",
+      "token_index": 0,
+      "token": "U-TI",
+      "base_if_cut_before_ti": "U",
+      "row": [
+        "U-TI",
+        "1"
+      ],
+      "raw_token_codepoints": [
+        "U+10609",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT10b",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "",
+      "token_index": 16,
+      "token": "TA-NA-TI",
+      "base_if_cut_before_ti": "TA-NA",
+      "row": [
+        "TA-NA-TI",
+        "9",
+        "¹⁄4"
+      ],
+      "raw_token_codepoints": [
+        "U+10633",
+        "U+10605",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT17",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "HT Scribe 18",
+      "token_index": 0,
+      "token": "RA-󽇫-TI",
+      "base_if_cut_before_ti": "RA-󽇫",
+      "row": [
+        "RA-󽇫-TI",
+        "𐄁",
+        "TE",
+        "𐄁",
+        "VIN",
+        "37"
+      ],
+      "raw_token_codepoints": [
+        "U+10634",
+        "U+FD1EB",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT19",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "HT Scribe 18",
+      "token_index": 0,
+      "token": "RA-*164-TI",
+      "base_if_cut_before_ti": "RA-*164",
+      "row": [
+        "RA-*164-TI",
+        "𐄁",
+        "TE",
+        "𐄁",
+        "VIN",
+        "30"
+      ],
+      "raw_token_codepoints": [
+        "U+10634",
+        "U+10650",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT25b",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "",
+      "token_index": 9,
+      "token": "I-TI",
+      "base_if_cut_before_ti": "I",
+      "row": [
+        "WI-TE-RO",
+        "𐄁",
+        "I-TI",
+        "VIR+[?]",
+        "28"
+      ],
+      "raw_token_codepoints": [
+        "U+1061A",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT26a",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "HT Scribe 3",
+      "token_index": 6,
+      "token": "TA-TI",
+      "base_if_cut_before_ti": "TA",
+      "row": [
+        "TA-TI",
+        "21"
+      ],
+      "raw_token_codepoints": [
+        "U+10633",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT39",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "HT Scribe 12",
+      "token_index": 8,
+      "token": "SA-MA-TI",
+      "base_if_cut_before_ti": "SA-MA",
+      "row": [
+        "SA-MA-TI",
+        "10"
+      ],
+      "raw_token_codepoints": [
+        "U+1076B",
+        "U+1061E",
+        "U+10641",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT49a",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "",
+      "token_index": 5,
+      "token": "TA-NA-TI",
+      "base_if_cut_before_ti": "TA-NA",
+      "row": [
+        "TA-NA-TI",
+        "𐄁",
+        "1"
+      ],
+      "raw_token_codepoints": [
+        "U+1076B",
+        "U+10633",
+        "U+10605",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT61",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "",
+      "token_index": 2,
+      "token": "MI-TI",
+      "base_if_cut_before_ti": "MI",
+      "row": [
+        "MI-TI",
+        "𐄁",
+        "GRA+KU",
+        "6"
+      ],
+      "raw_token_codepoints": [
+        "U+1076B",
+        "U+1063B",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT62+73",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "",
+      "token_index": 17,
+      "token": "*28B-TI",
+      "base_if_cut_before_ti": "*28B",
+      "row": [
+        "*28B-TI",
+        "𐄁",
+        "6"
+      ],
+      "raw_token_codepoints": [
+        "U+1061B",
+        "U+10620",
+        "U+1076B"
+      ]
+    },
+    {
+      "document": "HT63",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "HT Scribe 23",
+      "token_index": 5,
+      "token": "KA-TI",
+      "base_if_cut_before_ti": "KA",
+      "row": [
+        "KA-TI",
+        "1"
+      ],
+      "raw_token_codepoints": [
+        "U+1063E",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT84",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "",
+      "token_index": 2,
+      "token": "NU-TI",
+      "base_if_cut_before_ti": "NU",
+      "row": [
+        "NU-TI",
+        "𐄁",
+        "VIR+[?]"
+      ],
+      "raw_token_codepoints": [
+        "U+1076B",
+        "U+1062F",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT93a",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "HT Scribe 5",
+      "token_index": 38,
+      "token": "O-TI",
+      "base_if_cut_before_ti": "O",
+      "row": [
+        "O-TI",
+        "𐄁",
+        "3"
+      ],
+      "raw_token_codepoints": [
+        "U+10635",
+        "U+10620",
+        "U+1076B"
+      ]
+    },
+    {
+      "document": "HT97a",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "HT Scribe 7",
+      "token_index": 10,
+      "token": "KA-NU-TI",
+      "base_if_cut_before_ti": "KA-NU",
+      "row": [
+        "KA-NU-TI",
+        "25"
+      ],
+      "raw_token_codepoints": [
+        "U+1063E",
+        "U+1062F",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT97a",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "HT Scribe 7",
+      "token_index": 19,
+      "token": "NA-TI",
+      "base_if_cut_before_ti": "NA",
+      "row": [
+        "NA-TI",
+        "4"
+      ],
+      "raw_token_codepoints": [
+        "U+10605",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT97a",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "HT Scribe 7",
+      "token_index": 34,
+      "token": "TA-TI",
+      "base_if_cut_before_ti": "TA",
+      "row": [
+        "TA-TI",
+        "2"
+      ],
+      "raw_token_codepoints": [
+        "U+10633",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT98a",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "",
+      "token_index": 8,
+      "token": "TA-NA-TI",
+      "base_if_cut_before_ti": "TA-NA",
+      "row": [
+        "TA-NA-TI",
+        "³⁄4"
+      ],
+      "raw_token_codepoints": [
+        "U+10633",
+        "U+10605",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT104",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "HT Scribe 5",
+      "token_index": 5,
+      "token": "DA-KU-SE-NE-TI",
+      "base_if_cut_before_ti": "DA-KU-SE-NE",
+      "row": [
+        "DA-KU-SE-NE-TI",
+        "45",
+        "¹⁄2"
+      ],
+      "raw_token_codepoints": [
+        "U+10600",
+        "U+10642",
+        "U+10608",
+        "U+10617",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT104",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "HT Scribe 5",
+      "token_index": 9,
+      "token": "I-DU-TI",
+      "base_if_cut_before_ti": "I-DU",
+      "row": [
+        "I-DU-TI",
+        "20",
+        "¹⁄2"
+      ],
+      "raw_token_codepoints": [
+        "U+1061A",
+        "U+1062C",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT104",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "HT Scribe 5",
+      "token_index": 13,
+      "token": "PA-DA-SU-TI",
+      "base_if_cut_before_ti": "PA-DA-SU",
+      "row": [
+        "PA-DA-SU-TI",
+        "29"
+      ],
+      "raw_token_codepoints": [
+        "U+10602",
+        "U+10600",
+        "U+10632",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT108",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "HT Scribe 2",
+      "token_index": 16,
+      "token": "RA2-TI",
+      "base_if_cut_before_ti": "RA2",
+      "row": [
+        "𐄁",
+        "RA2-TI",
+        "10"
+      ],
+      "raw_token_codepoints": [
+        "U+1076B",
+        "U+1063D",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT117a",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "HT Scribe 9",
+      "token_index": 48,
+      "token": "KO-SA-I-TI",
+      "base_if_cut_before_ti": "KO-SA-I",
+      "row": [
+        "KO-SA-I-TI",
+        "1"
+      ],
+      "raw_token_codepoints": [
+        "U+1063A",
+        "U+1061E",
+        "U+1061A",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HT117a",
+      "site": "Haghia Triada",
+      "support": "Tablet",
+      "scribe": "HT Scribe 9",
+      "token_index": 54,
+      "token": "DA-NE-KU-TI",
+      "base_if_cut_before_ti": "DA-NE-KU",
+      "row": [
+        "DA-NE-KU-TI",
+        "1"
+      ],
+      "raw_token_codepoints": [
+        "U+10600",
+        "U+10617",
+        "U+10642",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "HTZd157+156",
+      "site": "Haghia Triada",
+      "support": "Graffito",
+      "scribe": "",
+      "token_index": 0,
+      "token": "WI-JA-SU-MA-TI-TI",
+      "base_if_cut_before_ti": "WI-JA-SU-MA-TI",
+      "row": [
+        "WI-JA-SU-MA-TI-TI",
+        "*904",
+        "1"
+      ],
+      "raw_token_codepoints": [
+        "U+10623",
+        "U+10631",
+        "U+10632",
+        "U+10641",
+        "U+10620",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "IOZa12",
+      "site": "Iouktas",
+      "support": "Stone vessel",
+      "scribe": "",
+      "token_index": 6,
+      "token": "I-TI",
+      "base_if_cut_before_ti": "I",
+      "row": [
+        "SA-RA-ME",
+        "𐄁",
+        "I-TI"
+      ],
+      "raw_token_codepoints": [
+        "U+1061A",
+        "U+10620",
+        "U+1076B"
+      ]
+    },
+    {
+      "document": "KHWc2005",
+      "site": "Khania",
+      "support": "Roundel",
+      "scribe": "",
+      "token_index": 0,
+      "token": "KA-NA-NI-TI",
+      "base_if_cut_before_ti": "KA-NA-NI",
+      "row": [
+        "KA-NA-NI-TI"
+      ],
+      "raw_token_codepoints": [
+        "U+1063E",
+        "U+10605",
+        "U+1061D",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "KN1a",
+      "site": "Knossos",
+      "support": "Tablet",
+      "scribe": "",
+      "token_index": 0,
+      "token": "JA-KU-TI",
+      "base_if_cut_before_ti": "JA-KU",
+      "row": [
+        "JA-KU-TI",
+        "E",
+        "240"
+      ],
+      "raw_token_codepoints": [
+        "U+10631",
+        "U+10642",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "KN1b",
+      "site": "Knossos",
+      "support": "Tablet",
+      "scribe": "",
+      "token_index": 0,
+      "token": "JA-DU-RA-TI",
+      "base_if_cut_before_ti": "JA-DU-RA",
+      "row": [
+        "JA-DU-RA-TI",
+        "E",
+        "105"
+      ],
+      "raw_token_codepoints": [
+        "U+10631",
+        "U+1062C",
+        "U+10634",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "KNZa10",
+      "site": "Knossos",
+      "support": "Stone vessel",
+      "scribe": "",
+      "token_index": 0,
+      "token": "TA-NU-MU-TI",
+      "base_if_cut_before_ti": "TA-NU-MU",
+      "row": [
+        "TA-NU-MU-TI",
+        "𐄁",
+        "JA-SA-SA-RA-MA"
+      ],
+      "raw_token_codepoints": [
+        "U+1076B",
+        "U+10633",
+        "U+1062F",
+        "U+10615",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "KNZb5",
+      "site": "Knossos",
+      "support": "Clay vessel",
+      "scribe": "",
+      "token_index": 0,
+      "token": "A-TU-RI-SI-TI",
+      "base_if_cut_before_ti": "A-TU-RI-SI",
+      "row": [
+        "A-TU-RI-SI-TI",
+        "𐄁"
+      ],
+      "raw_token_codepoints": [
+        "U+10607",
+        "U+10639",
+        "U+1062D",
+        "U+10624",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "KNZc7",
+      "site": "Knossos",
+      "support": "Inked inscription",
+      "scribe": "",
+      "token_index": 0,
+      "token": "A-KA-NU-ZA-TI",
+      "base_if_cut_before_ti": "A-KA-NU-ZA",
+      "row": [
+        "A-KA-NU-ZA-TI",
+        "𐄁",
+        "DU-RA-RE",
+        "𐄁",
+        "A-ZU-RA",
+        "𐄁"
+      ],
+      "raw_token_codepoints": [
+        "U+10607",
+        "U+1063E",
+        "U+1062F",
+        "U+1060D",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "KNZf31",
+      "site": "Knossos",
+      "support": "Metal object",
+      "scribe": "",
+      "token_index": 12,
+      "token": "TI-DI-TE-QA-TI",
+      "base_if_cut_before_ti": "TI-DI-TE-QA",
+      "row": [
+        "SI-SI-ZA-NE-*310",
+        "𐄁",
+        "DA-DU-MI-NE",
+        "𐄁",
+        "QA-MI-*47-NA-RA",
+        "𐄁",
+        "A-WA-PI",
+        "𐄁",
+        "TE-SU-DE-SE-KE-I",
+        "𐄁",
+        "A-DA-RA",
+        "𐄁",
+        "TI-DI-TE-QA-TI",
+        "𐄁",
+        "TA-SA-ZA",
+        "𐄁",
+        "TA-TE-I-KE-ZA-RE",
+        "𐄁"
+      ],
+      "raw_token_codepoints": [
+        "U+10620",
+        "U+10606",
+        "U+10603",
+        "U+1060C",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "MA2b",
+      "site": "Malia",
+      "support": "3-sided bar",
+      "scribe": "",
+      "token_index": 0,
+      "token": "RE-TI",
+      "base_if_cut_before_ti": "RE",
+      "row": [
+        "RE-TI",
+        "4"
+      ],
+      "raw_token_codepoints": [
+        "U+1076B",
+        "U+10619",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "MA2c",
+      "site": "Malia",
+      "support": "3-sided bar",
+      "scribe": "",
+      "token_index": 3,
+      "token": "JA-MA-U-TI",
+      "base_if_cut_before_ti": "JA-MA-U",
+      "row": [
+        "JA-MA-U-TI",
+        "6"
+      ],
+      "raw_token_codepoints": [
+        "U+1076B",
+        "U+10631",
+        "U+10641",
+        "U+10609",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "MIZb3",
+      "site": "Milos",
+      "support": "Clay vessel",
+      "scribe": "",
+      "token_index": 0,
+      "token": "RE-TI",
+      "base_if_cut_before_ti": "RE",
+      "row": [
+        "RE-TI"
+      ],
+      "raw_token_codepoints": [
+        "U+10619",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "PH(?)31b",
+      "site": "Phaistos",
+      "support": "Tablet",
+      "scribe": "",
+      "token_index": 25,
+      "token": "RI-RU-MA-TI",
+      "base_if_cut_before_ti": "RI-RU-MA",
+      "row": [
+        "RI-RU-MA-TI",
+        "*21M"
+      ],
+      "raw_token_codepoints": [
+        "U+1062D",
+        "U+10618",
+        "U+10641",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "PK1",
+      "site": "Palaikastro",
+      "support": "Tablet",
+      "scribe": "",
+      "token_index": 2,
+      "token": "NE-TI",
+      "base_if_cut_before_ti": "NE",
+      "row": [
+        "SI",
+        "𐄁",
+        "NE-TI",
+        "1"
+      ],
+      "raw_token_codepoints": [
+        "U+1076B",
+        "U+10617",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "PK1",
+      "site": "Palaikastro",
+      "support": "Tablet",
+      "scribe": "",
+      "token_index": 47,
+      "token": "MA-TE-TI",
+      "base_if_cut_before_ti": "MA-TE",
+      "row": [
+        "MA-TE-TI",
+        "1"
+      ],
+      "raw_token_codepoints": [
+        "U+10641",
+        "U+10603",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "PKZa11",
+      "site": "Palaikastro",
+      "support": "Stone vessel",
+      "scribe": "",
+      "token_index": 16,
+      "token": "U-NA-RU-KA-NA-TI",
+      "base_if_cut_before_ti": "U-NA-RU-KA-NA",
+      "row": [
+        "SA-SA-RA-ME",
+        "𐄁",
+        "U-NA-RU-KA-NA-TI",
+        "𐄁"
+      ],
+      "raw_token_codepoints": [
+        "U+10609",
+        "U+10605",
+        "U+10618",
+        "U+1063E",
+        "U+10605",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "PLZf1",
+      "site": "Platanos",
+      "support": "Metal object",
+      "scribe": "",
+      "token_index": 4,
+      "token": "U-QE-TI",
+      "base_if_cut_before_ti": "U-QE",
+      "row": [
+        "TA",
+        "𐄁",
+        "WI-TE-JA-MU",
+        "𐄁",
+        "U-QE-TI",
+        "𐄁",
+        "JA-SA-SA-RA-ME",
+        "𐄁",
+        "TA-NU-NI-KI-NA",
+        "𐄁",
+        "NI-NU-NI",
+        "𐄁",
+        "𐝫",
+        "𐄁",
+        "I",
+        "𐄁"
+      ],
+      "raw_token_codepoints": [
+        "U+10609",
+        "U+1063F",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "PSZa2",
+      "site": "Psykhro",
+      "support": "Stone vessel",
+      "scribe": "PS Scribe 1",
+      "token_index": 2,
+      "token": "TA-NA-I-*301-TI",
+      "base_if_cut_before_ti": "TA-NA-I-*301",
+      "row": [
+        "TA-NA-I-*301-TI",
+        "𐄁",
+        "𐄌-JA-TI",
+        "𐄁",
+        "JA-SA-SA-RA-ME",
+        "𐄁"
+      ],
+      "raw_token_codepoints": [
+        "U+10633",
+        "U+10605",
+        "U+1061A",
+        "U+10655",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "PSZa2",
+      "site": "Psykhro",
+      "support": "Stone vessel",
+      "scribe": "PS Scribe 1",
+      "token_index": 4,
+      "token": "𐄌-JA-TI",
+      "base_if_cut_before_ti": "𐄌-JA",
+      "row": [
+        "TA-NA-I-*301-TI",
+        "𐄁",
+        "𐄌-JA-TI",
+        "𐄁",
+        "JA-SA-SA-RA-ME",
+        "𐄁"
+      ],
+      "raw_token_codepoints": [
+        "U+1076B",
+        "U+1010C",
+        "U+1076B",
+        "U+10631",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "SKOZc1",
+      "site": "Skoteino Cave",
+      "support": "Inked inscription",
+      "scribe": "",
+      "token_index": 3,
+      "token": "QA-KI-TI",
+      "base_if_cut_before_ti": "QA-KI",
+      "row": [
+        "QA-KI-TI"
+      ],
+      "raw_token_codepoints": [
+        "U+1076B",
+        "U+1060C",
+        "U+10638",
+        "U+10620",
+        "U+1076B"
+      ]
+    },
+    {
+      "document": "ZA9",
+      "site": "Zakros",
+      "support": "Tablet",
+      "scribe": "",
+      "token_index": 0,
+      "token": "NU-TI",
+      "base_if_cut_before_ti": "NU",
+      "row": [
+        "NU-TI",
+        "𐄁"
+      ],
+      "raw_token_codepoints": [
+        "U+1076B",
+        "U+1062F",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "CR(?)Zf1",
+      "site": "Crete",
+      "support": "Metal object",
+      "scribe": "",
+      "token_index": 6,
+      "token": "QA-KI-SE-NU-TI",
+      "base_if_cut_before_ti": "QA-KI-SE-NU",
+      "row": [
+        "A-MA-WA-SI",
+        "𐄁",
+        "KA-NI-JA-MI",
+        "𐄁",
+        "I-JA",
+        "𐄁",
+        "QA-KI-SE-NU-TI",
+        "𐄁",
+        "A-TA-DE"
+      ],
+      "raw_token_codepoints": [
+        "U+1060C",
+        "U+10638",
+        "U+10608",
+        "U+1062F",
+        "U+10620"
+      ]
+    },
+    {
+      "document": "KH105",
+      "site": "Khania",
+      "support": "Tablet",
+      "scribe": "",
+      "token_index": 0,
+      "token": "DE-KI-TI",
+      "base_if_cut_before_ti": "DE-KI",
+      "row": [
+        "DE-KI-TI"
+      ],
+      "raw_token_codepoints": [
+        "U+10626",
+        "U+10638",
+        "U+10620"
+      ]
+    }
+  ],
+  "limitations": [
+    "A token string ending in -TI is not thereby a suffix, classifier, or independent word.",
+    "Occurrences on one tablet are not independent observations.",
+    "The scan inherits the source word layer's editorial segmentation.",
+    "This is not a sign-by-sign paleographic audit."
+  ]
+}
