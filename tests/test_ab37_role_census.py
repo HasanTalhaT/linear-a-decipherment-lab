@@ -43,4 +43,4 @@ def test_ab37_census_does_not_claim_logogram_gloss():
     caution_text = " ".join(data["interpretations"]["cautions"]).lower()
 
     assert "not proof" in caution_text
-    assert "paid" in caution_text
+    assert "unknown" in caution_text
