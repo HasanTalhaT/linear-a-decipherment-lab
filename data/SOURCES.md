@@ -123,3 +123,7 @@ Third-party transcriptions, photographs, drawings and databases retain their own
 
 
 - Palaima, Thomas G. 2000. "The Transactional Vocabulary of Mycenaean Sealings and the Mycenaean Administrative Process." In M. Perna (ed.), *Administrative Documents in the Aegean and Their Near Eastern Counterparts*, pp. 261–276, especially p. 264 (discussion of `pa-ro + personal/institutional name` and goods under possession/control). PDF: https://sites.utexas.edu/scripts/files/2020/06/2000-TGP-TheTransactionalVocabularyofMycenaeanSealingsAndTheMycenaeanAdministrativeProcess.pdf
+
+- HT 103 sign-level transcription and quantities: https://lineara.eu/documents/HT-103/ (SigLA-derived tracing, word layer and accounting entries).
+- HT 104 sign-level transcription and epigraphic discussion: https://linear-a.ai/texts/HT104/ (AB37 TI sequence, three repeated forms, GORILA ideogram alternative, Schoep reading).
+- HT 104 facsimile and neutral word division: https://www.andrewklong.com/ArianaLinearAProject/texts/ht-104/ (records no reading for the three lexical strings).
