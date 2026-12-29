@@ -15,13 +15,13 @@ Van Soesbergen applies the same final element to each HT104 entry:
 | I-DU-TI | `{id=u=tti}` | “Hit me” / “A deity hit me” |
 | PA-DA-SU-TI | `{pand=aš=u=tti}` | “Make me right/good” / “A deity made me right/good” |
 
-These are the author's proposed segmentations and translations, not accepted readings. Their most important feature is structural: a single Hurrian enclitic is used to explain the same final sign in all three HT104 entries, instead of assigning three unrelated meanings to TI.
+These are the author's proposed segmentations and translations, not accepted readings. Their most important feature is structural: a single Hurrian enclitic is used to explain the same final sign in all three HT104 entries, instead of assigning three unrelated meanings to TI. In the revised lecture, Van Soesbergen also considers a one-word sentence-name parse for DA-KU-SE-NE-TI, `{dag=u-šen(a)=ne-tti}`. He gives “Make me, the brother, beautiful” and also possible replacement-name interpretations involving a deceased brother.
 
 ## 2. Independent Hurrian controls
 
-The basic Hurrian grammatical paradigm in Wegner and Bomhard lists the first-person singular enclitic absolutive as long **-tta** and short **-t**. The same grammar records plural first person **-tilla/-til**. The broader form -tti is therefore not the default form in the basic pronoun table.
+The basic Hurrian grammatical paradigm in Wegner and Bomhard lists the first-person singular enclitic absolutive as long **-tta** and short **-t**. The same grammar records plural first person **-tilla/-til**. The form -tti is therefore not the default form in the standard pronoun table.
 
-Van Soesbergen's more specific claim is that -tte and -tti are optional allomorphs of -tta in one-word personal names. He supports this with external name spellings: Ullutta at Šuššarrā and Ullutti at Mari/Tigunani; and Akitta, Akitte and Akitti at Nuzi. This is a real, testable onomastic argument, but it is narrower than a claim that Hurrian freely alternates -tta/-tti in every grammatical environment.
+Van Soesbergen's more specific claim is that -tte and -tti are optional allomorphs of -tta in one-word personal names. He supports this with external name spellings: Ullutta at Šuššarrā and Ullutti at Mari/Tigunani; and Akitta, Akitte and Akitti at Nuzi. He interprets Ullutti as “Destroy me!” and Akitti as “Bring me (oh numen)!” The cited forms are a specific onomastic argument, not evidence that Hurrian freely alternates -tta/-tti in every grammatical environment. Wegner and Bomhard's standard pronoun inventory continues to list -tta (and short -t), not -tti; Van Soesbergen's extension depends on the personal-name spellings and their morphological interpretation.
 
 The internal name element in DA-KU-SE-NE also has support independent of HT104. Hurrian šena means “brother”; related -šeni/-šenni elements occur in personal names at Mari, including Adal-šeni, Kipu-šeni and Turip-šeni (Sasson 1974, p. 385). Wegner and Bomhard record šenni < šen(a)+ne, with the so-called singular article/individualizing suffix.
 
@@ -31,6 +31,7 @@ The internal name element in DA-KU-SE-NE also has support independent of HT104. 
 2. **SigLA's role labels:** the current SigLA instance data classifies all three HT104 AB37 positions as syllabograms. A phonetic sequence /tti/ is therefore compatible with the current per-instance classification, although the classification itself is an editorial judgment.
 3. **HT103/HT104 connection:** Uchitel's Table 7 compares HT103 and HT104 and highlights their shared DA-KU-SE-NE form. Van Soesbergen proposes that the first damaged HT103 occurrence may also have ended in TI, with the sign preserved at the beginning of the next line, while the later HT103 occurrence is the bare form. If correct, this would explain why the word-layer count currently records two bare DA-KU-SE-NE tokens on HT103 even though one may be an extended form.
 4. **DA-KU-NA:** Van Soesbergen also connects DA-KU-NA on HT103 with the Hurrian root dag-/dagu-, interpreted as “make beautiful”. This offers a unified Hurrian onomastic family for two different DA-KU forms.
+5. **Cross-text -tte candidate:** Van Soesbergen also proposes KH10 `A-KI-PI-E-TE` as an Old Hurrian sentence-name with final -tte, `{ag=i=b=tte}`, “He/she (a numen) brought me”. He compares the Nuzi variants Akip-Tešub, Akip-Teḭa and Akitte/Akitti. This gives the proposed -tte/-tti name pattern a second Linear A candidate, but it is part of the same author's Hurrian framework and is not an independent replication.
 
 ## 4. Serious weaknesses and dependency gates
 
@@ -49,8 +50,11 @@ The analysis requires conventional Linear A transcriptions to map to Hurrian for
 ### D. Three name interpretations need a syntactic context
 
 The tablet's arithmetic is secure (45½ + 20½ + 29 = 95), but it does not tell us whether the three entries are names, categories, commodities, partners or some mixture. A list of three Hurrian sentence-names ending in “me” is possible in the author's model, but the account context and the semantics of those names need to be explained independently. The three cases are one tablet/hand cluster, not three independent demonstrations of Hurrian morphology.
+### E. Orthographic and morphological representation of -tti
 
-### E. The external status of the proposal
+The Hurrian name evidence is written in cuneiform as spellings such as A-ki-it-ti, with doubled -tt-. Linear A is a CV syllabary and the HT104 form is written with the single sign AB37 conventionally transcribed TI. A syllabic spelling may not record consonant gemination in the same way as cuneiform, but that orthographic bridge must be stated and tested, not assumed. Van Soesbergen's own discussion of Hurrian cuneiform explains the contrast between doubled and single medial stops; the Linear A representation therefore needs a separate comparison with other geminates and consonant sequences. The value /tti/ is not independently demonstrated merely because the conventional sign label is TI.
+
+### F. The external status of the proposal
 
 Van Soesbergen's six-part revised 2022 work is an author-published proposal that claims a Hurrian decipherment of Linear A. Its specific HT104 analysis is detailed and falsifiable, and its cited Hurrian onomastic forms can be checked independently. The broader decipherment claim has not been independently reproduced by a separate research team. The local HT104 proposal should therefore be tested on its own merits without adopting the whole-language claim.
 
@@ -60,16 +64,20 @@ Van Soesbergen's six-part revised 2022 work is an author-published proposal that
 - **Non-Hurrian personal names + shared Linear A ending:** the entries may be names with a common suffix or classifier, but the linguistic identity is unknown.
 - **TI as a classifier or administrative sign:** each entry may have a separate label followed by a common accounting marker. GORILA allows an ideographic interpretation; the current SigLA per-instance data classifies the three AB37s as syllabograms.
 - **TI as an independent commodity/logogram:** possible in principle, but the current entries' word-layer grouping and SigLA labels weigh against simply treating all three as standalone logograms.
+- **Greek participial reading:** Iurii Mosenkis (2018) proposes a carpet-working context for HT104 and reads the entries approximately as Greek `διαξῆνοντι`, `ἰθύοντι` and `φθάσοντι`, dative singular participles meaning “to the carder”, “to the wool-stretcher” and “to the primary processor”. This is a rival hypothesis, but it requires several non-standard sign/value assumptions (including `NE` read as `NO` and `KU-S` for `KS`) and remains speculative. It should be scored with fixed Greek sign correspondences rather than accepted or dismissed by resemblance.
 
 ## 6. Falsifiable tests
 
-1. Verify every Hurrian -tta/-tte/-tti name cited by Van Soesbergen directly in Richter, Gelb and Purves; separate established name forms from reconstructed allomorphy.
+1. Verify every Hurrian -tta/-tte/-tti name cited by Van Soesbergen directly in Richter, Gelb and Purves; separate the cuneiform spellings from the author's allomorphic interpretation.
 2. Inspect the HT104 facsimile and SigLA crops at the three AB37 positions, with special attention to PA-DA-SU-TI versus PA-RO-SU-TI.
 3. Re-examine the first HT103 DA-KU-SE-NE across the line break. Ask whether there is physical space or a surviving trace for TI at the start of line 3, and record GORILA, SigLA and current digital transcription separately.
-4. Test AB09= /š/ independently in other Linear A contexts. Do not infer that value only because it makes this name fit Hurrian.
-5. Compare the Hurrian analysis with the other HT104 entries as held-out items, not merely as additional examples selected after the first name was recognized.
-6. Search the 49 full-corpus final -TI word-layer strings for other forms that could match independently attested Hurrian name stems plus -tti. Use a fixed Hurrian name list and report all hits and near-hits, not only successful examples.
-7. Compare the predicted syntax and administrative semantics with other Hurrian personal-name lists and with independent Minoan tablet layouts.
+4. Test AB09 = /š/ independently in other Linear A contexts. Do not infer that value only because it makes this name fit Hurrian.
+5. Test whether Linear A's CV orthography can represent a Hurrian -tti ending written with cuneiform doubled -tt-. Compare other potential geminates and known spelling simplifications.
+6. Evaluate KH10 A-KI-PI-E-TE as a held-out -tte candidate using the same fixed morphological rules, while remembering that Van Soesbergen proposed both readings.
+7. Score Mosenkis's Greek participle analysis against fixed Linear B/Greek syllabic correspondences and the tablet's heading/commodity context.
+8. Compare the Hurrian analysis with the other HT104 entries as held-out items, not merely as additional examples selected after the first name was recognized.
+9. Search the 49 full-corpus final -TI word-layer strings for other forms that could match independently attested Hurrian name stems plus -tti. Use a fixed Hurrian name list and report all hits and near-hits, not only successful examples.
+10. Compare the predicted syntax and administrative semantics with other Hurrian personal-name lists and with independent Minoan tablet layouts.
 
 ## 7. Assessment
 
@@ -86,3 +94,9 @@ This result raises Hurrian from a possible source for one name to a high-priorit
 - [HT103 current epigraphic discussion](https://linear-a.ai/texts/HT103/) and [lineara.eu sign-by-sign transcription](https://lineara.eu/documents/HT-103/).
 - [HT104 current epigraphic discussion](https://linear-a.ai/texts/HT104/).
 - Gelb, Ignace J. 1943. *Hittite Hieroglyphic Monuments*, and Gelb (NPN, p.17); Purves, P.M. *Nuzi Personal Names* (NPN, p.198); Richter, Th. *Vorarbeiten zu einem hurritischen Namenbuch* (VHN, pp.595–596), as cited for name allomorphs by Van Soesbergen.
+
+## Rival proposal: a Greek occupational/participial analysis
+
+Mosenkis (2018) interprets the HT104 heading TA-PA ... TE+RO as a carpet-related heading and proposes that the three following forms are Greek dative participles: DA-KU-SE-NE-TI ~ `διαξῆνοντι` (“to the carder”), I-DU-TI ~ `ἰθύοντι` (“to the wool-stretcher”), PA-DA-SU-TI ~ `φθάσοντι` (“to the primary processor”). This is a useful rival because it also treats the final TI as part of a recurring inflectional ending, but it depends on non-standard sign correspondences and disputed readings such as NE/NO. It requires a fixed, pre-declared Linear A–Greek mapping and held-out examples before it can compete with the Hurrian model.
+
+Source: [Mosenkis, “Fee for the carpet-weavers”](https://www.academia.edu/36962165/Fee_for_the_carpet-weavers) (2018; two-page note).
