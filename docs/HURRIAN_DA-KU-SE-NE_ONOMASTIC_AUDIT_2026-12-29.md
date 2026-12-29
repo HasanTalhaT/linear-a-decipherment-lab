@@ -80,3 +80,8 @@ Uchitel's article is especially useful because its Table 7 compares HT103 and HT
 ## Relation to repository analyses
 
 This dossier supplements [the HT103 repetition audit](HT103_DA-KU-SE-NE_REPETITION_AUDIT_2026-12-28.md), [the HT103–HT104 -TI cluster audit](HT103_HT104_TI_CLUSTER_AUDIT_2026-12-29.md), and [H-003](HYPOTHESES.md#h-003---ti-may-be-a-suffix-or-classifier). It does not replace the pinned corpus scan or alter its counts.
+
+
+## Later extension: Hurrian -tti in HT104
+
+The onomastic comparison above has since been extended by Van Soesbergen's proposal that all three final TI signs on HT104 represent Hurrian -tti, an optional personal-name allomorph of standard 1sg enclitic -tta. This is a separate morphological claim from the base-name etymology Dagu-šeni. The cited onomastic variants are Ullutti and Akitti/Akitte; standard Hurrian grammars still list -tta/-t in the core pronoun paradigm. See [the dedicated HT104 -tti audit](HT104_HURRIAN_TTI_MODEL_AUDIT_2026-12-29.md) and [H-016](HYPOTHESES.md#h-016--ht104-final--ti-may-encode-hurrian-1sg-enclitic--tti-in-one-word-names). The model also requires independent confirmation of AB09=/š/, HT104's PA-DA versus PA-RO reading, the proposed HT103 missing TI restoration, and Linear A's treatment of cuneiform geminate -tt-.
